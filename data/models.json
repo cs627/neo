@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-28T01:00:30Z",
+  "fetched_at": "2026-11-29T01:00:31Z",
   "total": 440,
   "models": [
     {
@@ -1102,7 +1102,7 @@
       "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D...",
       "pricing": {
         "prompt": "0.0000002403",
-        "completion": "0.0000084023",
+        "completion": "0.0000081523",
         "input_cache_read": "0.0000002"
       },
       "context_length": 1048576,
@@ -1240,9 +1240,9 @@
       "created": 1792160499,
       "description": "Beam 1.0 is Reflection's open-weight reasoning model for coding and long-horizon agentic workflows. It uses a sparse mixture-of-experts architecture with 501B total and 23B active parameters per token, and a...",
       "pricing": {
-        "prompt": "0.00000025",
+        "prompt": "0.0000003",
         "completion": "0.000001",
-        "input_cache_read": "0.00000005"
+        "input_cache_read": "0.00000004"
       },
       "context_length": 1048576,
       "architecture": {
@@ -1251,7 +1251,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 131072
+        "max_completion_tokens": 943718
       }
     },
     {
@@ -3574,9 +3574,9 @@
       "created": 1786452751,
       "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that...",
       "pricing": {
-        "prompt": "0.00000007",
+        "prompt": "0.00000005",
         "completion": "0.0000002",
-        "input_cache_read": "0.00000004"
+        "input_cache_read": "0.00000001"
       },
       "context_length": 1048576,
       "architecture": {
@@ -3735,7 +3735,7 @@
       "description": "DeepSeek V4 Flash 0731 is a sparse mixture-of-experts model from DeepSeek, with 13B active parameters out of 284B total. This re-post-trained revision is suited for coding, reasoning, and agent workflows....",
       "pricing": {
         "prompt": "0.0000000456",
-        "completion": "0.0000003",
+        "completion": "0.00000027",
         "input_cache_read": "0.000000035"
       },
       "context_length": 1048576,
@@ -4722,9 +4722,9 @@
       "created": 1781631930,
       "description": "GLM 5.2 is a large-scale reasoning model from Z.ai. It supports text input and output with a 1M-token context window, and is suited for long-horizon agent workflows, project-level software engineering,...",
       "pricing": {
-        "prompt": "0.00000062",
-        "completion": "0.00000242",
-        "input_cache_read": "0.00000014"
+        "prompt": "0.000000007",
+        "completion": "0.0000068",
+        "input_cache_read": "0.000000006"
       },
       "context_length": 1048576,
       "architecture": {
@@ -5376,9 +5376,9 @@
       "created": 1777318428,
       "description": "This model always redirects to the latest model in the Kimi family.",
       "pricing": {
-        "prompt": "0.0000001824",
-        "completion": "0.0000110055",
-        "input_cache_read": "0.00000018"
+        "prompt": "0.0000001453",
+        "completion": "0.0000122894",
+        "input_cache_read": "0.00000014"
       },
       "context_length": 1048576,
       "architecture": {
@@ -5596,9 +5596,9 @@
       "created": 1777000679,
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
       "pricing": {
-        "prompt": "0.000000493382",
-        "completion": "0.0000015016",
-        "input_cache_read": "0.00000023"
+        "prompt": "0.00000089",
+        "completion": "0.0000015069",
+        "input_cache_read": "0.0000002"
       },
       "context_length": 1048576,
       "architecture": {
@@ -6150,9 +6150,9 @@
       "created": 1773152396,
       "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design...",
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.00000011",
-        "input_cache_read": "0.000000067"
+        "prompt": "0.000000085",
+        "completion": "0.000000125",
+        "input_cache_read": "0.0000000765"
       },
       "context_length": 262144,
       "architecture": {
@@ -8455,8 +8455,8 @@
       "created": 1748455170,
       "description": "May 28th update to the [original DeepSeek R1](/deepseek/deepseek-r1) Performance on par with [OpenAI o1](/openai/o1), but open-sourced and with fully open reasoning tokens. It's 671B parameters in size, with 37B active...",
       "pricing": {
-        "prompt": "0.000000571",
-        "completion": "0.000002286"
+        "prompt": "0.0000005",
+        "completion": "0.00000218"
       },
       "context_length": 163840,
       "architecture": {
@@ -8465,7 +8465,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 32000
+        "max_completion_tokens": 147456
       }
     },
     {
