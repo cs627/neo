@@ -1,7 +1,47 @@
 {
-  "fetched_at": "2026-12-01T01:00:35Z",
-  "total": 437,
+  "fetched_at": "2026-12-02T01:01:05Z",
+  "total": 433,
   "models": [
+    {
+      "id": "amazon/ergo-1.0",
+      "name": "Amazon Ergo",
+      "created": 1796147413,
+      "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
+      "pricing": {
+        "prompt": "0.000001",
+        "completion": "0.000003",
+        "web_search": "0.01",
+        "input_cache_read": "0.00000003"
+      },
+      "context_length": 1048576,
+      "architecture": {
+        "modality": "text->text",
+        "tokenizer": "Other"
+      },
+      "top_provider": {
+        "name": "",
+        "max_completion_tokens": 131072
+      }
+    },
+    {
+      "id": "scaledown/toolcall:free",
+      "name": "ScaleDown: Toolcall (free)",
+      "created": 1796133865,
+      "description": "Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you supply, so it never generates text or content: it only returns the tool...",
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      },
+      "context_length": 1000000,
+      "architecture": {
+        "modality": "text->text",
+        "tokenizer": "Other"
+      },
+      "top_provider": {
+        "name": "",
+        "max_completion_tokens": 900000
+      }
+    },
     {
       "id": "~google/gemini-hydrogen-latest",
       "name": "Google: Gemini Hydrogen Latest",
@@ -34,15 +74,15 @@
       "created": 1796076156,
       "description": "This model always redirects to the latest model in the Gemini Carbon family.",
       "pricing": {
-        "prompt": "0.000002",
-        "completion": "0.00001",
-        "image": "0.000002",
-        "audio": "0.000002",
-        "input_audio_cache": "0.0000001",
+        "prompt": "0.000004",
+        "completion": "0.00002",
+        "image": "0.000004",
+        "audio": "0.000004",
+        "input_audio_cache": "0.0000002",
         "web_search": "0.014",
-        "internal_reasoning": "0.00001",
-        "input_cache_read": "0.0000001",
-        "input_cache_write": "0.0000001875"
+        "internal_reasoning": "0.00002",
+        "input_cache_read": "0.0000002",
+        "input_cache_write": "0.000000375"
       },
       "context_length": 1048576,
       "architecture": {
@@ -737,15 +777,15 @@
       "created": 1794326871,
       "description": "Gemini 4 Carbon is a frontier Gemini 4 model from Google for coding, agentic and complex reasoning work. It takes text, image, audio, video and file input, supports long decode...",
       "pricing": {
-        "prompt": "0.000002",
-        "completion": "0.00001",
-        "image": "0.000002",
-        "audio": "0.000002",
-        "input_audio_cache": "0.0000001",
+        "prompt": "0.000004",
+        "completion": "0.00002",
+        "image": "0.000004",
+        "audio": "0.000004",
+        "input_audio_cache": "0.0000002",
         "web_search": "0.014",
-        "internal_reasoning": "0.00001",
-        "input_cache_read": "0.0000001",
-        "input_cache_write": "0.0000001875"
+        "internal_reasoning": "0.00002",
+        "input_cache_read": "0.0000002",
+        "input_cache_write": "0.000000375"
       },
       "context_length": 1048576,
       "architecture": {
@@ -763,15 +803,15 @@
       "created": 1794326871,
       "description": "Gemini 4 Carbon is a frontier Gemini 4 model from Google for coding, agentic and complex reasoning work. It takes text, image, audio, video and file input, supports long decode...",
       "pricing": {
-        "prompt": "0.000001",
-        "completion": "0.000005",
-        "image": "0.000001",
-        "audio": "0.000001",
-        "input_audio_cache": "0.00000005",
+        "prompt": "0.000002",
+        "completion": "0.00001",
+        "image": "0.000002",
+        "audio": "0.000002",
+        "input_audio_cache": "0.0000001",
         "web_search": "0.014",
-        "internal_reasoning": "0.000005",
-        "input_cache_read": "0.00000005",
-        "input_cache_write": "0.0000001875"
+        "internal_reasoning": "0.00001",
+        "input_cache_read": "0.0000001",
+        "input_cache_write": "0.000000375"
       },
       "context_length": 1048576,
       "architecture": {
@@ -1059,25 +1099,6 @@
         "prompt": "0.00000007",
         "completion": "0.0000005",
         "input_cache_read": "0.00000003"
-      },
-      "context_length": 1048576,
-      "architecture": {
-        "modality": "text+image->text",
-        "tokenizer": "Other"
-      },
-      "top_provider": {
-        "name": "",
-        "max_completion_tokens": 943718
-      }
-    },
-    {
-      "id": "particle-ai/particle-1:free",
-      "name": "Particle AI: Particle-1 (free)",
-      "created": 1793207893,
-      "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
-      "pricing": {
-        "prompt": "0",
-        "completion": "0"
       },
       "context_length": 1048576,
       "architecture": {
@@ -1477,15 +1498,15 @@
       "created": 1791907477,
       "description": "Gemini 4 Argon is Google's flagship reasoning model, built for complex software engineering, deep mathematical and scientific problem solving, and autonomous multi-step agents. Google trained it to keep context across...",
       "pricing": {
-        "prompt": "0.000002",
-        "completion": "0.00001",
-        "image": "0.000002",
-        "audio": "0.000002",
-        "input_audio_cache": "0.0000001",
+        "prompt": "0.000004",
+        "completion": "0.00002",
+        "image": "0.000004",
+        "audio": "0.000004",
+        "input_audio_cache": "0.0000002",
         "web_search": "0.014",
-        "internal_reasoning": "0.00001",
-        "input_cache_read": "0.0000001",
-        "input_cache_write": "0.0000001875"
+        "internal_reasoning": "0.00002",
+        "input_cache_read": "0.0000002",
+        "input_cache_write": "0.000000375"
       },
       "context_length": 1048576,
       "architecture": {
@@ -1503,15 +1524,15 @@
       "created": 1791907477,
       "description": "Gemini 4 Argon is Google's flagship reasoning model, built for complex software engineering, deep mathematical and scientific problem solving, and autonomous multi-step agents. Google trained it to keep context across...",
       "pricing": {
-        "prompt": "0.000001",
-        "completion": "0.000005",
-        "image": "0.000001",
-        "audio": "0.000001",
-        "input_audio_cache": "0.00000005",
+        "prompt": "0.000002",
+        "completion": "0.00001",
+        "image": "0.000002",
+        "audio": "0.000002",
+        "input_audio_cache": "0.0000001",
         "web_search": "0.014",
-        "internal_reasoning": "0.000005",
-        "input_cache_read": "0.00000005",
-        "input_cache_write": "0.0000001875"
+        "internal_reasoning": "0.00001",
+        "input_cache_read": "0.0000001",
+        "input_cache_write": "0.000000375"
       },
       "context_length": 1048576,
       "architecture": {
@@ -2537,7 +2558,7 @@
       "description": "This model always redirects to the latest model in the DeepSeek Pro family.",
       "pricing": {
         "prompt": "0.0000000999",
-        "completion": "0.000005",
+        "completion": "0.0000044",
         "input_cache_read": "0.0000000999"
       },
       "context_length": 1048576,
@@ -3228,8 +3249,8 @@
       "created": 1787752741,
       "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while...",
       "pricing": {
-        "prompt": "0.0000000356",
-        "completion": "0.0000000815",
+        "prompt": "0.00000015",
+        "completion": "0.0000005",
         "input_cache_read": "0.00000003"
       },
       "context_length": 1048576,
@@ -3239,7 +3260,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 131072
+        "max_completion_tokens": 943718
       }
     },
     {
@@ -3614,9 +3635,9 @@
       "created": 1786452751,
       "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that...",
       "pricing": {
-        "prompt": "0.00000007",
-        "completion": "0.0000002",
-        "input_cache_read": "0.00000004"
+        "prompt": "0.00000005",
+        "completion": "0.00000016",
+        "input_cache_read": "0.00000001"
       },
       "context_length": 1048576,
       "architecture": {
@@ -3625,7 +3646,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 235929
+        "max_completion_tokens": 943718
       }
     },
     {
@@ -4361,18 +4382,18 @@
       "created": 1783590854,
       "description": "GPT-5.6 Sol Pro is the same underlying model as [GPT-5.6 Sol](https://openrouter.ai/openai/gpt-5.6-sol), served with `reasoning.mode` set to `pro` for higher-quality responses on complex tasks. **Cost note:** pro mode spends far more...",
       "pricing": {
-        "prompt": "0.000004",
-        "completion": "0.00002",
+        "prompt": "0.000005",
+        "completion": "0.00003",
         "web_search": "0.01",
-        "input_cache_read": "0.0000004",
-        "input_cache_write": "0.000005",
+        "input_cache_read": "0.0000005",
+        "input_cache_write": "0.00000625",
         "overrides": [
           {
             "min_prompt_tokens": 272000,
-            "prompt": "0.000008",
-            "completion": "0.00003",
-            "input_cache_read": "0.0000008",
-            "input_cache_write": "0.00001"
+            "prompt": "0.00001",
+            "completion": "0.000045",
+            "input_cache_read": "0.000001",
+            "input_cache_write": "0.0000125"
           }
         ]
       },
@@ -4392,18 +4413,18 @@
       "created": 1783590854,
       "description": "GPT-5.6 Sol Pro is the same underlying model as [GPT-5.6 Sol](https://openrouter.ai/openai/gpt-5.6-sol), served with `reasoning.mode` set to `pro` for higher-quality responses on complex tasks. **Cost note:** pro mode spends far more...",
       "pricing": {
-        "prompt": "0.000002",
-        "completion": "0.00001",
+        "prompt": "0.0000025",
+        "completion": "0.000015",
         "web_search": "0.01",
-        "input_cache_read": "0.0000002",
-        "input_cache_write": "0.0000025",
+        "input_cache_read": "0.00000025",
+        "input_cache_write": "0.000003125",
         "overrides": [
           {
             "min_prompt_tokens": 272000,
-            "prompt": "0.000004",
-            "completion": "0.000015",
-            "input_cache_read": "0.0000004",
-            "input_cache_write": "0.000005"
+            "prompt": "0.000005",
+            "completion": "0.0000225",
+            "input_cache_read": "0.0000005",
+            "input_cache_write": "0.00000625"
           }
         ]
       },
@@ -4423,18 +4444,18 @@
       "created": 1783590850,
       "description": "GPT-5.6 Sol is the flagship model in OpenAI's GPT-5.6 series. It is suited for complex reasoning, coding, and agentic workflows, and is particularly strong at command-line and multi-step coding tasks...",
       "pricing": {
-        "prompt": "0.000004",
-        "completion": "0.00002",
+        "prompt": "0.000005",
+        "completion": "0.00003",
         "web_search": "0.01",
-        "input_cache_read": "0.0000004",
-        "input_cache_write": "0.000005",
+        "input_cache_read": "0.0000005",
+        "input_cache_write": "0.00000625",
         "overrides": [
           {
             "min_prompt_tokens": 272000,
-            "prompt": "0.000008",
-            "completion": "0.00003",
-            "input_cache_read": "0.0000008",
-            "input_cache_write": "0.00001"
+            "prompt": "0.00001",
+            "completion": "0.000045",
+            "input_cache_read": "0.000001",
+            "input_cache_write": "0.0000125"
           }
         ]
       },
@@ -4454,18 +4475,18 @@
       "created": 1783590850,
       "description": "GPT-5.6 Sol is the flagship model in OpenAI's GPT-5.6 series. It is suited for complex reasoning, coding, and agentic workflows, and is particularly strong at command-line and multi-step coding tasks...",
       "pricing": {
-        "prompt": "0.000002",
-        "completion": "0.00001",
+        "prompt": "0.0000025",
+        "completion": "0.000015",
         "web_search": "0.01",
-        "input_cache_read": "0.0000002",
-        "input_cache_write": "0.0000025",
+        "input_cache_read": "0.00000025",
+        "input_cache_write": "0.000003125",
         "overrides": [
           {
             "min_prompt_tokens": 272000,
-            "prompt": "0.000004",
-            "completion": "0.000015",
-            "input_cache_read": "0.0000004",
-            "input_cache_write": "0.000005"
+            "prompt": "0.000005",
+            "completion": "0.0000225",
+            "input_cache_read": "0.0000005",
+            "input_cache_write": "0.00000625"
           }
         ]
       },
@@ -5331,15 +5352,15 @@
       "created": 1777318451,
       "description": "This model always redirects to the latest model in the Gemini Pro family.",
       "pricing": {
-        "prompt": "0.000002",
-        "completion": "0.00001",
-        "image": "0.000002",
-        "audio": "0.000002",
-        "input_audio_cache": "0.0000001",
+        "prompt": "0.000004",
+        "completion": "0.00002",
+        "image": "0.000004",
+        "audio": "0.000004",
+        "input_audio_cache": "0.0000002",
         "web_search": "0.014",
-        "internal_reasoning": "0.00001",
-        "input_cache_read": "0.0000001",
-        "input_cache_write": "0.0000001875"
+        "internal_reasoning": "0.00002",
+        "input_cache_read": "0.0000002",
+        "input_cache_write": "0.000000375"
       },
       "context_length": 1048576,
       "architecture": {
@@ -5502,8 +5523,9 @@
       "created": 1777255064,
       "description": "Qwen3.6 27B is a dense 27-billion-parameter language model from the Qwen Team at Alibaba, released in April 2026. It features hybrid multimodal capabilities \u2014 accepting text, image, and video inputs...",
       "pricing": {
-        "prompt": "0.00000032",
-        "completion": "0.0000032"
+        "prompt": "0.00000025",
+        "completion": "0.000002",
+        "input_cache_read": "0.000000025"
       },
       "context_length": 262144,
       "architecture": {
@@ -5512,7 +5534,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 81920
+        "max_completion_tokens": 65536
       }
     },
     {
@@ -5577,9 +5599,9 @@
       "created": 1777000679,
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
       "pricing": {
-        "prompt": "0.000000888188",
-        "completion": "0.0000015082",
-        "input_cache_read": "0.0000002"
+        "prompt": "0.00000075386",
+        "completion": "0.0000015099",
+        "input_cache_read": "0.00000021"
       },
       "context_length": 1048576,
       "architecture": {
@@ -5597,9 +5619,9 @@
       "created": 1777000666,
       "description": "DeepSeek V4 Flash is an efficiency-optimized Mixture-of-Experts model from DeepSeek with 284B total parameters and 13B activated parameters, supporting a 1M-token context window. It is designed for fast inference and...",
       "pricing": {
-        "prompt": "0.00000009",
-        "completion": "0.00000018",
-        "input_cache_read": "0.000000018"
+        "prompt": "0.00000012",
+        "completion": "0.00000017",
+        "input_cache_read": "0.000000024"
       },
       "context_length": 1048576,
       "architecture": {
@@ -5608,7 +5630,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 393216
+        "max_completion_tokens": 943718
       }
     },
     {
@@ -6131,9 +6153,9 @@
       "created": 1773152396,
       "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design...",
       "pricing": {
-        "prompt": "0.00000008",
-        "completion": "0.000000118",
-        "input_cache_read": "0.000000072"
+        "prompt": "0.000000085",
+        "completion": "0.000000125",
+        "input_cache_read": "0.0000000765"
       },
       "context_length": 262144,
       "architecture": {
@@ -7316,9 +7338,9 @@
       "created": 1761752836,
       "description": "gpt-oss-safeguard-20b is a safety reasoning model from OpenAI built upon gpt-oss-20b. This open-weight, 21B-parameter Mixture-of-Experts (MoE) model offers lower latency for safety tasks like content classification, LLM filtering, and trust...",
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.0000003",
-        "input_cache_read": "0.0000000375"
+        "prompt": "0.00000017",
+        "completion": "0.00000036",
+        "input_cache_read": "0.00000009"
       },
       "context_length": 131072,
       "architecture": {
@@ -7328,28 +7350,6 @@
       "top_provider": {
         "name": "",
         "max_completion_tokens": 65536
-      }
-    },
-    {
-      "id": "openai/gpt-5-image-mini",
-      "name": "OpenAI: GPT-5 Image Mini",
-      "created": 1760624583,
-      "description": "GPT-5 Image Mini combines OpenAI's advanced language capabilities, powered by [GPT-5 Mini](https://openrouter.ai/openai/gpt-5-mini), with GPT Image 1 Mini for efficient image generation. This natively multimodal model features superior instruction following, text...",
-      "pricing": {
-        "prompt": "0.0000025",
-        "completion": "0.000002",
-        "image_output": "0.000008",
-        "web_search": "0.01",
-        "input_cache_read": "0.00000025"
-      },
-      "context_length": 400000,
-      "architecture": {
-        "modality": "text+image+file->text+image",
-        "tokenizer": "GPT"
-      },
-      "top_provider": {
-        "name": "",
-        "max_completion_tokens": 128000
       }
     },
     {
@@ -7859,9 +7859,9 @@
       "created": 1754414231,
       "description": "gpt-oss-120b is an open-weight, 117B-parameter Mixture-of-Experts (MoE) language model from OpenAI designed for high-reasoning, agentic, and general-purpose production use cases. It activates 5.1B parameters per forward pass and is optimized...",
       "pricing": {
-        "prompt": "0.00000005",
-        "completion": "0.00000025",
-        "input_cache_read": "0.00000005"
+        "prompt": "0.00000003",
+        "completion": "0.000000187",
+        "input_cache_read": "0.00000003"
       },
       "context_length": 131072,
       "architecture": {
@@ -7898,9 +7898,9 @@
       "created": 1754414229,
       "description": "gpt-oss-20b is an open-weight 21B parameter model released by OpenAI under the Apache 2.0 license. It uses a Mixture-of-Experts (MoE) architecture with 3.6B active parameters per forward pass, optimized for...",
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.0000003",
-        "input_cache_read": "0.0000000375"
+        "prompt": "0.00000017",
+        "completion": "0.00000036",
+        "input_cache_read": "0.00000009"
       },
       "context_length": 131072,
       "architecture": {
@@ -8294,68 +8294,6 @@
       }
     },
     {
-      "id": "google/gemini-2.5-flash",
-      "name": "Google: Gemini 2.5 Flash",
-      "created": 1750172488,
-      "description": "Gemini 2.5 Flash is Google's state-of-the-art workhorse model, specifically designed for advanced reasoning, coding, mathematics, and scientific tasks. It includes built-in \"thinking\" capabilities, enabling it to provide responses with greater...",
-      "pricing": {
-        "prompt": "0.0000003",
-        "completion": "0.0000025",
-        "image": "0.0000003",
-        "audio": "0.000001",
-        "input_audio_cache": "0.0000001",
-        "web_search": "0.014",
-        "internal_reasoning": "0.0000025",
-        "input_cache_read": "0.00000003",
-        "input_cache_write": "0.0000000833333333333333"
-      },
-      "context_length": 1048576,
-      "architecture": {
-        "modality": "text+image+file+audio+video->text",
-        "tokenizer": "Gemini"
-      },
-      "top_provider": {
-        "name": "",
-        "max_completion_tokens": 65535
-      }
-    },
-    {
-      "id": "google/gemini-2.5-pro",
-      "name": "Google: Gemini 2.5 Pro",
-      "created": 1750169544,
-      "description": "Gemini 2.5 Pro is Google\u2019s state-of-the-art AI model designed for advanced reasoning, coding, mathematics, and scientific tasks. It employs \u201cthinking\u201d capabilities, enabling it to reason through responses with enhanced accuracy...",
-      "pricing": {
-        "prompt": "0.00000125",
-        "completion": "0.00001",
-        "image": "0.00000125",
-        "audio": "0.00000125",
-        "input_audio_cache": "0.000000125",
-        "web_search": "0.014",
-        "internal_reasoning": "0.00001",
-        "input_cache_read": "0.000000125",
-        "input_cache_write": "0.000000375",
-        "overrides": [
-          {
-            "min_prompt_tokens": 200000,
-            "prompt": "0.0000025",
-            "completion": "0.000015",
-            "audio": "0.0000025",
-            "input_audio_cache": "0.00000025",
-            "input_cache_read": "0.00000025"
-          }
-        ]
-      },
-      "context_length": 1048576,
-      "architecture": {
-        "modality": "text+image+file+audio+video->text",
-        "tokenizer": "Gemini"
-      },
-      "top_provider": {
-        "name": "",
-        "max_completion_tokens": 65536
-      }
-    },
-    {
       "id": "openai/o3-pro",
       "name": "OpenAI: o3 Pro",
       "created": 1749598352,
@@ -8673,9 +8611,8 @@
       "created": 1741905510,
       "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,...",
       "pricing": {
-        "prompt": "0.00000004",
-        "completion": "0.00000005",
-        "input_cache_read": "0.00000002"
+        "prompt": "0.00000005",
+        "completion": "0.0000001"
       },
       "context_length": 131072,
       "architecture": {
@@ -8684,7 +8621,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 117964
+        "max_completion_tokens": 16384
       }
     },
     {
@@ -9282,25 +9219,6 @@
       }
     },
     {
-      "id": "sao10k/l3.1-euryale-70b",
-      "name": "Sao10K: Llama 3.1 Euryale 70B v2.2",
-      "created": 1724803200,
-      "description": "Euryale L3.1 70B v2.2 is a model focused on creative roleplay from [Sao10k](https://ko-fi.com/sao10k). It is the successor of [Euryale L3 70B v2.1](/models/sao10k/l3-euryale-70b).",
-      "pricing": {
-        "prompt": "0.00000085",
-        "completion": "0.00000085"
-      },
-      "context_length": 131072,
-      "architecture": {
-        "modality": "text->text",
-        "tokenizer": "Llama3"
-      },
-      "top_provider": {
-        "name": "",
-        "max_completion_tokens": 16384
-      }
-    },
-    {
       "id": "sao10k/l3-lunaris-8b",
       "name": "Sao10K: Llama 3 8B Lunaris",
       "created": 1723507200,
@@ -9797,25 +9715,6 @@
       "context_length": 200000,
       "architecture": {
         "modality": "text+image->text",
-        "tokenizer": "Router"
-      },
-      "top_provider": {
-        "name": "",
-        "max_completion_tokens": null
-      }
-    },
-    {
-      "id": "openrouter/bodybuilder",
-      "name": "Body Builder (beta)",
-      "created": 1764903653,
-      "description": "Transform your natural language requests into structured OpenRouter API request objects. Describe what you want to accomplish with AI models, and Body Builder will construct the appropriate API calls. Example:...",
-      "pricing": {
-        "prompt": "-1",
-        "completion": "-1"
-      },
-      "context_length": 128000,
-      "architecture": {
-        "modality": "text->text",
         "tokenizer": "Router"
       },
       "top_provider": {
