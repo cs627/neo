@@ -1,20 +1,7 @@
 {
-  "fetched_at": "2026-12-02T01:01:05Z",
+  "fetched_at": "2026-12-03T01:00:59Z",
   "total": 50,
   "models": [
-    {
-      "name": "models/gemini-2.5-flash",
-      "description": "Stable version of Gemini 2.5 Flash, our mid-size multimodal model that supports up to 1 million tokens, released in June of 2025.",
-      "displayName": "Gemini 2.5 Flash",
-      "supportedMethods": [
-        "generateContent",
-        "countTokens",
-        "createCachedContent",
-        "batchGenerateContent"
-      ],
-      "inputTokenLimit": 1048576,
-      "outputTokenLimit": 65536
-    },
     {
       "name": "models/gemini-2.5-flash-preview-tts",
       "description": "Gemini 2.5 Flash Preview TTS",
@@ -103,6 +90,19 @@
       "name": "models/gemini-2.5-pro",
       "description": "Stable release (June 17th, 2025) of Gemini 2.5 Pro",
       "displayName": "Gemini 2.5 Pro",
+      "supportedMethods": [
+        "generateContent",
+        "countTokens",
+        "createCachedContent",
+        "batchGenerateContent"
+      ],
+      "inputTokenLimit": 1048576,
+      "outputTokenLimit": 65536
+    },
+    {
+      "name": "models/gemini-2.5-flash",
+      "description": "Stable version of Gemini 2.5 Flash, our mid-size multimodal model that supports up to 1 million tokens, released in June of 2025.",
+      "displayName": "Gemini 2.5 Flash",
       "supportedMethods": [
         "generateContent",
         "countTokens",
