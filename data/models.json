@@ -1,7 +1,27 @@
 {
-  "fetched_at": "2026-12-03T01:00:59Z",
-  "total": 437,
+  "fetched_at": "2026-12-04T01:00:34Z",
+  "total": 436,
   "models": [
+    {
+      "id": "minimax/minimax-m4",
+      "name": "MiniMax: MiniMax M4",
+      "created": 1796311489,
+      "description": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software engineering, long-horizon...",
+      "pricing": {
+        "prompt": "0.0000008",
+        "completion": "0.0000031",
+        "input_cache_read": "0.00000005"
+      },
+      "context_length": 1000000,
+      "architecture": {
+        "modality": "text+image+video->text",
+        "tokenizer": "Other"
+      },
+      "top_provider": {
+        "name": "",
+        "max_completion_tokens": 524288
+      }
+    },
     {
       "id": "~recursive/flint-latest:free",
       "name": "Recursive: Flint Latest (free)",
@@ -68,7 +88,6 @@
       "pricing": {
         "prompt": "0.000001",
         "completion": "0.000003",
-        "web_search": "0.01",
         "input_cache_read": "0.00000003"
       },
       "context_length": 1048576,
@@ -208,7 +227,7 @@
         "completion": "0.0000027",
         "input_cache_read": "0.0000001"
       },
-      "context_length": 1000000,
+      "context_length": 1048576,
       "architecture": {
         "modality": "text+image+video->text",
         "tokenizer": "Other"
@@ -260,9 +279,9 @@
     },
     {
       "id": "upstage/solar-mini-4-5",
-      "name": "Upstage: Solar Mini 4.5 (Preview)",
+      "name": "Upstage: Solar Mini 4.5",
       "created": 1795562304,
-      "description": "Solar Mini 4.5 is Upstage's compact language model, built on a proprietary mixture-of-experts architecture with 35B total and 3B active parameters and a 524K context window. It is a step...",
+      "description": "Solar Mini 4.5 is Upstage's compact language model, built on a proprietary mixture-of-experts architecture with 34B total and 3B active parameters and a 524K context window. It is a step...",
       "pricing": {
         "prompt": "0.00000001",
         "completion": "0.00000004",
@@ -935,7 +954,6 @@
       "pricing": {
         "prompt": "0.0000001",
         "completion": "0.0000005",
-        "web_search": "0.01",
         "input_cache_read": "0.000000004"
       },
       "context_length": 1048576,
@@ -1136,6 +1154,25 @@
         "prompt": "0.00000007",
         "completion": "0.0000005",
         "input_cache_read": "0.00000003"
+      },
+      "context_length": 1048576,
+      "architecture": {
+        "modality": "text+image->text",
+        "tokenizer": "Other"
+      },
+      "top_provider": {
+        "name": "",
+        "max_completion_tokens": 943718
+      }
+    },
+    {
+      "id": "particle-ai/particle-1:free",
+      "name": "Particle AI: Particle-1 (free)",
+      "created": 1793207893,
+      "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
       },
       "context_length": 1048576,
       "architecture": {
@@ -1433,9 +1470,9 @@
       "created": 1792160499,
       "description": "Beam 1.0 is Reflection's open-weight reasoning model for coding and long-horizon agentic workflows. It uses a sparse mixture-of-experts architecture with 501B total and 23B active parameters per token, and a...",
       "pricing": {
-        "prompt": "0.00000025",
+        "prompt": "0.0000003",
         "completion": "0.000001",
-        "input_cache_read": "0.00000005"
+        "input_cache_read": "0.00000004"
       },
       "context_length": 1048576,
       "architecture": {
@@ -1444,7 +1481,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 131072
+        "max_completion_tokens": 943718
       }
     },
     {
@@ -1644,7 +1681,6 @@
       "pricing": {
         "prompt": "0.000004",
         "completion": "0.00002",
-        "web_search": "0.01",
         "input_cache_read": "0.0000002"
       },
       "context_length": 1048576,
@@ -1655,26 +1691,6 @@
       "top_provider": {
         "name": "",
         "max_completion_tokens": 943718
-      }
-    },
-    {
-      "id": "stepfun/step-5-preview",
-      "name": "StepFun: Step 5 Preview",
-      "created": 1791462849,
-      "description": "Step 5 Preview is StepFun's flagship model for agentic work, built on a sparse Mixture-of-Experts architecture (27B active / 600B total parameters). It performs strongly in software engineering and professional...",
-      "pricing": {
-        "prompt": "0.000001",
-        "completion": "0.0000027",
-        "input_cache_read": "0.0000001"
-      },
-      "context_length": 262144,
-      "architecture": {
-        "modality": "text+image+video->text",
-        "tokenizer": "Other"
-      },
-      "top_provider": {
-        "name": "",
-        "max_completion_tokens": 32768
       }
     },
     {
@@ -2091,26 +2107,6 @@
       "top_provider": {
         "name": "",
         "max_completion_tokens": 32768
-      }
-    },
-    {
-      "id": "upstage/solar-mini4",
-      "name": "Upstage: Solar Mini 4",
-      "created": 1790160358,
-      "description": "Solar Mini 4 is Upstage's compact, cost-efficient language model, a 35B-parameter mixture-of-experts with 3B active parameters and a 524K context window. It is built for agentic use cases where response...",
-      "pricing": {
-        "prompt": "0.00000005",
-        "completion": "0.0000002",
-        "input_cache_read": "0.000000005"
-      },
-      "context_length": 524288,
-      "architecture": {
-        "modality": "text->text",
-        "tokenizer": "Other"
-      },
-      "top_provider": {
-        "name": "",
-        "max_completion_tokens": 131072
       }
     },
     {
@@ -2611,9 +2607,9 @@
       "created": 1789399174,
       "description": "This model always redirects to the latest model in the DeepSeek Pro family.",
       "pricing": {
-        "prompt": "0.0000002475",
+        "prompt": "0.0000003",
         "completion": "0.0000044",
-        "input_cache_read": "0.00000025"
+        "input_cache_read": "0.0000003"
       },
       "context_length": 1048576,
       "architecture": {
@@ -2713,7 +2709,6 @@
       "pricing": {
         "prompt": "0.000008",
         "completion": "0.00004",
-        "web_search": "0.01",
         "input_cache_read": "0.0000004",
         "input_cache_write": "0.00001",
         "overrides": [
@@ -2744,7 +2739,6 @@
       "pricing": {
         "prompt": "0.000002",
         "completion": "0.00001",
-        "web_search": "0.01",
         "input_cache_read": "0.0000001",
         "input_cache_write": "0.0000025",
         "overrides": [
@@ -2775,7 +2769,6 @@
       "pricing": {
         "prompt": "0.000001",
         "completion": "0.000005",
-        "web_search": "0.01",
         "input_cache_read": "0.00000005",
         "input_cache_write": "0.00000125",
         "overrides": [
@@ -2806,7 +2799,6 @@
       "pricing": {
         "prompt": "0.0000001",
         "completion": "0.0000005",
-        "web_search": "0.01",
         "input_cache_read": "0.00000001",
         "input_cache_write": "0.000000125",
         "overrides": [
@@ -2905,7 +2897,7 @@
       "created": 1789021285,
       "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on...",
       "pricing": {
-        "prompt": "0.000000051",
+        "prompt": "0.0000000505",
         "completion": "0.00000048",
         "input_cache_read": "0.000000018"
       },
@@ -3110,7 +3102,6 @@
       "pricing": {
         "prompt": "0.00000125",
         "completion": "0.00000425",
-        "web_search": "0.01",
         "input_cache_read": "0.00000015"
       },
       "context_length": 1048576,
@@ -3463,7 +3454,7 @@
       "pricing": {
         "prompt": "0.0000012",
         "completion": "0.000004",
-        "input_cache_read": "0.0000001"
+        "input_cache_read": "0.00000022"
       },
       "context_length": 1048576,
       "architecture": {
@@ -3671,9 +3662,9 @@
       "created": 1786549364,
       "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
       "pricing": {
-        "prompt": "0.000000275",
-        "completion": "0.0000043",
-        "input_cache_read": "0.000000274"
+        "prompt": "0.0000003",
+        "completion": "0.0000044",
+        "input_cache_read": "0.0000003"
       },
       "context_length": 1048576,
       "architecture": {
@@ -3682,7 +3673,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 943718
+        "max_completion_tokens": 393216
       }
     },
     {
@@ -3749,18 +3740,18 @@
       "created": 1786452751,
       "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that...",
       "pricing": {
-        "prompt": "0.00000005",
+        "prompt": "0.00000006",
         "completion": "0.00000016",
-        "input_cache_read": "0.00000001"
+        "input_cache_read": "0.00000003"
       },
-      "context_length": 1048576,
+      "context_length": 262144,
       "architecture": {
         "modality": "text->text",
         "tokenizer": "Other"
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 943718
+        "max_completion_tokens": 32768
       }
     },
     {
@@ -3808,9 +3799,9 @@
       "created": 1786302394,
       "description": "Muse Glimmer 30B is a dense, open-weight multimodal model from Meta Superintelligence Labs, distilled from Muse Spark and optimized for autonomous agents on consumer hardware. It is suited for long-horizon...",
       "pricing": {
-        "prompt": "0.00000025",
-        "completion": "0.0000011",
-        "input_cache_read": "0.00000003"
+        "prompt": "0.0000003",
+        "completion": "0.0000012",
+        "input_cache_read": "0.00000004"
       },
       "context_length": 131072,
       "architecture": {
@@ -3819,7 +3810,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 117964
+        "max_completion_tokens": 16384
       }
     },
     {
@@ -3889,9 +3880,9 @@
       "created": 1785478908,
       "description": "DeepSeek V4 Flash 0731 is a sparse mixture-of-experts model from DeepSeek, with 13B active parameters out of 284B total. This re-post-trained revision is suited for coding, reasoning, and agent workflows....",
       "pricing": {
-        "prompt": "0.00000013",
-        "completion": "0.00000023",
-        "input_cache_read": "0.000000125"
+        "prompt": "0.0000000458",
+        "completion": "0.00000027",
+        "input_cache_read": "0.000000035"
       },
       "context_length": 1048576,
       "architecture": {
@@ -4651,7 +4642,6 @@
       "pricing": {
         "prompt": "0.000002",
         "completion": "0.000006",
-        "web_search": "0.01",
         "input_cache_read": "0.0000005",
         "input_cache_write": "0",
         "overrides": [
@@ -5447,7 +5437,6 @@
       "pricing": {
         "prompt": "0.00000075",
         "completion": "0.0000045",
-        "web_search": "0.01",
         "input_cache_read": "0.000000075"
       },
       "context_length": 400000,
@@ -5617,9 +5606,9 @@
       "created": 1777260255,
       "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
       "pricing": {
-        "prompt": "0.000000117",
-        "completion": "0.000000875",
-        "input_cache_read": "0.000000105"
+        "prompt": "0.000000116",
+        "completion": "0.000000867",
+        "input_cache_read": "0.000000104"
       },
       "context_length": 262144,
       "architecture": {
@@ -5713,8 +5702,8 @@
       "created": 1777000679,
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
       "pricing": {
-        "prompt": "0.000000888188",
-        "completion": "0.0000015082",
+        "prompt": "0.00000089",
+        "completion": "0.0000015069",
         "input_cache_read": "0.0000002"
       },
       "context_length": 1048576,
@@ -6267,9 +6256,9 @@
       "created": 1773152396,
       "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design...",
       "pricing": {
-        "prompt": "0.000000085",
-        "completion": "0.000000125",
-        "input_cache_read": "0.0000000765"
+        "prompt": "0.000000083",
+        "completion": "0.000000122",
+        "input_cache_read": "0.000000075"
       },
       "context_length": 262144,
       "architecture": {
@@ -6891,7 +6880,6 @@
       "pricing": {
         "prompt": "0.00000175",
         "completion": "0.000014",
-        "web_search": "0.01",
         "input_cache_read": "0.000000175"
       },
       "context_length": 400000,
@@ -7101,7 +7089,6 @@
       "pricing": {
         "prompt": "0.00000125",
         "completion": "0.00001",
-        "web_search": "0.01",
         "input_cache_read": "0.000000125"
       },
       "context_length": 400000,
@@ -7259,9 +7246,9 @@
       "created": 1764594642,
       "description": "DeepSeek-V3.2 is a large language model designed to harmonize high computational efficiency with strong reasoning and agentic tool-use performance. It introduces DeepSeek Sparse Attention (DSA), a fine-grained sparse attention mechanism...",
       "pricing": {
-        "prompt": "0.00000026",
-        "completion": "0.00000038",
-        "input_cache_read": "0.00000013"
+        "prompt": "0.00000028",
+        "completion": "0.00000042",
+        "input_cache_read": "0.000000028"
       },
       "context_length": 163840,
       "architecture": {
@@ -7270,7 +7257,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 147456
+        "max_completion_tokens": 65536
       }
     },
     {
@@ -7352,7 +7339,6 @@
       "pricing": {
         "prompt": "0.00000125",
         "completion": "0.00001",
-        "web_search": "0.01",
         "input_cache_read": "0.00000013"
       },
       "context_length": 400000,
@@ -7373,7 +7359,6 @@
       "pricing": {
         "prompt": "0.00000025",
         "completion": "0.000002",
-        "web_search": "0.01",
         "input_cache_read": "0.00000003"
       },
       "context_length": 400000,
@@ -8275,26 +8260,6 @@
       }
     },
     {
-      "id": "tngtech/deepseek-r1t2-chimera",
-      "name": "TNG: DeepSeek R1T2 Chimera",
-      "created": 1751986985,
-      "description": "DeepSeek-TNG-R1T2-Chimera is the second-generation Chimera model from TNG Tech. It is a 671 B-parameter mixture-of-experts text-generation model assembled from DeepSeek-AI\u2019s R1-0528, R1, and V3-0324 checkpoints with an Assembly-of-Experts merge. The...",
-      "pricing": {
-        "prompt": "0.000001",
-        "completion": "0.000002625",
-        "input_cache_read": "0.00000002"
-      },
-      "context_length": 131072,
-      "architecture": {
-        "modality": "text->text",
-        "tokenizer": "DeepSeek"
-      },
-      "top_provider": {
-        "name": "",
-        "max_completion_tokens": 32768
-      }
-    },
-    {
       "id": "morph/morph-v3-large",
       "name": "Morph: Morph V3 Large",
       "created": 1751910858,
@@ -8612,7 +8577,6 @@
       "pricing": {
         "prompt": "0.0000001",
         "completion": "0.0000004",
-        "web_search": "0.01",
         "input_cache_read": "0.00000003"
       },
       "context_length": 1047576,
