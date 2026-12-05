@@ -1,7 +1,27 @@
 {
-  "fetched_at": "2026-12-04T01:00:34Z",
-  "total": 436,
+  "fetched_at": "2026-12-05T01:00:37Z",
+  "total": 435,
   "models": [
+    {
+      "id": "qwen/qwen4-35b-a3b",
+      "name": "Qwen: Qwen4 35B A3B",
+      "created": 1796350868,
+      "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and...",
+      "pricing": {
+        "prompt": "0.00000006",
+        "completion": "0.00000036",
+        "input_cache_read": "0.000000003"
+      },
+      "context_length": 1048576,
+      "architecture": {
+        "modality": "text+image+video->text",
+        "tokenizer": "Qwen"
+      },
+      "top_provider": {
+        "name": "",
+        "max_completion_tokens": 65536
+      }
+    },
     {
       "id": "minimax/minimax-m4",
       "name": "MiniMax: MiniMax M4",
@@ -234,7 +254,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 64000
+        "max_completion_tokens": 943718
       }
     },
     {
@@ -1071,18 +1091,18 @@
       "created": 1793818990,
       "description": "Ripple-65B-Preview by ricursiveAI, a 65B model with native tool calling, served in BF16.",
       "pricing": {
-        "prompt": "0.0000001",
-        "completion": "0.0000003",
-        "input_cache_read": "0.000000025"
+        "prompt": "0.0000002",
+        "completion": "0.0000006",
+        "input_cache_read": "0.00000002"
       },
-      "context_length": 1048576,
+      "context_length": 131072,
       "architecture": {
         "modality": "text->text",
         "tokenizer": "Other"
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 131072
+        "max_completion_tokens": 117964
       }
     },
     {
@@ -1091,9 +1111,9 @@
       "created": 1793766031,
       "description": "The official release of Hy4 delivers comprehensive and substantial improvements over Hy4 Preview, with particularly strong gains in agentic capabilities and performance across a wide range of long-horizon, real-world productivity...",
       "pricing": {
-        "prompt": "0.000000417",
-        "completion": "0.0000012505",
-        "input_cache_read": "0.000000021"
+        "prompt": "0.000000834",
+        "completion": "0.000002501",
+        "input_cache_read": "0.000000042"
       },
       "context_length": 1048576,
       "architecture": {
@@ -1102,7 +1122,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 65536
+        "max_completion_tokens": 943718
       }
     },
     {
@@ -1681,6 +1701,7 @@
       "pricing": {
         "prompt": "0.000004",
         "completion": "0.00002",
+        "web_search": "0.0025",
         "input_cache_read": "0.0000002"
       },
       "context_length": 1048576,
@@ -1806,9 +1827,9 @@
       "created": 1790950024,
       "description": "Ling 3.1 Flash is a hybrid reasoning mixture-of-experts model from inclusionAI, with 25B active parameters out of 560B total.",
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.000000225",
-        "input_cache_read": "0.000000015"
+        "prompt": "0.0000003",
+        "completion": "0.0000009",
+        "input_cache_read": "0.00000006"
       },
       "context_length": 1048576,
       "architecture": {
@@ -2607,9 +2628,9 @@
       "created": 1789399174,
       "description": "This model always redirects to the latest model in the DeepSeek Pro family.",
       "pricing": {
-        "prompt": "0.0000003",
+        "prompt": "0.0000001307",
         "completion": "0.0000044",
-        "input_cache_read": "0.0000003"
+        "input_cache_read": "0.00000013"
       },
       "context_length": 1048576,
       "architecture": {
@@ -2897,7 +2918,7 @@
       "created": 1789021285,
       "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on...",
       "pricing": {
-        "prompt": "0.0000000505",
+        "prompt": "0.0000000503",
         "completion": "0.00000048",
         "input_cache_read": "0.000000018"
       },
@@ -3662,9 +3683,9 @@
       "created": 1786549364,
       "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
       "pricing": {
-        "prompt": "0.0000003",
+        "prompt": "0.0000001307",
         "completion": "0.0000044",
-        "input_cache_read": "0.0000003"
+        "input_cache_read": "0.00000013"
       },
       "context_length": 1048576,
       "architecture": {
@@ -3860,7 +3881,7 @@
       "created": 1785606009,
       "description": "This model always redirects to the latest model in the DeepSeek V4 Flash family.",
       "pricing": {
-        "prompt": "0.0000000456",
+        "prompt": "0.0000000458",
         "completion": "0.00000027",
         "input_cache_read": "0.000000035"
       },
@@ -3871,7 +3892,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 384000
+        "max_completion_tokens": 943718
       }
     },
     {
@@ -4187,7 +4208,7 @@
       "description": "Kimi K3 is a 2.8T parameter open-weight multimodal reasoning model from Moonshot AI. It is suited for complex coding, knowledge work, and long-horizon agentic workflows, and is particularly strong at...",
       "pricing": {
         "prompt": "0.000000192",
-        "completion": "0.000016",
+        "completion": "0.0000159",
         "input_cache_read": "0.000000182"
       },
       "context_length": 1048576,
@@ -5606,9 +5627,9 @@
       "created": 1777260255,
       "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
       "pricing": {
-        "prompt": "0.000000116",
-        "completion": "0.000000867",
-        "input_cache_read": "0.000000104"
+        "prompt": "0.00000012",
+        "completion": "0.0000009",
+        "input_cache_read": "0.000000108"
       },
       "context_length": 262144,
       "architecture": {
@@ -5702,9 +5723,9 @@
       "created": 1777000679,
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
       "pricing": {
-        "prompt": "0.00000089",
-        "completion": "0.0000015069",
-        "input_cache_read": "0.0000002"
+        "prompt": "0.00000058488",
+        "completion": "0.0000015216",
+        "input_cache_read": "0.00000022"
       },
       "context_length": 1048576,
       "architecture": {
@@ -5787,9 +5808,9 @@
       "created": 1776699402,
       "description": "Kimi K2.6 is Moonshot AI's next-generation multimodal model, designed for long-horizon coding, coding-driven UI/UX generation, and multi-agent orchestration. It handles complex end-to-end coding tasks across Python, Rust, and Go, and...",
       "pricing": {
-        "prompt": "0.00000065",
-        "completion": "0.00000341",
-        "input_cache_read": "0.00000015"
+        "prompt": "0.00000095",
+        "completion": "0.000004",
+        "input_cache_read": "0.00000016"
       },
       "context_length": 262144,
       "architecture": {
@@ -5850,9 +5871,9 @@
       "created": 1775227989,
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference \u2014 delivering near-31B quality at...",
       "pricing": {
-        "prompt": "0.0000000765",
-        "completion": "0.000000255",
-        "input_cache_read": "0.0000000425"
+        "prompt": "0.0000000675",
+        "completion": "0.000000225",
+        "input_cache_read": "0.0000000375"
       },
       "context_length": 262144,
       "architecture": {
@@ -6256,9 +6277,9 @@
       "created": 1773152396,
       "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design...",
       "pricing": {
-        "prompt": "0.000000083",
-        "completion": "0.000000122",
-        "input_cache_read": "0.000000075"
+        "prompt": "0.000000085",
+        "completion": "0.000000125",
+        "input_cache_read": "0.0000000765"
       },
       "context_length": 262144,
       "architecture": {
@@ -7107,8 +7128,8 @@
       "created": 1764696672,
       "description": "Nova 2 Lite is a fast, cost-effective reasoning model for everyday workloads that can process text, images, and videos to generate text. Nova 2 Lite demonstrates standout capabilities in processing...",
       "pricing": {
-        "prompt": "0.0000003",
-        "completion": "0.0000025"
+        "prompt": "0.00000033",
+        "completion": "0.00000275"
       },
       "context_length": 1000000,
       "architecture": {
@@ -7246,9 +7267,9 @@
       "created": 1764594642,
       "description": "DeepSeek-V3.2 is a large language model designed to harmonize high computational efficiency with strong reasoning and agentic tool-use performance. It introduces DeepSeek Sparse Attention (DSA), a fine-grained sparse attention mechanism...",
       "pricing": {
-        "prompt": "0.00000028",
-        "completion": "0.00000042",
-        "input_cache_read": "0.000000028"
+        "prompt": "0.000000259",
+        "completion": "0.0000008",
+        "input_cache_read": "0.00000014"
       },
       "context_length": 163840,
       "architecture": {
@@ -7257,7 +7278,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 65536
+        "max_completion_tokens": 147456
       }
     },
     {
@@ -7940,9 +7961,8 @@
       "created": 1754414231,
       "description": "gpt-oss-120b is an open-weight, 117B-parameter Mixture-of-Experts (MoE) language model from OpenAI designed for high-reasoning, agentic, and general-purpose production use cases. It activates 5.1B parameters per forward pass and is optimized...",
       "pricing": {
-        "prompt": "0.00000003",
-        "completion": "0.000000187",
-        "input_cache_read": "0.00000003"
+        "prompt": "0.00000009",
+        "completion": "0.00000036"
       },
       "context_length": 131072,
       "architecture": {
@@ -8257,6 +8277,26 @@
       "top_provider": {
         "name": "",
         "max_completion_tokens": 8192
+      }
+    },
+    {
+      "id": "tngtech/deepseek-r1t2-chimera",
+      "name": "TNG: DeepSeek R1T2 Chimera",
+      "created": 1751986985,
+      "description": "DeepSeek-TNG-R1T2-Chimera is the second-generation Chimera model from TNG Tech. It is a 671 B-parameter mixture-of-experts text-generation model assembled from DeepSeek-AI\u2019s R1-0528, R1, and V3-0324 checkpoints with an Assembly-of-Experts merge. The...",
+      "pricing": {
+        "prompt": "0.000001",
+        "completion": "0.000002625",
+        "input_cache_read": "0.00000002"
+      },
+      "context_length": 131072,
+      "architecture": {
+        "modality": "text->text",
+        "tokenizer": "DeepSeek"
+      },
+      "top_provider": {
+        "name": "",
+        "max_completion_tokens": 32768
       }
     },
     {
@@ -9184,26 +9224,6 @@
       }
     },
     {
-      "id": "anthracite-org/magnum-v4-72b",
-      "name": "Magnum v4 72B",
-      "created": 1729555200,
-      "description": "This is a series of models designed to replicate the prose quality of the Claude 3 models, specifically Sonnet(https://openrouter.ai/anthropic/claude-3.5-sonnet) and Opus(https://openrouter.ai/anthropic/claude-3-opus).\n\nThe model is fine-tuned on top of [Qwen2.5 72B](https://openrouter.ai/qwen/qwen-",
-      "pricing": {
-        "prompt": "0.0000025",
-        "completion": "0.000005",
-        "input_cache_read": "0.0000025"
-      },
-      "context_length": 32768,
-      "architecture": {
-        "modality": "text->text",
-        "tokenizer": "Qwen"
-      },
-      "top_provider": {
-        "name": "",
-        "max_completion_tokens": 4096
-      }
-    },
-    {
       "id": "meta-llama/llama-3.2-3b-instruct",
       "name": "Meta: Llama 3.2 3B Instruct",
       "created": 1727222400,
@@ -9553,63 +9573,22 @@
       }
     },
     {
-      "id": "mancer/weaver",
-      "name": "Mancer: Weaver (alpha)",
-      "created": 1690934400,
-      "description": "An attempt to recreate Claude-style verbosity, but don't expect the same level of coherence or memory. Meant for use in roleplay/narrative situations.",
-      "pricing": {
-        "prompt": "0.0000003",
-        "completion": "0.0000005",
-        "input_cache_read": "0.0000003"
-      },
-      "context_length": 8000,
-      "architecture": {
-        "modality": "text->text",
-        "tokenizer": "Llama2"
-      },
-      "top_provider": {
-        "name": "",
-        "max_completion_tokens": 6000
-      }
-    },
-    {
-      "id": "undi95/remm-slerp-l2-13b",
-      "name": "ReMM SLERP 13B",
-      "created": 1689984000,
-      "description": "A recreation trial of the original MythoMax-L2-B13 but with updated models. #merge",
-      "pricing": {
-        "prompt": "0.0000003",
-        "completion": "0.0000005",
-        "input_cache_read": "0.0000002"
-      },
-      "context_length": 6144,
-      "architecture": {
-        "modality": "text->text",
-        "tokenizer": "Llama2"
-      },
-      "top_provider": {
-        "name": "",
-        "max_completion_tokens": 5529
-      }
-    },
-    {
       "id": "gryphe/mythomax-l2-13b",
       "name": "MythoMax 13B",
       "created": 1688256000,
       "description": "One of the highest performing and most popular fine-tunes of Llama 2 13B, with rich descriptions and roleplay. #merge",
       "pricing": {
-        "prompt": "0.0000003",
-        "completion": "0.0000005",
-        "input_cache_read": "0.0000002"
+        "prompt": "0.00000008",
+        "completion": "0.00000011"
       },
-      "context_length": 8192,
+      "context_length": 4096,
       "architecture": {
         "modality": "text->text",
         "tokenizer": "Llama2"
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 7372
+        "max_completion_tokens": 3686
       }
     },
     {
