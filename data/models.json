@@ -1,7 +1,26 @@
 {
-  "fetched_at": "2026-12-05T01:00:37Z",
-  "total": 435,
+  "fetched_at": "2026-12-06T01:00:33Z",
+  "total": 428,
   "models": [
+    {
+      "id": "stealth/tinsel-alpha",
+      "name": "Tinsel Alpha",
+      "created": 1796352012,
+      "description": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow,...",
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      },
+      "context_length": 1048576,
+      "architecture": {
+        "modality": "text+image+file+audio+video->text",
+        "tokenizer": "Other"
+      },
+      "top_provider": {
+        "name": "",
+        "max_completion_tokens": 943718
+      }
+    },
     {
       "id": "qwen/qwen4-35b-a3b",
       "name": "Qwen: Qwen4 35B A3B",
@@ -1335,7 +1354,7 @@
       "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D...",
       "pricing": {
         "prompt": "0.000000253",
-        "completion": "0.0000088",
+        "completion": "0.0000081",
         "input_cache_read": "0.00000018"
       },
       "context_length": 1048576,
@@ -3901,9 +3920,9 @@
       "created": 1785478908,
       "description": "DeepSeek V4 Flash 0731 is a sparse mixture-of-experts model from DeepSeek, with 13B active parameters out of 284B total. This re-post-trained revision is suited for coding, reasoning, and agent workflows....",
       "pricing": {
-        "prompt": "0.0000000458",
-        "completion": "0.00000027",
-        "input_cache_read": "0.000000035"
+        "prompt": "0.00000006",
+        "completion": "0.00000018",
+        "input_cache_read": "0.000000015"
       },
       "context_length": 1048576,
       "architecture": {
@@ -3912,7 +3931,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 943718
+        "max_completion_tokens": 384000
       }
     },
     {
@@ -5627,9 +5646,9 @@
       "created": 1777260255,
       "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
       "pricing": {
-        "prompt": "0.00000012",
-        "completion": "0.0000009",
-        "input_cache_read": "0.000000108"
+        "prompt": "0.000000116",
+        "completion": "0.000000867",
+        "input_cache_read": "0.000000104"
       },
       "context_length": 262144,
       "architecture": {
@@ -5723,9 +5742,9 @@
       "created": 1777000679,
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
       "pricing": {
-        "prompt": "0.00000058488",
-        "completion": "0.0000015216",
-        "input_cache_read": "0.00000022"
+        "prompt": "0.00000089",
+        "completion": "0.0000015069",
+        "input_cache_read": "0.0000002"
       },
       "context_length": 1048576,
       "architecture": {
@@ -7044,26 +7063,6 @@
       }
     },
     {
-      "id": "mistralai/devstral-2512",
-      "name": "Mistral: Devstral 2 2512",
-      "created": 1765285419,
-      "description": "Devstral 2 is a state-of-the-art open-source model by Mistral AI specializing in agentic coding. It is a 123B-parameter dense transformer model supporting a 256K context window. Devstral 2 supports exploring...",
-      "pricing": {
-        "prompt": "0.0000004",
-        "completion": "0.000002",
-        "input_cache_read": "0.00000004"
-      },
-      "context_length": 262144,
-      "architecture": {
-        "modality": "text+file->text",
-        "tokenizer": "Mistral"
-      },
-      "top_provider": {
-        "name": "",
-        "max_completion_tokens": 209715
-      }
-    },
-    {
       "id": "relace/relace-search",
       "name": "Relace: Relace Search",
       "created": 1765213560,
@@ -7999,9 +7998,9 @@
       "created": 1754414229,
       "description": "gpt-oss-20b is an open-weight 21B parameter model released by OpenAI under the Apache 2.0 license. It uses a Mixture-of-Experts (MoE) architecture with 3.6B active parameters per forward pass, optimized for...",
       "pricing": {
-        "prompt": "0.00000017",
-        "completion": "0.00000036",
-        "input_cache_read": "0.00000009"
+        "prompt": "0.00000003",
+        "completion": "0.00000013",
+        "input_cache_read": "0.00000003"
       },
       "context_length": 131072,
       "architecture": {
@@ -8010,7 +8009,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 65536
+        "max_completion_tokens": 117964
       }
     },
     {
@@ -8884,26 +8883,6 @@
       }
     },
     {
-      "id": "mistralai/mistral-saba",
-      "name": "Mistral: Saba",
-      "created": 1739803239,
-      "description": "Mistral Saba is a 24B-parameter language model specifically designed for the Middle East and South Asia, delivering accurate and contextually relevant responses while maintaining efficient performance. Trained on curated regional...",
-      "pricing": {
-        "prompt": "0.0000002",
-        "completion": "0.0000006",
-        "input_cache_read": "0.00000002"
-      },
-      "context_length": 32768,
-      "architecture": {
-        "modality": "text+file->text",
-        "tokenizer": "Mistral"
-      },
-      "top_provider": {
-        "name": "",
-        "max_completion_tokens": 26214
-      }
-    },
-    {
       "id": "aion-labs/aion-rp-llama-3.1-8b",
       "name": "AionLabs: Aion-RP 1.0 (8B)",
       "created": 1738696718,
@@ -9036,8 +9015,8 @@
       "created": 1735241320,
       "description": "DeepSeek-V3 is the latest model from the DeepSeek team, building upon the instruction following and coding abilities of the previous versions. Pre-trained on nearly 15 trillion tokens, the reported evaluations...",
       "pricing": {
-        "prompt": "0.0000002574",
-        "completion": "0.0000010287"
+        "prompt": "0.00000032",
+        "completion": "0.00000089"
       },
       "context_length": 163840,
       "architecture": {
@@ -9046,7 +9025,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 16000
+        "max_completion_tokens": 16384
       }
     },
     {
@@ -9163,26 +9142,6 @@
       "top_provider": {
         "name": "",
         "max_completion_tokens": 16384
-      }
-    },
-    {
-      "id": "mistralai/mistral-large-2407",
-      "name": "Mistral Large 2407",
-      "created": 1731978415,
-      "description": "This is Mistral AI's flagship model, Mistral Large 2 (version mistral-large-2407). It's a proprietary weights-available model and excels at reasoning, code, JSON, chat, and more. Read the launch announcement [here](https://mistral.ai/news/mistral-large-2407/)....",
-      "pricing": {
-        "prompt": "0.000002",
-        "completion": "0.000006",
-        "input_cache_read": "0.0000002"
-      },
-      "context_length": 131072,
-      "architecture": {
-        "modality": "text+file->text",
-        "tokenizer": "Mistral"
-      },
-      "top_provider": {
-        "name": "",
-        "max_completion_tokens": 104857
       }
     },
     {
@@ -9495,84 +9454,6 @@
       }
     },
     {
-      "id": "mistralai/mixtral-8x22b-instruct",
-      "name": "Mistral: Mixtral 8x22B Instruct",
-      "created": 1713312000,
-      "description": "Mistral's official instruct fine-tuned version of [Mixtral 8x22B](/models/mistralai/mixtral-8x22b). It uses 39B active parameters out of 141B, offering unparalleled cost efficiency for its size. Its strengths include: - strong math, coding,...",
-      "pricing": {
-        "prompt": "0.000002",
-        "completion": "0.000006",
-        "input_cache_read": "0.0000002"
-      },
-      "context_length": 65536,
-      "architecture": {
-        "modality": "text+file->text",
-        "tokenizer": "Mistral"
-      },
-      "top_provider": {
-        "name": "",
-        "max_completion_tokens": 52428
-      }
-    },
-    {
-      "id": "mistralai/mistral-large",
-      "name": "Mistral Large",
-      "created": 1708905600,
-      "description": "This is Mistral AI's flagship model, Mistral Large 2 (version `mistral-large-2407`). It's a proprietary weights-available model and excels at reasoning, code, JSON, chat, and more. Read the launch announcement [here](https://mistral.ai/news/mistral-large-2407/)....",
-      "pricing": {
-        "prompt": "0.000002",
-        "completion": "0.000006",
-        "input_cache_read": "0.0000002"
-      },
-      "context_length": 128000,
-      "architecture": {
-        "modality": "text+file->text",
-        "tokenizer": "Mistral"
-      },
-      "top_provider": {
-        "name": "",
-        "max_completion_tokens": 102400
-      }
-    },
-    {
-      "id": "openai/gpt-3.5-turbo-0613",
-      "name": "OpenAI: GPT-3.5 Turbo (older v0613)",
-      "created": 1706140800,
-      "description": "GPT-3.5 Turbo is OpenAI's fastest model. It can understand and generate natural language or code, and is optimized for chat and traditional completion tasks.\n\nTraining data up to Sep 2021.",
-      "pricing": {
-        "prompt": "0.000001",
-        "completion": "0.000002"
-      },
-      "context_length": 4095,
-      "architecture": {
-        "modality": "text->text",
-        "tokenizer": "GPT"
-      },
-      "top_provider": {
-        "name": "",
-        "max_completion_tokens": 3685
-      }
-    },
-    {
-      "id": "openai/gpt-3.5-turbo-16k",
-      "name": "OpenAI: GPT-3.5 Turbo 16k",
-      "created": 1693180800,
-      "description": "This model offers four times the context length of gpt-3.5-turbo, allowing it to support approximately 20 pages of text in a single request at a higher cost. Training data: up...",
-      "pricing": {
-        "prompt": "0.000003",
-        "completion": "0.000004"
-      },
-      "context_length": 16385,
-      "architecture": {
-        "modality": "text->text",
-        "tokenizer": "GPT"
-      },
-      "top_provider": {
-        "name": "",
-        "max_completion_tokens": 4096
-      }
-    },
-    {
       "id": "gryphe/mythomax-l2-13b",
       "name": "MythoMax 13B",
       "created": 1688256000,
@@ -9589,25 +9470,6 @@
       "top_provider": {
         "name": "",
         "max_completion_tokens": 3686
-      }
-    },
-    {
-      "id": "openai/gpt-4",
-      "name": "OpenAI: GPT-4",
-      "created": 1685232000,
-      "description": "OpenAI's flagship model, GPT-4 is a large-scale multimodal language model capable of solving difficult problems with greater accuracy than previous models due to its broader general knowledge and advanced reasoning...",
-      "pricing": {
-        "prompt": "0.00003",
-        "completion": "0.00006"
-      },
-      "context_length": 8191,
-      "architecture": {
-        "modality": "text->text",
-        "tokenizer": "GPT"
-      },
-      "top_provider": {
-        "name": "",
-        "max_completion_tokens": 4096
       }
     },
     {
