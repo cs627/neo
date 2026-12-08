@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T01:00:31Z",
+  "fetched_at": "2026-12-08T01:05:34Z",
   "total": 434,
   "models": [
     {
@@ -1054,7 +1054,9 @@
       "pricing": {
         "prompt": "0.0000001",
         "completion": "0.0000005",
-        "input_cache_read": "0.000000004"
+        "web_search": "0.0025",
+        "input_cache_read": "0.000000004",
+        "input_cache_write": "0.000000125"
       },
       "context_length": 1048576,
       "architecture": {
@@ -1063,7 +1065,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 524288
+        "max_completion_tokens": 943718
       }
     },
     {
@@ -1454,9 +1456,9 @@
       "created": 1792379569,
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.0000003",
-        "input_cache_read": "0.0000000075",
+        "prompt": "0.00000015",
+        "completion": "0.0000006",
+        "input_cache_read": "0.000000015",
         "overrides": [
           {
             "utc_start": 1500,
@@ -6400,9 +6402,9 @@
       "created": 1773152396,
       "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design...",
       "pricing": {
-        "prompt": "0.000000083",
-        "completion": "0.000000122",
-        "input_cache_read": "0.000000075"
+        "prompt": "0.000000085",
+        "completion": "0.000000125",
+        "input_cache_read": "0.0000000765"
       },
       "context_length": 262144,
       "architecture": {
