@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-07T01:00:29Z",
-  "total": 428,
+  "fetched_at": "2026-12-08T01:00:31Z",
+  "total": 434,
   "models": [
     {
       "id": "stealth/tinsel-alpha",
@@ -30,6 +30,26 @@
         "prompt": "0.00000006",
         "completion": "0.00000036",
         "input_cache_read": "0.000000003"
+      },
+      "context_length": 1048576,
+      "architecture": {
+        "modality": "text+image+video->text",
+        "tokenizer": "Qwen"
+      },
+      "top_provider": {
+        "name": "",
+        "max_completion_tokens": 65536
+      }
+    },
+    {
+      "id": "qwen/qwen4-35b-a3b:tee",
+      "name": "Qwen: Qwen4 35B A3B (TEE)",
+      "created": 1796350868,
+      "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and...",
+      "pricing": {
+        "prompt": "0.000000039",
+        "completion": "0.00000029",
+        "input_cache_read": "0.000000002925"
       },
       "context_length": 1048576,
       "architecture": {
@@ -282,9 +302,9 @@
       "created": 1795705284,
       "description": "LingSante 3.1 Air VL is inclusionAI's medical vision-language model, a 124B total / 5.5B active MoE. It takes text and up to 16 images (scans, skin and meal photos, lab...",
       "pricing": {
-        "prompt": "0.00000006",
-        "completion": "0.00000018",
-        "input_cache_read": "0.000000012"
+        "prompt": "0.00000012",
+        "completion": "0.00000036",
+        "input_cache_read": "0.000000024"
       },
       "context_length": 131072,
       "architecture": {
@@ -362,9 +382,9 @@
       "created": 1795456634,
       "description": "MiMo-V2.6-Flash-MOPD is an updated checkpoint of Xiaomi's MiMo-V2.6-Flash, a Mixture-of-Experts model with 309B total and 15B active parameters, a 1M-token context window, and native multimodal input. It adds a multi-teacher...",
       "pricing": {
-        "prompt": "0.00000025",
-        "completion": "0.0000005",
-        "input_cache_read": "0.000000025"
+        "prompt": "0.0000005",
+        "completion": "0.000001",
+        "input_cache_read": "0.00000005"
       },
       "context_length": 1048576,
       "architecture": {
@@ -382,11 +402,31 @@
       "created": 1795227585,
       "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared...",
       "pricing": {
-        "prompt": "0.00000006",
-        "completion": "0.00000024",
-        "input_cache_read": "0.000000012"
+        "prompt": "0.00000002475",
+        "completion": "0.000000099",
+        "input_cache_read": "0.00000001176"
       },
       "context_length": 1048576,
+      "architecture": {
+        "modality": "text+image->text",
+        "tokenizer": "Other"
+      },
+      "top_provider": {
+        "name": "",
+        "max_completion_tokens": 65536
+      }
+    },
+    {
+      "id": "thinkingmachines/inkling-2-mini:tee",
+      "name": "Thinking Machines: Inkling 2 Mini (TEE)",
+      "created": 1795227585,
+      "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared...",
+      "pricing": {
+        "prompt": "0.000000025",
+        "completion": "0.0000001",
+        "input_cache_read": "0.0000000025"
+      },
+      "context_length": 262144,
       "architecture": {
         "modality": "text+image->text",
         "tokenizer": "Other"
@@ -777,6 +817,26 @@
       }
     },
     {
+      "id": "inclusionai/ling-3.2-flash",
+      "name": "inclusionAI: Ling 3.2 Flash",
+      "created": 1794591958,
+      "description": "Ling 3.2 Flash is a hybrid reasoning model from inclusionAI that accepts text and image input, with a 1M-token context window and up to 200 images per request. Thinking can...",
+      "pricing": {
+        "prompt": "0.0000003",
+        "completion": "0.0000009",
+        "input_cache_read": "0.00000006"
+      },
+      "context_length": 262144,
+      "architecture": {
+        "modality": "text+image->text",
+        "tokenizer": "Other"
+      },
+      "top_provider": {
+        "name": "",
+        "max_completion_tokens": 235929
+      }
+    },
+    {
       "id": "google/gemini-4-hydrogen",
       "name": "Google: Gemini 4 Hydrogen",
       "created": 1794506460,
@@ -829,13 +889,14 @@
       }
     },
     {
-      "id": "baidu/ernie-5.5-flash-preview:free",
-      "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
+      "id": "baidu/ernie-5.5-flash-preview",
+      "name": "Baidu: ERNIE-5.5-Flash-Preview",
       "created": 1794333533,
       "description": "ERNIE 5.5 Flash Preview is the latest foundation model in the ERNIE family, with comprehensive improvements in coding, agentic capabilities, knowledge work, and deep research. It has 280 billion total...",
       "pricing": {
-        "prompt": "0",
-        "completion": "0"
+        "prompt": "0.00000028",
+        "completion": "0.00000113",
+        "input_cache_read": "0.000000028"
       },
       "context_length": 1024000,
       "architecture": {
@@ -1720,7 +1781,6 @@
       "pricing": {
         "prompt": "0.000004",
         "completion": "0.00002",
-        "web_search": "0.0025",
         "input_cache_read": "0.0000002"
       },
       "context_length": 1048576,
@@ -3280,23 +3340,7 @@
       "pricing": {
         "prompt": "0.000000834",
         "completion": "0.000002501",
-        "input_cache_read": "0.000000042",
-        "overrides": [
-          {
-            "utc_start": 0,
-            "utc_end": 1600,
-            "prompt": "0.000000834",
-            "completion": "0.000002501",
-            "input_cache_read": "0.000000042"
-          },
-          {
-            "utc_start": 1600,
-            "utc_end": 0,
-            "prompt": "0.0000007506",
-            "completion": "0.0000022509",
-            "input_cache_read": "0.0000000378"
-          }
-        ]
+        "input_cache_read": "0.000000042"
       },
       "context_length": 1048576,
       "architecture": {
@@ -3305,7 +3349,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 64000
+        "max_completion_tokens": 262144
       }
     },
     {
@@ -3314,8 +3358,8 @@
       "created": 1787817633,
       "description": "This model always redirects to the latest model in the GLM Flash family.",
       "pricing": {
-        "prompt": "0.0000000356",
-        "completion": "0.0000000815",
+        "prompt": "0.0000000399",
+        "completion": "0.0000000784",
         "input_cache_read": "0.00000003"
       },
       "context_length": 1048576,
@@ -3374,8 +3418,8 @@
       "created": 1787752741,
       "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while...",
       "pricing": {
-        "prompt": "0.0000000356",
-        "completion": "0.0000000815",
+        "prompt": "0.0000000399",
+        "completion": "0.0000000784",
         "input_cache_read": "0.00000003"
       },
       "context_length": 1048576,
@@ -4922,6 +4966,26 @@
       }
     },
     {
+      "id": "z-ai/glm-5.2:tee",
+      "name": "Z.ai: GLM 5.2 (TEE)",
+      "created": 1781631930,
+      "description": "GLM 5.2 is a large-scale reasoning model from Z.ai. It supports text input and output with a 1M-token context window, and is suited for long-horizon agent workflows, project-level software engineering,...",
+      "pricing": {
+        "prompt": "0.00000055",
+        "completion": "0.00000175",
+        "input_cache_read": "0.000000055"
+      },
+      "context_length": 1048576,
+      "architecture": {
+        "modality": "text->text",
+        "tokenizer": "Other"
+      },
+      "top_provider": {
+        "name": "",
+        "max_completion_tokens": 65535
+      }
+    },
+    {
       "id": "moonshotai/kimi-k2.7-code",
       "name": "MoonshotAI: Kimi K2.7 Code",
       "created": 1781266361,
@@ -4993,8 +5057,8 @@
       "created": 1780551208,
       "description": "NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE). Built on a hybrid Transformer-Mamba mixture-of-experts architecture, it...",
       "pricing": {
-        "prompt": "0.0000005",
-        "completion": "0.00000215",
+        "prompt": "0.00000025",
+        "completion": "0.000002",
         "input_cache_read": "0.0000001"
       },
       "context_length": 262144,
@@ -5646,9 +5710,9 @@
       "created": 1777260255,
       "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
       "pricing": {
-        "prompt": "0.00000012",
-        "completion": "0.0000009",
-        "input_cache_read": "0.000000108"
+        "prompt": "0.000000117",
+        "completion": "0.000000878",
+        "input_cache_read": "0.000000105"
       },
       "context_length": 262144,
       "architecture": {
@@ -5667,7 +5731,7 @@
       "description": "Qwen3.6 27B is a dense 27-billion-parameter language model from the Qwen Team at Alibaba, released in April 2026. It features hybrid multimodal capabilities \u2014 accepting text, image, and video inputs...",
       "pricing": {
         "prompt": "0.00000025",
-        "completion": "0.000002",
+        "completion": "0.00000243",
         "input_cache_read": "0.000000025"
       },
       "context_length": 262144,
@@ -5885,14 +5949,34 @@
       }
     },
     {
+      "id": "z-ai/glm-5.1:tee",
+      "name": "Z.ai: GLM 5.1 (TEE)",
+      "created": 1775578025,
+      "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on...",
+      "pricing": {
+        "prompt": "0.00000085",
+        "completion": "0.00000275",
+        "input_cache_read": "0.000000085"
+      },
+      "context_length": 202752,
+      "architecture": {
+        "modality": "text->text",
+        "tokenizer": "Other"
+      },
+      "top_provider": {
+        "name": "",
+        "max_completion_tokens": 65535
+      }
+    },
+    {
       "id": "google/gemma-4-26b-a4b-it",
       "name": "Google: Gemma 4 26B A4B ",
       "created": 1775227989,
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference \u2014 delivering near-31B quality at...",
       "pricing": {
-        "prompt": "0.0000000675",
-        "completion": "0.000000225",
-        "input_cache_read": "0.0000000375"
+        "prompt": "0.00000004455",
+        "completion": "0.00000016335",
+        "input_cache_read": "0.0000000125"
       },
       "context_length": 262144,
       "architecture": {
@@ -5921,6 +6005,26 @@
       "top_provider": {
         "name": "",
         "max_completion_tokens": 32768
+      }
+    },
+    {
+      "id": "google/gemma-4-26b-a4b-it:tee",
+      "name": "Google: Gemma 4 26B A4B  (TEE)",
+      "created": 1775227989,
+      "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference \u2014 delivering near-31B quality at...",
+      "pricing": {
+        "prompt": "0.000000045",
+        "completion": "0.000000165",
+        "input_cache_read": "0.0000000045"
+      },
+      "context_length": 262144,
+      "architecture": {
+        "modality": "text+image+video->text",
+        "tokenizer": "Gemma"
+      },
+      "top_provider": {
+        "name": "",
+        "max_completion_tokens": 65536
       }
     },
     {
@@ -6296,9 +6400,9 @@
       "created": 1773152396,
       "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design...",
       "pricing": {
-        "prompt": "0.000000079",
-        "completion": "0.000000116",
-        "input_cache_read": "0.000000071"
+        "prompt": "0.000000083",
+        "completion": "0.000000122",
+        "input_cache_read": "0.000000075"
       },
       "context_length": 262144,
       "architecture": {
@@ -7634,17 +7738,7 @@
         "web_search": "0.01",
         "input_cache_read": "0.0000003",
         "input_cache_write": "0.00000375",
-        "input_cache_write_1h": "0.000006",
-        "overrides": [
-          {
-            "min_prompt_tokens": 200000,
-            "prompt": "0.000006",
-            "completion": "0.0000225",
-            "input_cache_read": "0.0000006",
-            "input_cache_write": "0.0000075",
-            "input_cache_write_1h": "0.000012"
-          }
-        ]
+        "input_cache_write_1h": "0.000006"
       },
       "context_length": 1000000,
       "architecture": {
@@ -8383,7 +8477,7 @@
         "prompt": "0.000000075",
         "completion": "0.0000002"
       },
-      "context_length": 256000,
+      "context_length": 131072,
       "architecture": {
         "modality": "text+image->text",
         "tokenizer": "Mistral"
@@ -8711,8 +8805,9 @@
       "created": 1741905510,
       "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,...",
       "pricing": {
-        "prompt": "0.00000005",
-        "completion": "0.0000001"
+        "prompt": "0.00000004",
+        "completion": "0.00000005",
+        "input_cache_read": "0.00000002"
       },
       "context_length": 131072,
       "architecture": {
@@ -8721,7 +8816,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 16384
+        "max_completion_tokens": 117964
       }
     },
     {

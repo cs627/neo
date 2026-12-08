@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-07T01:00:29Z",
+  "fetched_at": "2026-12-08T01:00:31Z",
   "credits": {
     "total_credits": 1000,
-    "total_usage": 623.556289861
+    "total_usage": 624.538352495
   },
   "key": {
     "label": "sk-or-v1-68b...d59",
@@ -14,10 +14,10 @@
     "include_byok_in_limit": false,
     "budgets": [],
     "effective_budget": null,
-    "usage": 594.139434631,
-    "usage_daily": 0.10561032,
-    "usage_weekly": 0.10561032,
-    "usage_monthly": 4.361551089,
+    "usage": 595.121497265,
+    "usage_daily": 0.032388893,
+    "usage_weekly": 1.087672954,
+    "usage_monthly": 5.343613723,
     "byok_usage": 0,
     "byok_usage_daily": 0,
     "byok_usage_weekly": 0,
