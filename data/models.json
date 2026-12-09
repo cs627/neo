@@ -1,12 +1,33 @@
 {
-  "fetched_at": "2026-12-08T01:05:34Z",
-  "total": 434,
+  "fetched_at": "2026-12-09T01:00:45Z",
+  "total": 440,
   "models": [
     {
-      "id": "stealth/tinsel-alpha",
-      "name": "Tinsel Alpha",
-      "created": 1796352012,
-      "description": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow,...",
+      "id": "google/gemini-nano-banana-3",
+      "name": "Google: Nano Banana 3",
+      "created": 1796749366,
+      "description": "Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1. It accepts text and image inputs and returns images with optional text....",
+      "pricing": {
+        "prompt": "0.0000015",
+        "completion": "0.0000075",
+        "image_output": "0.00003",
+        "web_search": "0.014"
+      },
+      "context_length": 131072,
+      "architecture": {
+        "modality": "text+image->text+image",
+        "tokenizer": "Gemini"
+      },
+      "top_provider": {
+        "name": "",
+        "max_completion_tokens": 65536
+      }
+    },
+    {
+      "id": "meta/muse-ember-1.1:free",
+      "name": "Meta: Muse Ember 1.1 (free)",
+      "created": 1796741635,
+      "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document...",
       "pricing": {
         "prompt": "0",
         "completion": "0"
@@ -18,7 +39,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 943718
+        "max_completion_tokens": 524288
       }
     },
     {
@@ -148,6 +169,26 @@
         "prompt": "0.000001",
         "completion": "0.000003",
         "input_cache_read": "0.00000003"
+      },
+      "context_length": 1048576,
+      "architecture": {
+        "modality": "text->text",
+        "tokenizer": "Other"
+      },
+      "top_provider": {
+        "name": "",
+        "max_completion_tokens": 131072
+      }
+    },
+    {
+      "id": "amazon/ergo-1.0:tee",
+      "name": "Amazon Ergo (TEE)",
+      "created": 1796147413,
+      "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
+      "pricing": {
+        "prompt": "0.000000765",
+        "completion": "0.000002385",
+        "input_cache_read": "0.0000000256275"
       },
       "context_length": 1048576,
       "architecture": {
@@ -402,9 +443,9 @@
       "created": 1795227585,
       "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared...",
       "pricing": {
-        "prompt": "0.00000002475",
-        "completion": "0.000000099",
-        "input_cache_read": "0.00000001176"
+        "prompt": "0.00000006",
+        "completion": "0.00000024",
+        "input_cache_read": "0.000000012"
       },
       "context_length": 1048576,
       "architecture": {
@@ -422,9 +463,9 @@
       "created": 1795227585,
       "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared...",
       "pricing": {
-        "prompt": "0.000000025",
-        "completion": "0.0000001",
-        "input_cache_read": "0.0000000025"
+        "prompt": "0.0000000241",
+        "completion": "0.0000000965",
+        "input_cache_read": "0.00000000241"
       },
       "context_length": 262144,
       "architecture": {
@@ -1427,7 +1468,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 943718
+        "max_completion_tokens": 693000
       }
     },
     {
@@ -1456,9 +1497,9 @@
       "created": 1792379569,
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
-        "input_cache_read": "0.000000015",
+        "prompt": "0.000000075",
+        "completion": "0.0000003",
+        "input_cache_read": "0.0000000075",
         "overrides": [
           {
             "utc_start": 1500,
@@ -1871,6 +1912,29 @@
         "completion": "0.0000075",
         "image_output": "0.00003",
         "web_search": "0.014"
+      },
+      "context_length": 65536,
+      "architecture": {
+        "modality": "text+image->text+image",
+        "tokenizer": "Gemini"
+      },
+      "top_provider": {
+        "name": "",
+        "max_completion_tokens": 58982
+      }
+    },
+    {
+      "id": "google/gemini-nano-banana-2.1:batch",
+      "name": "Google: Nano Banana 2.1 (batch)",
+      "created": 1791300825,
+      "description": "Nano Banana 2.1 (Gemini Nano Banana 2.1) is Google's image generation and editing model on the Flash tier, succeeding Nano Banana 2 and Nano Banana Pro. It improves product recontextualization,...",
+      "pricing": {
+        "prompt": "0.00000075",
+        "completion": "0.00000375",
+        "image_output": "0.000015",
+        "web_search": "0.014",
+        "input_cache_read": "0.000000075",
+        "input_cache_write": "0"
       },
       "context_length": 65536,
       "architecture": {
@@ -2999,9 +3063,9 @@
       "created": 1789021285,
       "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on...",
       "pricing": {
-        "prompt": "0.0000000503",
+        "prompt": "0.00000012",
         "completion": "0.00000048",
-        "input_cache_read": "0.000000018"
+        "input_cache_read": "0.0000000024"
       },
       "context_length": 1048576,
       "architecture": {
@@ -3010,7 +3074,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 943718
+        "max_completion_tokens": 393216
       }
     },
     {
@@ -3400,9 +3464,10 @@
       "created": 1787773060,
       "description": "Qwen3.8 Flash is a multimodal reasoning model from Alibaba. It is suited for coding assistance, agentic workflows, visual understanding, document and codebase analysis, desktop interaction, chart analysis, and long-video analysis.",
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.00000047",
-        "input_cache_read": "0.000000016"
+        "prompt": "0.000000113",
+        "completion": "0.000000382",
+        "input_cache_read": "0.000000014",
+        "input_cache_write": "0.000000177"
       },
       "context_length": 1000000,
       "architecture": {
@@ -3420,9 +3485,9 @@
       "created": 1787752741,
       "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while...",
       "pricing": {
-        "prompt": "0.0000000399",
-        "completion": "0.0000000784",
-        "input_cache_read": "0.00000003"
+        "prompt": "0.000000105",
+        "completion": "0.00000034",
+        "input_cache_read": "0.00000002"
       },
       "context_length": 1048576,
       "architecture": {
@@ -3652,6 +3717,26 @@
       }
     },
     {
+      "id": "qwen/qwen3.8-27b:tee",
+      "name": "Qwen: Qwen3.8 27B (TEE)",
+      "created": 1786722910,
+      "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be...",
+      "pricing": {
+        "prompt": "0.000000034",
+        "completion": "0.00000125",
+        "input_cache_read": "0.0000000034"
+      },
+      "context_length": 262144,
+      "architecture": {
+        "modality": "text+image+video->text",
+        "tokenizer": "Qwen"
+      },
+      "top_provider": {
+        "name": "",
+        "max_completion_tokens": 65536
+      }
+    },
+    {
       "id": "google/gemini-3.7-flash",
       "name": "Google: Gemini 3.7 Flash",
       "created": 1786640581,
@@ -3830,7 +3915,7 @@
         "completion": "0.00000016",
         "input_cache_read": "0.00000003"
       },
-      "context_length": 262144,
+      "context_length": 1048576,
       "architecture": {
         "modality": "text->text",
         "tokenizer": "Other"
@@ -3966,9 +4051,9 @@
       "created": 1785478908,
       "description": "DeepSeek V4 Flash 0731 is a sparse mixture-of-experts model from DeepSeek, with 13B active parameters out of 284B total. This re-post-trained revision is suited for coding, reasoning, and agent workflows....",
       "pricing": {
-        "prompt": "0.00000006",
-        "completion": "0.00000018",
-        "input_cache_read": "0.000000015"
+        "prompt": "0.0000000458",
+        "completion": "0.00000027",
+        "input_cache_read": "0.000000035"
       },
       "context_length": 1048576,
       "architecture": {
@@ -3977,7 +4062,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 384000
+        "max_completion_tokens": 943718
       }
     },
     {
@@ -4871,6 +4956,29 @@
       }
     },
     {
+      "id": "google/gemini-3.1-flash-lite-image:batch",
+      "name": "Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) (batch)",
+      "created": 1782837225,
+      "description": "Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) is Google's fastest, most cost-efficient Gemini image model, built for high-velocity developer pipelines and rapid-fire visual exploration. It delivers text-to-image generation...",
+      "pricing": {
+        "prompt": "0.000000125",
+        "completion": "0.00000075",
+        "image_output": "0.000015",
+        "web_search": "0.014",
+        "input_cache_read": "0.0000000125",
+        "input_cache_write": "0"
+      },
+      "context_length": 65536,
+      "architecture": {
+        "modality": "text+image->text+image",
+        "tokenizer": "Gemini"
+      },
+      "top_provider": {
+        "name": "",
+        "max_completion_tokens": 58982
+      }
+    },
+    {
       "id": "sakana/fugu-ultra",
       "name": "Sakana: Fugu Ultra",
       "created": 1782276303,
@@ -4968,26 +5076,6 @@
       }
     },
     {
-      "id": "z-ai/glm-5.2:tee",
-      "name": "Z.ai: GLM 5.2 (TEE)",
-      "created": 1781631930,
-      "description": "GLM 5.2 is a large-scale reasoning model from Z.ai. It supports text input and output with a 1M-token context window, and is suited for long-horizon agent workflows, project-level software engineering,...",
-      "pricing": {
-        "prompt": "0.00000055",
-        "completion": "0.00000175",
-        "input_cache_read": "0.000000055"
-      },
-      "context_length": 1048576,
-      "architecture": {
-        "modality": "text->text",
-        "tokenizer": "Other"
-      },
-      "top_provider": {
-        "name": "",
-        "max_completion_tokens": 65535
-      }
-    },
-    {
       "id": "moonshotai/kimi-k2.7-code",
       "name": "MoonshotAI: Kimi K2.7 Code",
       "created": 1781266361,
@@ -5059,8 +5147,8 @@
       "created": 1780551208,
       "description": "NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE). Built on a hybrid Transformer-Mamba mixture-of-experts architecture, it...",
       "pricing": {
-        "prompt": "0.00000025",
-        "completion": "0.000002",
+        "prompt": "0.0000005",
+        "completion": "0.0000022",
         "input_cache_read": "0.0000001"
       },
       "context_length": 262144,
@@ -5070,7 +5158,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 235929
+        "max_completion_tokens": 16384
       }
     },
     {
@@ -5098,17 +5186,17 @@
       "created": 1780491783,
       "description": "Qwen3.7-Plus is a cost-effective model in Alibaba's Qwen3.7 series. It supports text and image input with text output, building on the series' text capabilities with a comprehensive upgrade to its...",
       "pricing": {
-        "prompt": "0.00000032",
-        "completion": "0.00000128",
-        "input_cache_read": "0.000000064",
-        "input_cache_write": "0.0000004",
+        "prompt": "0.0000002208",
+        "completion": "0.0000008808",
+        "input_cache_read": "0.0000000448",
+        "input_cache_write": "0.0000002752",
         "overrides": [
           {
             "min_prompt_tokens": 256000,
-            "prompt": "0.00000096",
-            "completion": "0.00000384",
-            "input_cache_read": "0.000000192",
-            "input_cache_write": "0.0000012"
+            "prompt": "0.0000006608",
+            "completion": "0.0000026408",
+            "input_cache_read": "0.0000001328",
+            "input_cache_write": "0.0000008256"
           }
         ]
       },
@@ -5712,9 +5800,9 @@
       "created": 1777260255,
       "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
       "pricing": {
-        "prompt": "0.000000117",
-        "completion": "0.000000878",
-        "input_cache_read": "0.000000105"
+        "prompt": "0.0000001",
+        "completion": "0.0000009",
+        "input_cache_read": "0.00000005"
       },
       "context_length": 262144,
       "architecture": {
@@ -5723,7 +5811,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 65536
+        "max_completion_tokens": 235929
       }
     },
     {
@@ -5732,9 +5820,29 @@
       "created": 1777255064,
       "description": "Qwen3.6 27B is a dense 27-billion-parameter language model from the Qwen Team at Alibaba, released in April 2026. It features hybrid multimodal capabilities \u2014 accepting text, image, and video inputs...",
       "pricing": {
-        "prompt": "0.00000025",
+        "prompt": "0.000000249",
         "completion": "0.00000243",
-        "input_cache_read": "0.000000025"
+        "input_cache_read": "0.0000000249"
+      },
+      "context_length": 262144,
+      "architecture": {
+        "modality": "text+image+video->text",
+        "tokenizer": "Qwen3"
+      },
+      "top_provider": {
+        "name": "",
+        "max_completion_tokens": 65536
+      }
+    },
+    {
+      "id": "qwen/qwen3.6-27b:tee",
+      "name": "Qwen: Qwen3.6 27B (TEE)",
+      "created": 1777255064,
+      "description": "Qwen3.6 27B is a dense 27-billion-parameter language model from the Qwen Team at Alibaba, released in April 2026. It features hybrid multimodal capabilities \u2014 accepting text, image, and video inputs...",
+      "pricing": {
+        "prompt": "0.000000249",
+        "completion": "0.00000243",
+        "input_cache_read": "0.0000000249"
       },
       "context_length": 262144,
       "architecture": {
@@ -5976,9 +6084,9 @@
       "created": 1775227989,
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference \u2014 delivering near-31B quality at...",
       "pricing": {
-        "prompt": "0.00000004455",
-        "completion": "0.00000016335",
-        "input_cache_read": "0.0000000125"
+        "prompt": "0.0000000765",
+        "completion": "0.0000002295",
+        "input_cache_read": "0.00000003825"
       },
       "context_length": 262144,
       "architecture": {
@@ -6015,9 +6123,9 @@
       "created": 1775227989,
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference \u2014 delivering near-31B quality at...",
       "pricing": {
-        "prompt": "0.000000045",
-        "completion": "0.000000165",
-        "input_cache_read": "0.0000000045"
+        "prompt": "0.0000000433",
+        "completion": "0.000000159",
+        "input_cache_read": "0.00000000433"
       },
       "context_length": 262144,
       "architecture": {
@@ -6065,6 +6173,26 @@
       "top_provider": {
         "name": "",
         "max_completion_tokens": 32768
+      }
+    },
+    {
+      "id": "google/gemma-4-31b-it:tee",
+      "name": "Google: Gemma 4 31B (TEE)",
+      "created": 1775148486,
+      "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
+      "pricing": {
+        "prompt": "0.000000096",
+        "completion": "0.000000296",
+        "input_cache_read": "0.0000000096"
+      },
+      "context_length": 131072,
+      "architecture": {
+        "modality": "text+image+video->text",
+        "tokenizer": "Gemma"
+      },
+      "top_provider": {
+        "name": "",
+        "max_completion_tokens": 65536
       }
     },
     {
@@ -6424,7 +6552,6 @@
       "pricing": {
         "prompt": "0.00003",
         "completion": "0.00018",
-        "web_search": "0.01",
         "overrides": [
           {
             "min_prompt_tokens": 272000,
@@ -6582,6 +6709,26 @@
       "top_provider": {
         "name": "",
         "max_completion_tokens": 81920
+      }
+    },
+    {
+      "id": "qwen/qwen3.5-27b:tee",
+      "name": "Qwen: Qwen3.5-27B (TEE)",
+      "created": 1772053810,
+      "description": "The Qwen3.5 27B native vision-language Dense model incorporates a linear attention mechanism, delivering fast response times while balancing inference speed and performance. Its overall capabilities are comparable to those of...",
+      "pricing": {
+        "prompt": "0.00000018",
+        "completion": "0.0000015",
+        "input_cache_read": "0.000000018"
+      },
+      "context_length": 262144,
+      "architecture": {
+        "modality": "text+image+video->text",
+        "tokenizer": "Qwen3"
+      },
+      "top_provider": {
+        "name": "",
+        "max_completion_tokens": 235929
       }
     },
     {
@@ -7498,26 +7645,6 @@
       }
     },
     {
-      "id": "amazon/nova-premier-v1",
-      "name": "Amazon: Nova Premier 1.0",
-      "created": 1761950332,
-      "description": "Amazon Nova Premier is the most capable of Amazon\u2019s multimodal models for complex reasoning tasks and for use as the best teacher for distilling custom models.",
-      "pricing": {
-        "prompt": "0.0000025",
-        "completion": "0.0000125",
-        "input_cache_read": "0.000000625"
-      },
-      "context_length": 1000000,
-      "architecture": {
-        "modality": "text+image->text",
-        "tokenizer": "Nova"
-      },
-      "top_provider": {
-        "name": "",
-        "max_completion_tokens": 32000
-      }
-    },
-    {
       "id": "perplexity/sonar-pro-search",
       "name": "Perplexity: Sonar Pro Search",
       "created": 1761854366,
@@ -8196,8 +8323,8 @@
       "created": 1753972379,
       "description": "Qwen3-Coder-30B-A3B-Instruct is a 30.5B parameter Mixture-of-Experts (MoE) model with 128 experts (8 active per forward pass), designed for advanced code generation, repository-scale understanding, and agentic tool use. Built on the...",
       "pricing": {
-        "prompt": "0.00000007",
-        "completion": "0.00000028"
+        "prompt": "0.00000015",
+        "completion": "0.0000006"
       },
       "context_length": 262144,
       "architecture": {

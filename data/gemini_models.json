@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T01:05:34Z",
+  "fetched_at": "2026-12-09T01:00:45Z",
   "total": 50,
   "models": [
     {
@@ -284,6 +284,18 @@
         "batchGenerateContent"
       ],
       "inputTokenLimit": 65536,
+      "outputTokenLimit": 65536
+    },
+    {
+      "name": "models/gemini-nano-banana-3",
+      "description": "Gemini Nano Banana 3.",
+      "displayName": "Nano Banana 3",
+      "supportedMethods": [
+        "generateContent",
+        "countTokens",
+        "batchGenerateContent"
+      ],
+      "inputTokenLimit": 131072,
       "outputTokenLimit": 65536
     },
     {
@@ -590,19 +602,6 @@
       ],
       "inputTokenLimit": 1048576,
       "outputTokenLimit": 65536
-    },
-    {
-      "name": "models/gemini-embedding-001",
-      "description": "Obtain a distributed representation of a text.",
-      "displayName": "Gemini Embedding 001",
-      "supportedMethods": [
-        "embedContent",
-        "countTextTokens",
-        "countTokens",
-        "asyncBatchEmbedContent"
-      ],
-      "inputTokenLimit": 2048,
-      "outputTokenLimit": 1
     }
   ]
 }
