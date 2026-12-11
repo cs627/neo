@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T01:00:51Z",
+  "fetched_at": "2026-12-11T01:00:44Z",
   "total": 50,
   "models": [
     {
@@ -337,7 +337,7 @@
     },
     {
       "name": "models/gemini-omni-1.1-flash",
-      "description": "Gemini Omni 1.1 Flash ",
+      "description": "Gemini Omni 1.1 Flash",
       "displayName": "Gemini Omni 1.1 Flash",
       "supportedMethods": [
         "generateContent",
@@ -549,6 +549,17 @@
       "outputTokenLimit": 65536
     },
     {
+      "name": "models/gemini-transcribe-1",
+      "description": "Gemini Transcribe 1",
+      "displayName": "Gemini Transcribe 1",
+      "supportedMethods": [
+        "generateContent",
+        "countTokens"
+      ],
+      "inputTokenLimit": 1048576,
+      "outputTokenLimit": 262144
+    },
+    {
       "name": "models/antigravity-preview-05-2026",
       "description": "Preview release of Antigravity Agent (05-2026)",
       "displayName": "Antigravity Agent Preview",
@@ -585,17 +596,6 @@
       "name": "models/deep-research-max-preview-04-2026",
       "description": "Preview release (April 21st, 2026) of Deep Research Max",
       "displayName": "Deep Research Max Preview (Apr-21-2026)",
-      "supportedMethods": [
-        "generateContent",
-        "countTokens"
-      ],
-      "inputTokenLimit": 1048576,
-      "outputTokenLimit": 65536
-    },
-    {
-      "name": "models/deep-research-preview-04-2026",
-      "description": "Preview release (April 21th, 2026) of Deep Research",
-      "displayName": "Deep Research Preview (Apr-21-2026)",
       "supportedMethods": [
         "generateContent",
         "countTokens"

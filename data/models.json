@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-10T01:00:51Z",
-  "total": 439,
+  "fetched_at": "2026-12-11T01:00:44Z",
+  "total": 438,
   "models": [
     {
       "id": "google/gemini-nano-banana-3",
@@ -168,6 +168,7 @@
       "pricing": {
         "prompt": "0.000001",
         "completion": "0.000003",
+        "web_search": "0.012",
         "input_cache_read": "0.00000003"
       },
       "context_length": 1048576,
@@ -188,7 +189,7 @@
       "pricing": {
         "prompt": "0.000000765",
         "completion": "0.000002385",
-        "input_cache_read": "0.0000000294525"
+        "input_cache_read": "0.0000000256275"
       },
       "context_length": 1048576,
       "architecture": {
@@ -304,7 +305,7 @@
       "description": "This model always redirects to the latest model in the Kimi Pro family.",
       "pricing": {
         "prompt": "0.0000002403",
-        "completion": "0.0000081523",
+        "completion": "0.00002446",
         "input_cache_read": "0.0000002"
       },
       "context_length": 1048576,
@@ -334,7 +335,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 943718
+        "max_completion_tokens": 64000
       }
     },
     {
@@ -1234,9 +1235,9 @@
       "created": 1793766031,
       "description": "The official release of Hy4 delivers comprehensive and substantial improvements over Hy4 Preview, with particularly strong gains in agentic capabilities and performance across a wide range of long-horizon, real-world productivity...",
       "pricing": {
-        "prompt": "0.000000834",
-        "completion": "0.000002501",
-        "input_cache_read": "0.000000042"
+        "prompt": "0.000000417",
+        "completion": "0.0000012505",
+        "input_cache_read": "0.000000021"
       },
       "context_length": 1048576,
       "architecture": {
@@ -1245,7 +1246,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 943718
+        "max_completion_tokens": 65536
       }
     },
     {
@@ -1297,25 +1298,6 @@
         "prompt": "0.00000007",
         "completion": "0.0000005",
         "input_cache_read": "0.00000003"
-      },
-      "context_length": 1048576,
-      "architecture": {
-        "modality": "text+image->text",
-        "tokenizer": "Other"
-      },
-      "top_provider": {
-        "name": "",
-        "max_completion_tokens": 943718
-      }
-    },
-    {
-      "id": "particle-ai/particle-1:free",
-      "name": "Particle AI: Particle-1 (free)",
-      "created": 1793207893,
-      "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
-      "pricing": {
-        "prompt": "0",
-        "completion": "0"
       },
       "context_length": 1048576,
       "architecture": {
@@ -2773,9 +2755,9 @@
       "created": 1789399174,
       "description": "This model always redirects to the latest model in the DeepSeek Pro family.",
       "pricing": {
-        "prompt": "0.0000001294",
-        "completion": "0.0000044",
-        "input_cache_read": "0.00000013"
+        "prompt": "0.0000001386",
+        "completion": "0.0000004158",
+        "input_cache_read": "0.00000000441"
       },
       "context_length": 1048576,
       "architecture": {
@@ -3703,7 +3685,7 @@
       "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be...",
       "pricing": {
         "prompt": "0.000000034",
-        "completion": "0.00000144",
+        "completion": "0.00000125",
         "input_cache_read": "0.00000001632"
       },
       "context_length": 262144,
@@ -3813,9 +3795,9 @@
       "created": 1786549364,
       "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
       "pricing": {
-        "prompt": "0.0000001294",
-        "completion": "0.0000044",
-        "input_cache_read": "0.00000013"
+        "prompt": "0.00000055",
+        "completion": "0.000002",
+        "input_cache_read": "0.0000003"
       },
       "context_length": 1048576,
       "architecture": {
@@ -4433,12 +4415,14 @@
         "completion": "0.0000006",
         "web_search": "0.01",
         "input_cache_read": "0.00000001",
+        "input_cache_write": "0.000000125",
         "overrides": [
           {
             "min_prompt_tokens": 272000,
             "prompt": "0.0000002",
             "completion": "0.0000009",
-            "input_cache_read": "0.00000002"
+            "input_cache_read": "0.00000002",
+            "input_cache_write": "0.00000025"
           }
         ]
       },
@@ -4493,12 +4477,14 @@
         "completion": "0.0000006",
         "web_search": "0.01",
         "input_cache_read": "0.00000001",
+        "input_cache_write": "0.000000125",
         "overrides": [
           {
             "min_prompt_tokens": 272000,
             "prompt": "0.0000002",
             "completion": "0.0000009",
-            "input_cache_read": "0.00000002"
+            "input_cache_read": "0.00000002",
+            "input_cache_write": "0.00000025"
           }
         ]
       },
@@ -4553,12 +4539,14 @@
         "completion": "0.000006",
         "web_search": "0.01",
         "input_cache_read": "0.0000001",
+        "input_cache_write": "0.00000125",
         "overrides": [
           {
             "min_prompt_tokens": 272000,
             "prompt": "0.000002",
             "completion": "0.000009",
-            "input_cache_read": "0.0000002"
+            "input_cache_read": "0.0000002",
+            "input_cache_write": "0.0000025"
           }
         ]
       },
@@ -4613,12 +4601,14 @@
         "completion": "0.000006",
         "web_search": "0.01",
         "input_cache_read": "0.0000001",
+        "input_cache_write": "0.00000125",
         "overrides": [
           {
             "min_prompt_tokens": 272000,
             "prompt": "0.000002",
             "completion": "0.000009",
-            "input_cache_read": "0.0000002"
+            "input_cache_read": "0.0000002",
+            "input_cache_write": "0.0000025"
           }
         ]
       },
@@ -5655,9 +5645,9 @@
       "created": 1777318428,
       "description": "This model always redirects to the latest model in the Kimi family.",
       "pricing": {
-        "prompt": "0.0000001453",
-        "completion": "0.0000122894",
-        "input_cache_read": "0.00000014"
+        "prompt": "0.000000192",
+        "completion": "0.0000159",
+        "input_cache_read": "0.000000182"
       },
       "context_length": 1048576,
       "architecture": {
@@ -5896,8 +5886,8 @@
       "created": 1777000679,
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
       "pricing": {
-        "prompt": "0.00000058488",
-        "completion": "0.0000015286",
+        "prompt": "0.00000054263",
+        "completion": "0.000001558",
         "input_cache_read": "0.00000022"
       },
       "context_length": 1048576,
@@ -6064,9 +6054,9 @@
       "created": 1775227989,
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference \u2014 delivering near-31B quality at...",
       "pricing": {
-        "prompt": "0.00000004455",
-        "completion": "0.00000016335",
-        "input_cache_read": "0.0000000125"
+        "prompt": "0.000000032878",
+        "completion": "0.000000120553",
+        "input_cache_read": "0.000000009225"
       },
       "context_length": 262144,
       "architecture": {
@@ -6103,9 +6093,9 @@
       "created": 1775227989,
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference \u2014 delivering near-31B quality at...",
       "pricing": {
-        "prompt": "0.0000000498",
+        "prompt": "0.0000000433",
         "completion": "0.000000159",
-        "input_cache_read": "0.000000013446"
+        "input_cache_read": "0.000000011691"
       },
       "context_length": 262144,
       "architecture": {
@@ -6123,9 +6113,8 @@
       "created": 1775148486,
       "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
       "pricing": {
-        "prompt": "0.0000001",
-        "completion": "0.00000034",
-        "input_cache_read": "0.0000001"
+        "prompt": "0.0000002",
+        "completion": "0.0000004"
       },
       "context_length": 262144,
       "architecture": {
@@ -6134,7 +6123,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 65024
+        "max_completion_tokens": 16384
       }
     },
     {
@@ -6162,9 +6151,9 @@
       "created": 1775148486,
       "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
       "pricing": {
-        "prompt": "0.0000001104",
+        "prompt": "0.000000096",
         "completion": "0.000000296",
-        "input_cache_read": "0.000000065136"
+        "input_cache_read": "0.00000005664"
       },
       "context_length": 131072,
       "architecture": {
@@ -6511,9 +6500,9 @@
       "created": 1773152396,
       "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design...",
       "pricing": {
-        "prompt": "0.000000081",
-        "completion": "0.000000119",
-        "input_cache_read": "0.000000073"
+        "prompt": "0.000000085",
+        "completion": "0.000000125",
+        "input_cache_read": "0.0000000765"
       },
       "context_length": 262144,
       "architecture": {
@@ -6699,7 +6688,7 @@
       "description": "The Qwen3.5 27B native vision-language Dense model incorporates a linear attention mechanism, delivering fast response times while balancing inference speed and performance. Its overall capabilities are comparable to those of...",
       "pricing": {
         "prompt": "0.00000018",
-        "completion": "0.000001725",
+        "completion": "0.0000015",
         "input_cache_read": "0.000000018"
       },
       "context_length": 262144,
@@ -6949,9 +6938,9 @@
       "created": 1771223018,
       "description": "The Qwen3.5 series 397B-A17B native vision-language model is built on a hybrid architecture that integrates a linear attention mechanism with a sparse mixture-of-experts model, achieving higher inference efficiency. It delivers...",
       "pricing": {
-        "prompt": "0.0000005",
-        "completion": "0.0000036",
-        "input_cache_read": "0.0000003"
+        "prompt": "0.00000045",
+        "completion": "0.000003",
+        "input_cache_read": "0.00000022"
       },
       "context_length": 262144,
       "architecture": {
@@ -6960,7 +6949,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 235929
+        "max_completion_tokens": 81920
       }
     },
     {
@@ -8000,9 +7989,8 @@
       "created": 1757612213,
       "description": "Qwen3-Next-80B-A3B-Instruct is an instruction-tuned chat model in the Qwen3-Next series optimized for fast, stable responses without \u201cthinking\u201d traces. It targets complex tasks across reasoning, code generation, knowledge QA, and multilingual...",
       "pricing": {
-        "prompt": "0.0000001",
-        "completion": "0.0000011",
-        "input_cache_read": "0.00000007"
+        "prompt": "0.00000009",
+        "completion": "0.0000011"
       },
       "context_length": 262144,
       "architecture": {
@@ -8011,7 +7999,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 235929
+        "max_completion_tokens": 16384
       }
     },
     {
