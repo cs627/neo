@@ -1,7 +1,69 @@
 {
-  "fetched_at": "2026-12-11T01:00:44Z",
-  "total": 438,
+  "fetched_at": "2026-12-12T01:00:44Z",
+  "total": 434,
   "models": [
+    {
+      "id": "openai/gpt-6.3-astra",
+      "name": "OpenAI: GPT-6.3 Astra",
+      "created": 1796996550,
+      "description": "GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. It is suited for agentic coding, frontend and physical engineering, and professional work,...",
+      "pricing": {
+        "prompt": "0.000008",
+        "completion": "0.00004",
+        "web_search": "0.01",
+        "input_cache_read": "0.0000004",
+        "input_cache_write": "0.00001",
+        "overrides": [
+          {
+            "min_prompt_tokens": 272000,
+            "prompt": "0.000016",
+            "completion": "0.00006",
+            "input_cache_read": "0.0000008",
+            "input_cache_write": "0.00002"
+          }
+        ]
+      },
+      "context_length": 1050000,
+      "architecture": {
+        "modality": "text+image+file+audio->text",
+        "tokenizer": "GPT"
+      },
+      "top_provider": {
+        "name": "",
+        "max_completion_tokens": 128000
+      }
+    },
+    {
+      "id": "openai/gpt-6.3-astra:batch",
+      "name": "OpenAI: GPT-6.3 Astra (batch)",
+      "created": 1796996550,
+      "description": "GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. It is suited for agentic coding, frontend and physical engineering, and professional work,...",
+      "pricing": {
+        "prompt": "0.000004",
+        "completion": "0.00002",
+        "web_search": "0.01",
+        "input_cache_read": "0.0000002",
+        "input_cache_write": "0.000005",
+        "overrides": [
+          {
+            "min_prompt_tokens": 272000,
+            "prompt": "0.000008",
+            "completion": "0.00003",
+            "input_cache_read": "0.0000004",
+            "input_cache_write": "0.00001"
+          }
+        ]
+      },
+      "context_length": 1050000,
+      "architecture": {
+        "modality": "text+image+file+audio->text",
+        "tokenizer": "GPT"
+      },
+      "top_provider": {
+        "name": "",
+        "max_completion_tokens": 128000
+      }
+    },
     {
       "id": "google/gemini-nano-banana-3",
       "name": "Google: Nano Banana 3",
@@ -305,7 +367,7 @@
       "description": "This model always redirects to the latest model in the Kimi Pro family.",
       "pricing": {
         "prompt": "0.0000002403",
-        "completion": "0.00002446",
+        "completion": "0.0000081523",
         "input_cache_read": "0.0000002"
       },
       "context_length": 1048576,
@@ -466,7 +528,7 @@
       "pricing": {
         "prompt": "0.0000000241",
         "completion": "0.0000000965",
-        "input_cache_read": "0.000000006989"
+        "input_cache_read": "0.0000000113993"
       },
       "context_length": 262144,
       "architecture": {
@@ -868,7 +930,7 @@
         "completion": "0.0000009",
         "input_cache_read": "0.00000006"
       },
-      "context_length": 1048576,
+      "context_length": 262144,
       "architecture": {
         "modality": "text+image->text",
         "tokenizer": "Other"
@@ -1028,8 +1090,8 @@
       "created": 1794261847,
       "description": "Inkling 2 Small is an open-weight multimodal mixture-of-experts reasoning model from Thinking Machines Lab, with 17B active parameters out of 594B total. It is the first model in the second...",
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000005",
+        "prompt": "0.0000003",
+        "completion": "0.000001",
         "input_cache_read": "0.00000003"
       },
       "context_length": 1048576,
@@ -1515,9 +1577,9 @@
       "created": 1792225624,
       "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model...",
       "pricing": {
-        "prompt": "0.00000002",
-        "completion": "0.0000002",
-        "input_cache_read": "0.000000001"
+        "prompt": "0.000000026",
+        "completion": "0.00000026",
+        "input_cache_read": "0.0000000013"
       },
       "context_length": 1048576,
       "architecture": {
@@ -1757,7 +1819,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 943718
+        "max_completion_tokens": 32768
       }
     },
     {
@@ -2755,9 +2817,9 @@
       "created": 1789399174,
       "description": "This model always redirects to the latest model in the DeepSeek Pro family.",
       "pricing": {
-        "prompt": "0.0000001386",
-        "completion": "0.0000004158",
-        "input_cache_read": "0.00000000441"
+        "prompt": "0.00000054912",
+        "completion": "0.00000164736",
+        "input_cache_read": "0.000000017472"
       },
       "context_length": 1048576,
       "architecture": {
@@ -2775,9 +2837,9 @@
       "created": 1789399150,
       "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
       "pricing": {
-        "prompt": "0.00000002",
-        "completion": "0.0000002",
-        "input_cache_read": "0.000000001"
+        "prompt": "0.000000026",
+        "completion": "0.00000026",
+        "input_cache_read": "0.0000000013"
       },
       "context_length": 1048576,
       "architecture": {
@@ -2857,6 +2919,7 @@
       "pricing": {
         "prompt": "0.000008",
         "completion": "0.00004",
+        "web_search": "0.01",
         "input_cache_read": "0.0000004",
         "input_cache_write": "0.00001",
         "overrides": [
@@ -2871,7 +2934,7 @@
       },
       "context_length": 1050000,
       "architecture": {
-        "modality": "text+image+file->text",
+        "modality": "text+image+file+audio->text",
         "tokenizer": "Router"
       },
       "top_provider": {
@@ -3045,9 +3108,9 @@
       "created": 1789021285,
       "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on...",
       "pricing": {
-        "prompt": "0.00000012",
+        "prompt": "0.00000005",
         "completion": "0.00000048",
-        "input_cache_read": "0.0000000024"
+        "input_cache_read": "0.000000018"
       },
       "context_length": 1048576,
       "architecture": {
@@ -3056,7 +3119,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 393216
+        "max_completion_tokens": 943718
       }
     },
     {
@@ -3211,7 +3274,8 @@
       "pricing": {
         "prompt": "0.000002",
         "completion": "0.000006",
-        "input_cache_read": "0.00000025"
+        "input_cache_read": "0.00000025",
+        "input_cache_write": "0.0000025"
       },
       "context_length": 1000000,
       "architecture": {
@@ -3426,10 +3490,10 @@
       "created": 1787773060,
       "description": "Qwen3.8 Flash is a multimodal reasoning model from Alibaba. It is suited for coding assistance, agentic workflows, visual understanding, document and codebase analysis, desktop interaction, chart analysis, and long-video analysis.",
       "pricing": {
-        "prompt": "0.000000113",
-        "completion": "0.000000382",
-        "input_cache_read": "0.000000014",
-        "input_cache_write": "0.000000177"
+        "prompt": "0.00000015",
+        "completion": "0.00000047",
+        "input_cache_read": "0.000000016",
+        "input_cache_write": "0.0000002"
       },
       "context_length": 1000000,
       "architecture": {
@@ -3447,8 +3511,8 @@
       "created": 1787752741,
       "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while...",
       "pricing": {
-        "prompt": "0.000000105",
-        "completion": "0.00000034",
+        "prompt": "0.000000074",
+        "completion": "0.00000024",
         "input_cache_read": "0.00000002"
       },
       "context_length": 1048576,
@@ -3644,9 +3708,9 @@
       "created": 1786722910,
       "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be...",
       "pricing": {
-        "prompt": "0.00000006",
-        "completion": "0.00000196",
-        "input_cache_read": "0.000000059"
+        "prompt": "0.00000004",
+        "completion": "0.00000135",
+        "input_cache_read": "0.000000018"
       },
       "context_length": 1024000,
       "architecture": {
@@ -3655,7 +3719,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 235929
+        "max_completion_tokens": 65536
       }
     },
     {
@@ -3684,7 +3748,7 @@
       "created": 1786722910,
       "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be...",
       "pricing": {
-        "prompt": "0.000000034",
+        "prompt": "0.00000006",
         "completion": "0.00000125",
         "input_cache_read": "0.00000001632"
       },
@@ -3873,9 +3937,9 @@
       "created": 1786452751,
       "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that...",
       "pricing": {
-        "prompt": "0.000000025",
-        "completion": "0.0000001",
-        "input_cache_read": "0.000000005"
+        "prompt": "0.00000005",
+        "completion": "0.00000016",
+        "input_cache_read": "0.00000001"
       },
       "context_length": 1048576,
       "architecture": {
@@ -3884,7 +3948,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 235929
+        "max_completion_tokens": 943718
       }
     },
     {
@@ -4299,9 +4363,9 @@
       "created": 1784325956,
       "description": "Inkling is an open-weight multimodal mixture-of-experts model from Thinking Machines Lab, with 41B active parameters out of 975B total. It is designed for general-purpose reasoning, coding, agentic and tool-use systems,...",
       "pricing": {
-        "prompt": "0.00000125",
-        "completion": "0.0000050625",
-        "input_cache_read": "0.0000002125"
+        "prompt": "0.0000012",
+        "completion": "0.000005",
+        "input_cache_read": "0.00000027"
       },
       "context_length": 1048576,
       "architecture": {
@@ -4310,7 +4374,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 471859
+        "max_completion_tokens": 262144
       }
     },
     {
@@ -4843,42 +4907,6 @@
       "top_provider": {
         "name": "",
         "max_completion_tokens": 32768
-      }
-    },
-    {
-      "id": "tencent/hy3",
-      "name": "Tencent: Hy3",
-      "created": 1783344048,
-      "description": "Hy3 is a 295B-parameter Mixture-of-Experts model from Tencent (21B active, 192 experts with top-8 routing) built for reasoning, agentic workflows, and real-world production use. It supports a configurable reasoning effort:...",
-      "pricing": {
-        "prompt": "0.000000132",
-        "completion": "0.000000528",
-        "input_cache_read": "0.000000033",
-        "overrides": [
-          {
-            "utc_start": 0,
-            "utc_end": 1600,
-            "prompt": "0.000000132",
-            "completion": "0.000000528",
-            "input_cache_read": "0.000000033"
-          },
-          {
-            "utc_start": 1600,
-            "utc_end": 0,
-            "prompt": "0.0000000825",
-            "completion": "0.00000033",
-            "input_cache_read": "0.000000020625"
-          }
-        ]
-      },
-      "context_length": 262144,
-      "architecture": {
-        "modality": "text->text",
-        "tokenizer": "Other"
-      },
-      "top_provider": {
-        "name": "",
-        "max_completion_tokens": 128000
       }
     },
     {
@@ -5770,9 +5798,9 @@
       "created": 1777260255,
       "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
       "pricing": {
-        "prompt": "0.00000012",
-        "completion": "0.0000009",
-        "input_cache_read": "0.000000108"
+        "prompt": "0.00000011",
+        "completion": "0.000000824",
+        "input_cache_read": "0.000000099"
       },
       "context_length": 262144,
       "architecture": {
@@ -5886,9 +5914,9 @@
       "created": 1777000679,
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
       "pricing": {
-        "prompt": "0.00000054263",
+        "prompt": "0.00000042095",
         "completion": "0.000001558",
-        "input_cache_read": "0.00000022"
+        "input_cache_read": "0.00000023"
       },
       "context_length": 1048576,
       "architecture": {
@@ -5971,9 +5999,9 @@
       "created": 1776699402,
       "description": "Kimi K2.6 is Moonshot AI's next-generation multimodal model, designed for long-horizon coding, coding-driven UI/UX generation, and multi-agent orchestration. It handles complex end-to-end coding tasks across Python, Rust, and Go, and...",
       "pricing": {
-        "prompt": "0.00000095",
-        "completion": "0.000004",
-        "input_cache_read": "0.00000016"
+        "prompt": "0.00000065",
+        "completion": "0.00000341",
+        "input_cache_read": "0.00000015"
       },
       "context_length": 262144,
       "architecture": {
@@ -6036,7 +6064,7 @@
       "pricing": {
         "prompt": "0.00000094",
         "completion": "0.00000295",
-        "input_cache_read": "0.000000141"
+        "input_cache_read": "0.00000017014"
       },
       "context_length": 202752,
       "architecture": {
@@ -6054,9 +6082,9 @@
       "created": 1775227989,
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference \u2014 delivering near-31B quality at...",
       "pricing": {
-        "prompt": "0.000000032878",
-        "completion": "0.000000120553",
-        "input_cache_read": "0.000000009225"
+        "prompt": "0.0000000675",
+        "completion": "0.0000002025",
+        "input_cache_read": "0.00000003375"
       },
       "context_length": 262144,
       "architecture": {
@@ -6093,9 +6121,9 @@
       "created": 1775227989,
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference \u2014 delivering near-31B quality at...",
       "pricing": {
-        "prompt": "0.0000000433",
-        "completion": "0.000000159",
-        "input_cache_read": "0.000000011691"
+        "prompt": "0.000000032",
+        "completion": "0.000000117",
+        "input_cache_read": "0.00000000864"
       },
       "context_length": 262144,
       "architecture": {
@@ -6689,7 +6717,7 @@
       "pricing": {
         "prompt": "0.00000018",
         "completion": "0.0000015",
-        "input_cache_read": "0.000000018"
+        "input_cache_read": "0.000000045"
       },
       "context_length": 262144,
       "architecture": {
@@ -7719,28 +7747,6 @@
       }
     },
     {
-      "id": "openai/gpt-5-image",
-      "name": "OpenAI: GPT-5 Image",
-      "created": 1760447986,
-      "description": "[GPT-5](https://openrouter.ai/openai/gpt-5) Image combines OpenAI's GPT-5 model with state-of-the-art image generation capabilities. It offers major improvements in reasoning, code quality, and user experience while incorporating GPT Image 1's superior instruction following,...",
-      "pricing": {
-        "prompt": "0.00001",
-        "completion": "0.00001",
-        "image_output": "0.00004",
-        "web_search": "0.01",
-        "input_cache_read": "0.00000125"
-      },
-      "context_length": 400000,
-      "architecture": {
-        "modality": "text+image+file->text+image",
-        "tokenizer": "GPT"
-      },
-      "top_provider": {
-        "name": "",
-        "max_completion_tokens": 128000
-      }
-    },
-    {
       "id": "google/gemini-2.5-flash-image",
       "name": "Google: Nano Banana (Gemini 2.5 Flash Image)",
       "created": 1759870431,
@@ -7784,26 +7790,6 @@
       "top_provider": {
         "name": "",
         "max_completion_tokens": 16384
-      }
-    },
-    {
-      "id": "openai/gpt-5-pro",
-      "name": "OpenAI: GPT-5 Pro",
-      "created": 1759776663,
-      "description": "GPT-5 Pro is OpenAI\u2019s most advanced model, offering major improvements in reasoning, code quality, and user experience. It is optimized for complex tasks that require step-by-step reasoning, instruction following, and...",
-      "pricing": {
-        "prompt": "0.000015",
-        "completion": "0.00012",
-        "web_search": "0.01"
-      },
-      "context_length": 400000,
-      "architecture": {
-        "modality": "text+image+file->text",
-        "tokenizer": "GPT"
-      },
-      "top_provider": {
-        "name": "",
-        "max_completion_tokens": 128000
       }
     },
     {
@@ -8070,7 +8056,6 @@
       "pricing": {
         "prompt": "0.00000125",
         "completion": "0.00001",
-        "web_search": "0.01",
         "input_cache_read": "0.000000125"
       },
       "context_length": 400000,
@@ -8091,8 +8076,7 @@
       "pricing": {
         "prompt": "0.00000025",
         "completion": "0.000002",
-        "web_search": "0.01",
-        "input_cache_read": "0.000000025"
+        "input_cache_read": "0.00000003"
       },
       "context_length": 400000,
       "architecture": {
@@ -8101,7 +8085,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 128000
+        "max_completion_tokens": 360000
       }
     },
     {
@@ -8112,8 +8096,7 @@
       "pricing": {
         "prompt": "0.00000005",
         "completion": "0.0000004",
-        "web_search": "0.01",
-        "input_cache_read": "0.000000005"
+        "input_cache_read": "0.00000001"
       },
       "context_length": 400000,
       "architecture": {
@@ -8122,28 +8105,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 128000
-      }
-    },
-    {
-      "id": "openai/gpt-5-nano:batch",
-      "name": "OpenAI: GPT-5 Nano (batch)",
-      "created": 1754587402,
-      "description": "GPT-5-Nano is the smallest and fastest variant in the GPT-5 system, optimized for developer tools, rapid interactions, and ultra-low latency environments. While limited in reasoning depth compared to its larger...",
-      "pricing": {
-        "prompt": "0.000000025",
-        "completion": "0.0000002",
-        "web_search": "0.01",
-        "input_cache_read": "0.0000000025"
-      },
-      "context_length": 400000,
-      "architecture": {
-        "modality": "text+image+file->text",
-        "tokenizer": "GPT"
-      },
-      "top_provider": {
-        "name": "",
-        "max_completion_tokens": 128000
+        "max_completion_tokens": 360000
       }
     },
     {
@@ -8585,26 +8547,6 @@
       }
     },
     {
-      "id": "openai/o3-pro",
-      "name": "OpenAI: o3 Pro",
-      "created": 1749598352,
-      "description": "The o-series of models are trained with reinforcement learning to think before they answer and perform complex reasoning. The o3-pro model uses more compute to think harder and provide consistently...",
-      "pricing": {
-        "prompt": "0.00002",
-        "completion": "0.00008",
-        "web_search": "0.01"
-      },
-      "context_length": 200000,
-      "architecture": {
-        "modality": "text+image+file->text",
-        "tokenizer": "GPT"
-      },
-      "top_provider": {
-        "name": "",
-        "max_completion_tokens": 100000
-      }
-    },
-    {
       "id": "google/gemini-2.5-pro-preview",
       "name": "Google: Gemini 2.5 Pro Preview 06-05",
       "created": 1749137257,
@@ -8734,27 +8676,6 @@
       "top_provider": {
         "name": "",
         "max_completion_tokens": 16384
-      }
-    },
-    {
-      "id": "openai/o3",
-      "name": "OpenAI: o3",
-      "created": 1744823457,
-      "description": "o3 is a well-rounded and powerful model across domains. It sets a new standard for math, science, coding, and visual reasoning tasks. It also excels at technical writing and instruction-following....",
-      "pricing": {
-        "prompt": "0.000002",
-        "completion": "0.000008",
-        "web_search": "0.01",
-        "input_cache_read": "0.0000005"
-      },
-      "context_length": 200000,
-      "architecture": {
-        "modality": "text+image+file->text",
-        "tokenizer": "GPT"
-      },
-      "top_provider": {
-        "name": "",
-        "max_completion_tokens": 100000
       }
     },
     {
@@ -9678,7 +9599,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": null
+        "max_completion_tokens": 128000
       }
     },
     {
