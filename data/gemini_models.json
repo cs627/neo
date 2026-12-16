@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15T01:00:44Z",
+  "fetched_at": "2026-12-16T01:00:45Z",
   "total": 50,
   "models": [
     {
@@ -489,6 +489,17 @@
       "outputTokenLimit": 65536
     },
     {
+      "name": "models/lyria-4",
+      "description": "Music Generation model",
+      "displayName": "Lyria 4",
+      "supportedMethods": [
+        "generateContent",
+        "countTokens"
+      ],
+      "inputTokenLimit": 1048576,
+      "outputTokenLimit": 65536
+    },
+    {
       "name": "models/gemini-3.1-flash-tts-preview",
       "description": "Gemini 3.1 Flash TTS Preview",
       "displayName": "Gemini 3.1 Flash TTS Preview",
@@ -585,17 +596,6 @@
       "name": "models/antigravity-preview-latest",
       "description": "Latest preview release of Antigravity Agent",
       "displayName": "Antigravity Agent Preview Latest",
-      "supportedMethods": [
-        "generateContent",
-        "countTokens"
-      ],
-      "inputTokenLimit": 1048576,
-      "outputTokenLimit": 65536
-    },
-    {
-      "name": "models/deep-research-max-preview-04-2026",
-      "description": "Preview release (April 21st, 2026) of Deep Research Max",
-      "displayName": "Deep Research Max Preview (Apr-21-2026)",
       "supportedMethods": [
         "generateContent",
         "countTokens"
