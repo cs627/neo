@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-16T01:00:45Z",
+  "fetched_at": "2026-12-17T01:00:45Z",
   "total": 441,
   "models": [
     {
       "id": "google/lyria-4",
       "name": "Google: Lyria 4",
       "created": 1797376078,
-      "description": "",
+      "description": "Full-length songs are priced at $0.10 per song. Lyria 4 is Google's music generation model, available through the Gemini API. Generate full-length songs (45 seconds to 5 minutes) in 48...",
       "pricing": {
         "prompt": "0",
         "completion": "0",
@@ -28,8 +28,8 @@
       "created": 1797368414,
       "description": "Juice 1 is a design model from MagicPath. Given a prompt describing a page, and optionally up to four reference images such as screenshots or logos, it returns one complete...",
       "pricing": {
-        "prompt": "0.000004",
-        "completion": "0.000022"
+        "prompt": "0.0000032",
+        "completion": "0.0000176"
       },
       "context_length": 32000,
       "architecture": {
@@ -87,8 +87,8 @@
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek\u2019s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
       "pricing": {
         "prompt": "0.000000034",
-        "completion": "0.0000004",
-        "input_cache_read": "0.000000007"
+        "completion": "0.00000046",
+        "input_cache_read": "0.000000009"
       },
       "context_length": 1048576,
       "architecture": {
@@ -97,7 +97,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 943718
+        "max_completion_tokens": 393216
       }
     },
     {
@@ -107,8 +107,8 @@
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek\u2019s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
       "pricing": {
         "prompt": "0.00000005",
-        "completion": "0.0000002",
-        "input_cache_read": "0.000000002"
+        "completion": "0.00000015",
+        "input_cache_read": "0"
       },
       "context_length": 1048576,
       "architecture": {
@@ -117,7 +117,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 943718
+        "max_completion_tokens": 384000
       }
     },
     {
@@ -204,13 +204,14 @@
       }
     },
     {
-      "id": "meta/muse-ember-1.1:free",
-      "name": "Meta: Muse Ember 1.1 (free)",
+      "id": "meta/muse-ember-1.1",
+      "name": "Meta: Muse Ember 1.1",
       "created": 1796741635,
       "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document...",
       "pricing": {
-        "prompt": "0",
-        "completion": "0"
+        "prompt": "0.00000007",
+        "completion": "0.00000035",
+        "input_cache_read": "0.000000002"
       },
       "context_length": 1048576,
       "architecture": {
@@ -219,7 +220,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 524288
+        "max_completion_tokens": 943718
       }
     },
     {
@@ -1693,9 +1694,9 @@
       "created": 1792225624,
       "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model...",
       "pricing": {
-        "prompt": "0.000000036",
-        "completion": "0.0000005",
-        "input_cache_read": "0.00000001"
+        "prompt": "0.000000045",
+        "completion": "0.00000025",
+        "input_cache_read": "0.0000000025"
       },
       "context_length": 1048576,
       "architecture": {
@@ -1773,7 +1774,7 @@
       "created": 1792160499,
       "description": "Beam 1.0 is Reflection's open-weight reasoning model for coding and long-horizon agentic workflows. It uses a sparse mixture-of-experts architecture with 501B total and 23B active parameters per token, and a...",
       "pricing": {
-        "prompt": "0.0000003",
+        "prompt": "0.00000026",
         "completion": "0.000001",
         "input_cache_read": "0.00000004"
       },
@@ -2954,8 +2955,8 @@
       "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
       "pricing": {
         "prompt": "0.000000034",
-        "completion": "0.0000004",
-        "input_cache_read": "0.000000007"
+        "completion": "0.00000046",
+        "input_cache_read": "0.000000009"
       },
       "context_length": 1048576,
       "architecture": {
@@ -2964,7 +2965,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 943718
+        "max_completion_tokens": 393216
       }
     },
     {
@@ -6050,8 +6051,8 @@
       "created": 1777000679,
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
       "pricing": {
-        "prompt": "0.00000060178",
-        "completion": "0.0000015239",
+        "prompt": "0.00000062206",
+        "completion": "0.0000015086",
         "input_cache_read": "0.00000022"
       },
       "context_length": 1048576,
@@ -6815,9 +6816,9 @@
       "created": 1772053822,
       "description": "The Qwen3.5 Series 35B-A3B is a native vision-language model designed with a hybrid architecture that integrates linear attention mechanisms and a sparse mixture-of-experts model, achieving higher inference efficiency. Its overall...",
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.000001",
-        "input_cache_read": "0.00000005"
+        "prompt": "0.000000065",
+        "completion": "0.00000075",
+        "input_cache_read": "0.0000000325"
       },
       "context_length": 262144,
       "architecture": {
@@ -6826,7 +6827,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 235929
+        "max_completion_tokens": 131072
       }
     },
     {
@@ -7105,9 +7106,9 @@
       "created": 1771223018,
       "description": "The Qwen3.5 series 397B-A17B native vision-language model is built on a hybrid architecture that integrates a linear attention mechanism with a sparse mixture-of-experts model, achieving higher inference efficiency. It delivers...",
       "pricing": {
-        "prompt": "0.0000006",
-        "completion": "0.0000036",
-        "input_cache_read": "0.00000012"
+        "prompt": "0.00000045",
+        "completion": "0.000003",
+        "input_cache_read": "0.00000022"
       },
       "context_length": 262144,
       "architecture": {
@@ -7116,7 +7117,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 64000
+        "max_completion_tokens": 81920
       }
     },
     {
@@ -8038,9 +8039,9 @@
       "created": 1758668687,
       "description": "Qwen3-VL-235B-A22B Instruct is an open-weight multimodal model that unifies strong text generation with visual understanding across images and video. The Instruct model targets general vision-language use (VQA, document parsing, chart/table...",
       "pricing": {
-        "prompt": "0.0000002",
-        "completion": "0.00000088",
-        "input_cache_read": "0.00000011"
+        "prompt": "0.00000021",
+        "completion": "0.0000019",
+        "input_cache_read": "0.0000001"
       },
       "context_length": 262144,
       "architecture": {
@@ -8049,7 +8050,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 16384
+        "max_completion_tokens": 32768
       }
     },
     {
@@ -8114,8 +8115,9 @@
       "created": 1757612213,
       "description": "Qwen3-Next-80B-A3B-Instruct is an instruction-tuned chat model in the Qwen3-Next series optimized for fast, stable responses without \u201cthinking\u201d traces. It targets complex tasks across reasoning, code generation, knowledge QA, and multilingual...",
       "pricing": {
-        "prompt": "0.00000009",
-        "completion": "0.0000011"
+        "prompt": "0.0000001",
+        "completion": "0.0000011",
+        "input_cache_read": "0.00000007"
       },
       "context_length": 262144,
       "architecture": {
@@ -8124,7 +8126,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 16384
+        "max_completion_tokens": 235929
       }
     },
     {
@@ -9726,7 +9728,7 @@
       "id": "openrouter/auto",
       "name": "Auto Router",
       "created": 1793885889,
-      "description": "Auto is OpenRouter\u2019s flagship model router, built for general-purpose usage. It adapts to each request, choosing cost-optimal models and adjusting reasoning effort. It balances task difficulty, benchmark results, live prices,...",
+      "description": "Auto is OpenRouter\u2019s flagship model router, built for general-purpose usage. Each request bills at the routed model's rate (API pricing shows -1). It adapts to each request, choosing cost-optimal models...",
       "pricing": {
         "prompt": "-1",
         "completion": "-1"
@@ -9745,7 +9747,7 @@
       "id": "openrouter/auto-code",
       "name": "Auto Code",
       "created": 1793884321,
-      "description": "Auto Code is OpenRouter\u2019s router built specifically for coding agents and harnesses. It uses the same routing engine as the [Auto Router](https://openrouter.ai/openrouter/auto), with every request treated as part of an...",
+      "description": "Auto Code is OpenRouter\u2019s router built specifically for coding agents and harnesses. Each request bills at the routed model's rate (API pricing shows -1). It uses the same routing engine...",
       "pricing": {
         "prompt": "-1",
         "completion": "-1"
@@ -9802,7 +9804,7 @@
       "id": "openrouter/auto-beta",
       "name": "Auto Router (Beta)",
       "created": 1784311165,
-      "description": "The experimental version of our Auto Router where we test new improvements. Use it to get the latest and greatest version of our general purpose auto router, but expect beta...",
+      "description": "The experimental version of our Auto Router where we test new improvements. Each request bills at the routed model's rate (API pricing shows -1). Use it to get the latest...",
       "pricing": {
         "prompt": "-1",
         "completion": "-1"
@@ -9821,7 +9823,7 @@
       "id": "openrouter/fusion",
       "name": "OpenRouter: Fusion",
       "created": 1781371647,
-      "description": "Fusion turns your prompt into a small multi-model deliberation. A panel of expert models (see below) analyzes your prompt in parallel with web search and web fetch enabled, then a...",
+      "description": "Fusion turns your prompt into a small multi-model deliberation. Each request bills at the rates of the models it calls (API pricing shows -1). A panel of expert models (see...",
       "pricing": {
         "prompt": "-1",
         "completion": "-1"
@@ -9840,7 +9842,7 @@
       "id": "openrouter/pareto-code",
       "name": "Pareto Code Router",
       "created": 1776747900,
-      "description": "The Pareto Router maintains a tiered shortlist of strong coding models, ranked by [Artificial Analysis](https://artificialanalysis.ai/) coding percentiles. Set min_coding_score between 0 and 1 on the [pareto-router plugin](https://openrouter.ai/docs/guides/routing/routers/pareto-router#the-min_codin",
+      "description": "The Pareto Router maintains a tiered shortlist of strong coding models, ranked by [Artificial Analysis](https://artificialanalysis.ai/) coding percentiles. Each request bills at the routed model's rate (API pricing shows -1). Set...",
       "pricing": {
         "prompt": "-1",
         "completion": "-1"
