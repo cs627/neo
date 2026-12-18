@@ -1,7 +1,47 @@
 {
-  "fetched_at": "2026-12-17T01:00:45Z",
+  "fetched_at": "2026-12-18T01:01:01Z",
   "total": 441,
   "models": [
+    {
+      "id": "mistralai/mistral-5-flash",
+      "name": "Mistral: Mistral 5 Flash",
+      "created": 1797522689,
+      "description": "Mistral 5 Flash aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads. It offers a 1M-token context window...",
+      "pricing": {
+        "prompt": "0.000000105",
+        "completion": "0.0000003",
+        "input_cache_read": "0.0000000125"
+      },
+      "context_length": 1048576,
+      "architecture": {
+        "modality": "text+image->text",
+        "tokenizer": "Mistral"
+      },
+      "top_provider": {
+        "name": "",
+        "max_completion_tokens": 262144
+      }
+    },
+    {
+      "id": "mistralai/mistral-5-nano",
+      "name": "Mistral: Mistral 5 Nano",
+      "created": 1797522689,
+      "description": "Mistral 5 Nano aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads in latency-sensitive scenarios. It offers a...",
+      "pricing": {
+        "prompt": "0.0000000525",
+        "completion": "0.00000015",
+        "input_cache_read": "0.00000000625"
+      },
+      "context_length": 1048576,
+      "architecture": {
+        "modality": "text+image->text",
+        "tokenizer": "Mistral"
+      },
+      "top_provider": {
+        "name": "",
+        "max_completion_tokens": 262144
+      }
+    },
     {
       "id": "google/lyria-4",
       "name": "Google: Lyria 4",
@@ -39,26 +79,6 @@
       "top_provider": {
         "name": "",
         "max_completion_tokens": 28800
-      }
-    },
-    {
-      "id": "qwen/qwen3.8-flash-next",
-      "name": "Qwen: Qwen3.8 Flash Next",
-      "created": 1797366751,
-      "description": "Qwen3.8-Flash-Next is the open-weight multimodal reasoning model from Alibaba's Qwen team that the hosted Qwen3.8 Flash is built on. It accepts text, image, and video input and has a native...",
-      "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000005",
-        "input_cache_read": "0.00000003"
-      },
-      "context_length": 262144,
-      "architecture": {
-        "modality": "text+image+video->text",
-        "tokenizer": "Qwen"
-      },
-      "top_provider": {
-        "name": "",
-        "max_completion_tokens": 32768
       }
     },
     {
@@ -118,6 +138,26 @@
       "top_provider": {
         "name": "",
         "max_completion_tokens": 384000
+      }
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214:tee",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+      "created": 1797250980,
+      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek\u2019s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
+      "pricing": {
+        "prompt": "0.0000006",
+        "completion": "0.00000145",
+        "input_cache_read": "0.00000001"
+      },
+      "context_length": 1048576,
+      "architecture": {
+        "modality": "text+image->text",
+        "tokenizer": "DeepSeek"
+      },
+      "top_provider": {
+        "name": "",
+        "max_completion_tokens": 943718
       }
     },
     {
@@ -229,9 +269,8 @@
       "created": 1796350868,
       "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and...",
       "pricing": {
-        "prompt": "0.000000024",
-        "completion": "0.000000144",
-        "input_cache_read": "0.0000000012"
+        "prompt": "0.00000002",
+        "completion": "0.00000015"
       },
       "context_length": 1048576,
       "architecture": {
@@ -273,7 +312,7 @@
         "completion": "0.0000031",
         "input_cache_read": "0.00000005"
       },
-      "context_length": 1000000,
+      "context_length": 1048576,
       "architecture": {
         "modality": "text+image+video->text",
         "tokenizer": "Other"
@@ -485,9 +524,9 @@
       "created": 1796047803,
       "description": "This model always redirects to the latest model in the Kimi Pro family.",
       "pricing": {
-        "prompt": "0.00000021",
+        "prompt": "0.000000207",
         "completion": "0.0000081",
-        "input_cache_read": "0.00000018"
+        "input_cache_read": "0.000000155"
       },
       "context_length": 1048576,
       "architecture": {
@@ -580,26 +619,6 @@
       }
     },
     {
-      "id": "upstage/solar-pro-4-contributor",
-      "name": "Upstage: Solar Pro 4 Contributor",
-      "created": 1795562304,
-      "description": "Solar Pro 4 Contributor is the same Solar Pro 4 model from Upstage, offered at a lower rate in exchange for allowing Upstage to use interaction data to improve its...",
-      "pricing": {
-        "prompt": "0.00000009",
-        "completion": "0.00000036",
-        "input_cache_read": "0.000000018"
-      },
-      "context_length": 524288,
-      "architecture": {
-        "modality": "text->text",
-        "tokenizer": "Other"
-      },
-      "top_provider": {
-        "name": "",
-        "max_completion_tokens": 131072
-      }
-    },
-    {
       "id": "xiaomi/mimo-v2.6-flash-mopd",
       "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
       "created": 1795456634,
@@ -625,9 +644,9 @@
       "created": 1795227585,
       "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared...",
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.0000003",
-        "input_cache_read": "0.000000015"
+        "prompt": "0.00000006",
+        "completion": "0.00000024",
+        "input_cache_read": "0.000000012"
       },
       "context_length": 1048576,
       "architecture": {
@@ -636,7 +655,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 943718
+        "max_completion_tokens": 65536
       }
     },
     {
@@ -665,9 +684,9 @@
       "created": 1795222188,
       "description": "DaisyRose 27B is an open-weight multimodal reasoning model from RadixArk, trained from [Qwen3.8 27B](https://openrouter.ai/qwen/qwen3.8-27b) using reinforcement learning only on long-horizon agent tasks, with no supervised fine-tuning or distillation. It is...",
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.000001875",
-        "input_cache_read": "0.0000000375"
+        "prompt": "0.0000002",
+        "completion": "0.0000025",
+        "input_cache_read": "0.00000005"
       },
       "context_length": 262144,
       "architecture": {
@@ -1618,9 +1637,9 @@
       "created": 1792778188,
       "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D...",
       "pricing": {
-        "prompt": "0.00000021",
+        "prompt": "0.000000207",
         "completion": "0.0000081",
-        "input_cache_read": "0.00000018"
+        "input_cache_read": "0.000000155"
       },
       "context_length": 1048576,
       "architecture": {
@@ -1694,9 +1713,9 @@
       "created": 1792225624,
       "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model...",
       "pricing": {
-        "prompt": "0.000000045",
-        "completion": "0.00000025",
-        "input_cache_read": "0.0000000025"
+        "prompt": "0.0000001",
+        "completion": "0.0000004",
+        "input_cache_read": "0.000000002"
       },
       "context_length": 1048576,
       "architecture": {
@@ -1774,9 +1793,9 @@
       "created": 1792160499,
       "description": "Beam 1.0 is Reflection's open-weight reasoning model for coding and long-horizon agentic workflows. It uses a sparse mixture-of-experts architecture with 501B total and 23B active parameters per token, and a...",
       "pricing": {
-        "prompt": "0.00000026",
-        "completion": "0.000001",
-        "input_cache_read": "0.00000004"
+        "prompt": "0.000000125",
+        "completion": "0.0000004",
+        "input_cache_read": "0.000000015"
       },
       "context_length": 1048576,
       "architecture": {
@@ -1785,7 +1804,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 943718
+        "max_completion_tokens": 131072
       }
     },
     {
@@ -2934,9 +2953,9 @@
       "created": 1789399174,
       "description": "This model always redirects to the latest model in the DeepSeek Pro family.",
       "pricing": {
-        "prompt": "0.00000054912",
-        "completion": "0.00000164736",
-        "input_cache_read": "0.000000017472"
+        "prompt": "0.00000055",
+        "completion": "0.000002",
+        "input_cache_read": "0.0000003"
       },
       "context_length": 1048576,
       "architecture": {
@@ -2974,9 +2993,9 @@
       "created": 1789399150,
       "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
       "pricing": {
-        "prompt": "0.0000003",
-        "completion": "0.0000012",
-        "input_cache_read": "0.000000006"
+        "prompt": "0.0000006",
+        "completion": "0.00000145",
+        "input_cache_read": "0.00000001"
       },
       "context_length": 1048576,
       "architecture": {
@@ -3414,6 +3433,7 @@
       "pricing": {
         "prompt": "0.00000125",
         "completion": "0.00000425",
+        "web_search": "0.0025",
         "input_cache_read": "0.00000015"
       },
       "context_length": 1048576,
@@ -3846,9 +3866,9 @@
       "created": 1786722910,
       "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be...",
       "pricing": {
-        "prompt": "0.000000035",
-        "completion": "0.0000015",
-        "input_cache_read": "0.0000000175"
+        "prompt": "0.00000045",
+        "completion": "0.000003",
+        "input_cache_read": "0.0000001"
       },
       "context_length": 1024000,
       "architecture": {
@@ -3857,7 +3877,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 131072
+        "max_completion_tokens": 900000
       }
     },
     {
@@ -3997,9 +4017,9 @@
       "created": 1786549364,
       "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
       "pricing": {
-        "prompt": "0.00000054912",
-        "completion": "0.00000164736",
-        "input_cache_read": "0.000000017472"
+        "prompt": "0.00000055",
+        "completion": "0.000002",
+        "input_cache_read": "0.0000003"
       },
       "context_length": 1048576,
       "architecture": {
@@ -5282,9 +5302,9 @@
       "created": 1780551208,
       "description": "NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE). Built on a hybrid Transformer-Mamba mixture-of-experts architecture, it...",
       "pricing": {
-        "prompt": "0.0000005",
-        "completion": "0.0000022",
-        "input_cache_read": "0.0000001"
+        "prompt": "0.0000003",
+        "completion": "0.0000012",
+        "input_cache_read": "0.00000006"
       },
       "context_length": 262144,
       "architecture": {
@@ -5293,7 +5313,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 16384
+        "max_completion_tokens": 235929
       }
     },
     {
@@ -6051,9 +6071,9 @@
       "created": 1777000679,
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
       "pricing": {
-        "prompt": "0.00000062206",
-        "completion": "0.0000015086",
-        "input_cache_read": "0.00000022"
+        "prompt": "0.000000888188",
+        "completion": "0.0000015082",
+        "input_cache_read": "0.0000002"
       },
       "context_length": 1048576,
       "architecture": {
@@ -6179,9 +6199,9 @@
       "created": 1775578025,
       "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on...",
       "pricing": {
-        "prompt": "0.0000009394",
-        "completion": "0.0000029524",
-        "input_cache_read": "0.00000017446"
+        "prompt": "0.0000014",
+        "completion": "0.0000044",
+        "input_cache_read": "0.00000026"
       },
       "context_length": 204800,
       "architecture": {
@@ -7329,9 +7349,9 @@
       "created": 1766378014,
       "description": "GLM-4.7 is Z.ai\u2019s latest flagship model, featuring upgrades in two key areas: enhanced programming capabilities and more stable multi-step reasoning/execution. It demonstrates significant improvements in executing complex agent tasks while...",
       "pricing": {
-        "prompt": "0.0000004",
-        "completion": "0.00000175",
-        "input_cache_read": "0.00000008"
+        "prompt": "0.0000006",
+        "completion": "0.0000022",
+        "input_cache_read": "0.00000011"
       },
       "context_length": 202752,
       "architecture": {
@@ -7657,9 +7677,9 @@
       "created": 1764594642,
       "description": "DeepSeek-V3.2 is a large language model designed to harmonize high computational efficiency with strong reasoning and agentic tool-use performance. It introduces DeepSeek Sparse Attention (DSA), a fine-grained sparse attention mechanism...",
       "pricing": {
-        "prompt": "0.00000028",
-        "completion": "0.00000042",
-        "input_cache_read": "0.000000028"
+        "prompt": "0.00000026",
+        "completion": "0.00000038",
+        "input_cache_read": "0.00000013"
       },
       "context_length": 163840,
       "architecture": {
@@ -7668,7 +7688,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 65536
+        "max_completion_tokens": 147456
       }
     },
     {
@@ -8650,25 +8670,6 @@
       }
     },
     {
-      "id": "morph/morph-v3-fast:batch",
-      "name": "Morph: Morph V3 Fast (batch)",
-      "created": 1751910002,
-      "description": "Morph's fastest apply model for code edits. ~10,500 tokens/sec with 96% accuracy for rapid code transformations. The model requires the prompt to be in the following format: <instruction>{instruction}</instruction> <code>{initial_code}</code> <update>{edit_snippet}</update>...",
-      "pricing": {
-        "prompt": "0.0000004",
-        "completion": "0.0000006"
-      },
-      "context_length": 81920,
-      "architecture": {
-        "modality": "text->text",
-        "tokenizer": "Other"
-      },
-      "top_provider": {
-        "name": "",
-        "max_completion_tokens": 38000
-      }
-    },
-    {
       "id": "mistralai/mistral-small-3.2-24b-instruct",
       "name": "Mistral: Mistral Small 3.2 24B",
       "created": 1750443016,
@@ -9267,8 +9268,8 @@
       "created": 1735241320,
       "description": "DeepSeek-V3 is the latest model from the DeepSeek team, building upon the instruction following and coding abilities of the previous versions. Pre-trained on nearly 15 trillion tokens, the reported evaluations...",
       "pricing": {
-        "prompt": "0.0000002574",
-        "completion": "0.0000010287"
+        "prompt": "0.00000032",
+        "completion": "0.00000089"
       },
       "context_length": 163840,
       "architecture": {
@@ -9277,7 +9278,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 16000
+        "max_completion_tokens": 16384
       }
     },
     {
