@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T01:01:01Z",
+  "fetched_at": "2026-12-19T01:00:53Z",
   "total": 50,
   "models": [
     {
@@ -456,6 +456,30 @@
       "outputTokenLimit": 65536
     },
     {
+      "name": "models/gemini-helium",
+      "description": "Gemini Helium",
+      "displayName": "Gemini Helium",
+      "supportedMethods": [
+        "generateContent",
+        "countTokens",
+        "batchGenerateContent"
+      ],
+      "inputTokenLimit": 1048576,
+      "outputTokenLimit": 65536
+    },
+    {
+      "name": "models/gemini-4-helium",
+      "description": "Gemini 4 Helium",
+      "displayName": "Gemini 4 Helium",
+      "supportedMethods": [
+        "generateContent",
+        "countTokens",
+        "batchGenerateContent"
+      ],
+      "inputTokenLimit": 1048576,
+      "outputTokenLimit": 65536
+    },
+    {
       "name": "models/lyria-3-clip-preview",
       "description": "Lyria 3 30s model Preview",
       "displayName": "Lyria 3 Clip Preview",
@@ -574,28 +598,6 @@
       "name": "models/antigravity-preview-05-2026",
       "description": "Preview release of Antigravity Agent (05-2026)",
       "displayName": "Antigravity Agent Preview",
-      "supportedMethods": [
-        "generateContent",
-        "countTokens"
-      ],
-      "inputTokenLimit": 1048576,
-      "outputTokenLimit": 65536
-    },
-    {
-      "name": "models/antigravity-preview-09-2026",
-      "description": "Preview release of Antigravity Agent (09-2026)",
-      "displayName": "Antigravity Agent Preview",
-      "supportedMethods": [
-        "generateContent",
-        "countTokens"
-      ],
-      "inputTokenLimit": 1048576,
-      "outputTokenLimit": 65536
-    },
-    {
-      "name": "models/antigravity-preview-latest",
-      "description": "Latest preview release of Antigravity Agent",
-      "displayName": "Antigravity Agent Preview Latest",
       "supportedMethods": [
         "generateContent",
         "countTokens"
