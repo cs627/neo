@@ -1,7 +1,27 @@
 {
-  "fetched_at": "2026-12-25T01:01:00Z",
-  "total": 457,
+  "fetched_at": "2026-12-26T01:00:58Z",
+  "total": 458,
   "models": [
+    {
+      "id": "moonshotai/kimi-k3.2-flash",
+      "name": "MoonshotAI: Kimi K3.2 Flash",
+      "created": 1798207066,
+      "description": "Kimi K3.2 Flash is a fast, cost-efficient multimodal reasoning model from Moonshot AI, and the first Flash tier in the Kimi family. It is suited for high-volume and latency-sensitive work...",
+      "pricing": {
+        "prompt": "0.0000003",
+        "completion": "0.0000012",
+        "input_cache_read": "0.000000006"
+      },
+      "context_length": 1048576,
+      "architecture": {
+        "modality": "text+image+video->text",
+        "tokenizer": "Other"
+      },
+      "top_provider": {
+        "name": "",
+        "max_completion_tokens": 943718
+      }
+    },
     {
       "id": "tencent/hy4.1-flash",
       "name": "Tencent: Hy4.1 flash",
@@ -393,9 +413,9 @@
       "created": 1797250980,
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek\u2019s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
       "pricing": {
-        "prompt": "0.00000001",
-        "completion": "0.00000012",
-        "input_cache_read": "0.00000009"
+        "prompt": "0.00000002",
+        "completion": "0.0000001",
+        "input_cache_read": "0.000000018"
       },
       "context_length": 1048576,
       "architecture": {
@@ -404,7 +424,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 262144
+        "max_completion_tokens": 943718
       }
     },
     {
@@ -413,8 +433,8 @@
       "created": 1797250980,
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek\u2019s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
       "pricing": {
-        "prompt": "0.000000025",
-        "completion": "0.00000015",
+        "prompt": "0.000000027",
+        "completion": "0.000000163",
         "input_cache_read": "0.000000001"
       },
       "context_length": 1048576,
@@ -2239,7 +2259,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 943718
+        "max_completion_tokens": 262144
       }
     },
     {
@@ -3346,9 +3366,9 @@
       "created": 1789399174,
       "description": "This model always redirects to the latest model in the DeepSeek Pro family.",
       "pricing": {
-        "prompt": "0.00000077",
-        "completion": "0.0000043",
-        "input_cache_read": "0.000000274"
+        "prompt": "0.00000132",
+        "completion": "0.00000396",
+        "input_cache_read": "0.000000044"
       },
       "context_length": 1048576,
       "architecture": {
@@ -3357,7 +3377,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 943718
+        "max_completion_tokens": 393216
       }
     },
     {
@@ -3366,9 +3386,9 @@
       "created": 1789399150,
       "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
       "pricing": {
-        "prompt": "0.00000001",
-        "completion": "0.00000012",
-        "input_cache_read": "0.00000009"
+        "prompt": "0.00000002",
+        "completion": "0.0000001",
+        "input_cache_read": "0.000000018"
       },
       "context_length": 1048576,
       "architecture": {
@@ -3377,7 +3397,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 262144
+        "max_completion_tokens": 943718
       }
     },
     {
@@ -3601,7 +3621,7 @@
       "pricing": {
         "prompt": "0.000002",
         "completion": "0.000006",
-        "web_search": "0.01",
+        "web_search": "0.007",
         "input_cache_read": "0.00000025"
       },
       "context_length": 1000000,
@@ -3620,9 +3640,9 @@
       "created": 1789021285,
       "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on...",
       "pricing": {
-        "prompt": "0.00000013",
-        "completion": "0.00000059",
-        "input_cache_read": "0.000000002"
+        "prompt": "0.00000005",
+        "completion": "0.00000024",
+        "input_cache_read": "0.000000018"
       },
       "context_length": 1048576,
       "architecture": {
@@ -4449,9 +4469,9 @@
       "created": 1786549364,
       "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
       "pricing": {
-        "prompt": "0.00000077",
-        "completion": "0.0000043",
-        "input_cache_read": "0.000000274"
+        "prompt": "0.00000132",
+        "completion": "0.00000396",
+        "input_cache_read": "0.000000044"
       },
       "context_length": 1048576,
       "architecture": {
@@ -4460,7 +4480,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 943718
+        "max_completion_tokens": 393216
       }
     },
     {
@@ -4755,7 +4775,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 65536
+        "max_completion_tokens": 131072
       }
     },
     {
@@ -6332,12 +6352,14 @@
       "pricing": {
         "prompt": "0.0000003",
         "completion": "0.0000018",
+        "input_cache_read": "0.00000003",
         "input_cache_write": "0.000000375",
         "overrides": [
           {
             "min_prompt_tokens": 256000,
             "prompt": "0.000000375",
             "completion": "0.00000225",
+            "input_cache_read": "0.0000000375",
             "input_cache_write": "0.00000046875"
           }
         ]
@@ -6360,12 +6382,14 @@
       "pricing": {
         "prompt": "0.0000001875",
         "completion": "0.000001125",
+        "input_cache_read": "0.00000001875",
         "input_cache_write": "0.000000234375",
         "overrides": [
           {
             "min_prompt_tokens": 256000,
             "prompt": "0.00000075",
             "completion": "0.000003",
+            "input_cache_read": "0.000000075",
             "input_cache_write": "0.0000009375"
           }
         ]
@@ -6670,9 +6694,9 @@
       "created": 1775227989,
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference \u2014 delivering near-31B quality at...",
       "pricing": {
-        "prompt": "0.00000006375",
-        "completion": "0.00000019125",
-        "input_cache_read": "0.000000031875"
+        "prompt": "0.00000005625",
+        "completion": "0.00000016875",
+        "input_cache_read": "0.000000028125"
       },
       "context_length": 262144,
       "architecture": {
@@ -6729,8 +6753,9 @@
       "created": 1775148486,
       "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
       "pricing": {
-        "prompt": "0.0000002",
-        "completion": "0.0000004"
+        "prompt": "0.000000089",
+        "completion": "0.000000148",
+        "input_cache_read": "0.000000044"
       },
       "context_length": 262144,
       "architecture": {
@@ -6789,12 +6814,14 @@
       "pricing": {
         "prompt": "0.000000325",
         "completion": "0.00000195",
+        "input_cache_read": "0.0000000325",
         "input_cache_write": "0.00000040625",
         "overrides": [
           {
             "min_prompt_tokens": 256000,
             "prompt": "0.0000013",
             "completion": "0.0000039",
+            "input_cache_read": "0.00000013",
             "input_cache_write": "0.000001625"
           }
         ]
@@ -7537,9 +7564,9 @@
       "created": 1771223018,
       "description": "The Qwen3.5 series 397B-A17B native vision-language model is built on a hybrid architecture that integrates a linear attention mechanism with a sparse mixture-of-experts model, achieving higher inference efficiency. It delivers...",
       "pricing": {
-        "prompt": "0.00000045",
-        "completion": "0.000003",
-        "input_cache_read": "0.00000022"
+        "prompt": "0.0000005",
+        "completion": "0.0000036",
+        "input_cache_read": "0.0000003"
       },
       "context_length": 262144,
       "architecture": {
@@ -7548,7 +7575,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 81920
+        "max_completion_tokens": 235929
       }
     },
     {
