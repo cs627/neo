@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-26T01:00:58Z",
-  "total": 458,
+  "fetched_at": "2026-12-27T01:00:59Z",
+  "total": 463,
   "models": [
     {
       "id": "moonshotai/kimi-k3.2-flash",
@@ -31,6 +31,26 @@
         "prompt": "0.000000035",
         "completion": "0.0000001405",
         "input_cache_read": "0.0000000015"
+      },
+      "context_length": 1048576,
+      "architecture": {
+        "modality": "text+image->text",
+        "tokenizer": "Other"
+      },
+      "top_provider": {
+        "name": "",
+        "max_completion_tokens": 65536
+      }
+    },
+    {
+      "id": "tencent/hy4.1-flash:tee",
+      "name": "Tencent: Hy4.1 flash (TEE)",
+      "created": 1798084902,
+      "description": "Hy4.1 flash is an open-weight multimodal reasoning model from Tencent, with 12B active parameters, roughly a quarter of the flagship [Hy4](https://openrouter.ai/tencent/hy4). It accepts text and image input, has a 1M-token...",
+      "pricing": {
+        "prompt": "0.00000015",
+        "completion": "0.0000006",
+        "input_cache_read": "0.000000015"
       },
       "context_length": 1048576,
       "architecture": {
@@ -433,8 +453,8 @@
       "created": 1797250980,
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek\u2019s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
       "pricing": {
-        "prompt": "0.000000027",
-        "completion": "0.000000163",
+        "prompt": "0.000000026",
+        "completion": "0.000000151",
         "input_cache_read": "0.000000001"
       },
       "context_length": 1048576,
@@ -886,9 +906,9 @@
       "created": 1796047803,
       "description": "This model always redirects to the latest model in the Kimi Pro family.",
       "pricing": {
-        "prompt": "0.000004",
-        "completion": "0.00002",
-        "input_cache_read": "0.0000004"
+        "prompt": "0.000002",
+        "completion": "0.00001",
+        "input_cache_read": "0.0000002"
       },
       "context_length": 1048576,
       "architecture": {
@@ -897,7 +917,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 943718
+        "max_completion_tokens": 65535
       }
     },
     {
@@ -2072,9 +2092,9 @@
       "created": 1792778188,
       "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D...",
       "pricing": {
-        "prompt": "0.000004",
-        "completion": "0.00002",
-        "input_cache_read": "0.0000004"
+        "prompt": "0.000002",
+        "completion": "0.00001",
+        "input_cache_read": "0.0000002"
       },
       "context_length": 1048576,
       "architecture": {
@@ -2083,7 +2103,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 943718
+        "max_completion_tokens": 65535
       }
     },
     {
@@ -2168,9 +2188,9 @@
       "created": 1792225624,
       "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model...",
       "pricing": {
-        "prompt": "0.00000021",
-        "completion": "0.0000011",
-        "input_cache_read": "0.0000000021"
+        "prompt": "0.0000003",
+        "completion": "0.0000012",
+        "input_cache_read": "0.000000006"
       },
       "context_length": 1048576,
       "architecture": {
@@ -2179,7 +2199,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 65536
+        "max_completion_tokens": 943718
       }
     },
     {
@@ -4318,9 +4338,9 @@
       "created": 1786722910,
       "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be...",
       "pricing": {
-        "prompt": "0.00000006",
-        "completion": "0.00000196",
-        "input_cache_read": "0.000000059"
+        "prompt": "0.000000035",
+        "completion": "0.0000015",
+        "input_cache_read": "0.0000000175"
       },
       "context_length": 1024000,
       "architecture": {
@@ -4329,7 +4349,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 235929
+        "max_completion_tokens": 131072
       }
     },
     {
@@ -4985,26 +5005,6 @@
       "top_provider": {
         "name": "",
         "max_completion_tokens": 16384
-      }
-    },
-    {
-      "id": "moonshotai/kimi-k3:tee",
-      "name": "MoonshotAI: Kimi K3 (TEE)",
-      "created": 1784215858,
-      "description": "Kimi K3 is a 2.8T parameter open-weight multimodal reasoning model from Moonshot AI. It is suited for complex coding, knowledge work, and long-horizon agentic workflows, and is particularly strong at...",
-      "pricing": {
-        "prompt": "0.0000023",
-        "completion": "0.000012",
-        "input_cache_read": "0.00000017411"
-      },
-      "context_length": 1048576,
-      "architecture": {
-        "modality": "text+image+video->text",
-        "tokenizer": "Other"
-      },
-      "top_provider": {
-        "name": "",
-        "max_completion_tokens": 65535
       }
     },
     {
@@ -6277,26 +6277,6 @@
       }
     },
     {
-      "id": "~moonshotai/kimi-latest:tee",
-      "name": "MoonshotAI: Kimi Latest (TEE)",
-      "created": 1777318428,
-      "description": "This model always redirects to the latest model in the Kimi family.",
-      "pricing": {
-        "prompt": "0.0000023",
-        "completion": "0.000012",
-        "input_cache_read": "0.00000017411"
-      },
-      "context_length": 1048576,
-      "architecture": {
-        "modality": "text+image+video->text",
-        "tokenizer": "Router"
-      },
-      "top_provider": {
-        "name": "",
-        "max_completion_tokens": 65535
-      }
-    },
-    {
       "id": "~google/gemini-flash-latest",
       "name": "Google: Gemini Flash Latest",
       "created": 1777318398,
@@ -6753,9 +6733,9 @@
       "created": 1775148486,
       "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
       "pricing": {
-        "prompt": "0.000000089",
-        "completion": "0.000000148",
-        "input_cache_read": "0.000000044"
+        "prompt": "0.000000069",
+        "completion": "0.000000116",
+        "input_cache_read": "0.000000034"
       },
       "context_length": 262144,
       "architecture": {
@@ -7662,6 +7642,26 @@
       }
     },
     {
+      "id": "qwen/qwen3-coder-next:tee",
+      "name": "Qwen: Qwen3 Coder Next (TEE)",
+      "created": 1770164101,
+      "description": "Qwen3-Coder-Next is an open-weight causal language model optimized for coding agents and local development workflows. It uses a sparse MoE design with 80B total parameters and only 3B activated per...",
+      "pricing": {
+        "prompt": "0.00000011",
+        "completion": "0.0000008",
+        "input_cache_read": "0.0000000495"
+      },
+      "context_length": 262144,
+      "architecture": {
+        "modality": "text->text",
+        "tokenizer": "Qwen"
+      },
+      "top_provider": {
+        "name": "",
+        "max_completion_tokens": 65536
+      }
+    },
+    {
       "id": "moonshotai/kimi-k2.5",
       "name": "MoonshotAI: Kimi K2.5",
       "created": 1769487076,
@@ -8056,8 +8056,7 @@
       "description": "Mistral Large 3 2512 is Mistral\u2019s most capable model to date, featuring a sparse mixture-of-experts architecture with 41B active parameters (675B total), and released under the Apache 2.0 license.",
       "pricing": {
         "prompt": "0.0000005",
-        "completion": "0.0000015",
-        "input_cache_read": "0.00000005"
+        "completion": "0.0000015"
       },
       "context_length": 262144,
       "architecture": {
@@ -8107,6 +8106,26 @@
       "top_provider": {
         "name": "",
         "max_completion_tokens": 147456
+      }
+    },
+    {
+      "id": "deepseek/deepseek-v3.2:tee",
+      "name": "DeepSeek: DeepSeek V3.2 (TEE)",
+      "created": 1764594642,
+      "description": "DeepSeek-V3.2 is a large language model designed to harmonize high computational efficiency with strong reasoning and agentic tool-use performance. It introduces DeepSeek Sparse Attention (DSA), a fine-grained sparse attention mechanism...",
+      "pricing": {
+        "prompt": "0.00000026",
+        "completion": "0.00000042",
+        "input_cache_read": "0.00000013"
+      },
+      "context_length": 163840,
+      "architecture": {
+        "modality": "text->text",
+        "tokenizer": "DeepSeek"
+      },
+      "top_provider": {
+        "name": "",
+        "max_completion_tokens": 65536
       }
     },
     {
@@ -8359,6 +8378,26 @@
       "pricing": {
         "prompt": "0.00000015",
         "completion": "0.0000006"
+      },
+      "context_length": 262144,
+      "architecture": {
+        "modality": "text+image->text",
+        "tokenizer": "Qwen3"
+      },
+      "top_provider": {
+        "name": "",
+        "max_completion_tokens": 16384
+      }
+    },
+    {
+      "id": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+      "name": "Qwen: Qwen3 VL 30B A3B Instruct (TEE)",
+      "created": 1759794476,
+      "description": "Qwen3-VL-30B-A3B-Instruct is a multimodal model that unifies strong text generation with visual understanding for images and videos. Its Instruct variant optimizes instruction-following for general multimodal tasks. It excels in perception...",
+      "pricing": {
+        "prompt": "0.00000017",
+        "completion": "0.00000065",
+        "input_cache_read": "0.000000085"
       },
       "context_length": 262144,
       "architecture": {
@@ -8685,6 +8724,26 @@
       }
     },
     {
+      "id": "openai/gpt-oss-120b:tee",
+      "name": "OpenAI: gpt-oss-120b (TEE)",
+      "created": 1754414231,
+      "description": "gpt-oss-120b is an open-weight, 117B-parameter Mixture-of-Experts (MoE) language model from OpenAI designed for high-reasoning, agentic, and general-purpose production use cases. It activates 5.1B parameters per forward pass and is optimized...",
+      "pricing": {
+        "prompt": "0.00000009",
+        "completion": "0.00000036",
+        "input_cache_read": "0.0000000315"
+      },
+      "context_length": 131072,
+      "architecture": {
+        "modality": "text->text",
+        "tokenizer": "GPT"
+      },
+      "top_provider": {
+        "name": "",
+        "max_completion_tokens": 65536
+      }
+    },
+    {
       "id": "openai/gpt-oss-20b",
       "name": "OpenAI: gpt-oss-20b",
       "created": 1754414229,
@@ -8822,6 +8881,26 @@
       "top_provider": {
         "name": "",
         "max_completion_tokens": 235929
+      }
+    },
+    {
+      "id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+      "name": "Qwen: Qwen3 30B A3B Instruct 2507 (TEE)",
+      "created": 1753806965,
+      "description": "Qwen3-30B-A3B-Instruct-2507 is a 30.5B-parameter mixture-of-experts language model from Qwen, with 3.3B active parameters per inference. It operates in non-thinking mode and is designed for high-quality instruction following, multilingual understanding, and...",
+      "pricing": {
+        "prompt": "0.0000001",
+        "completion": "0.00000032",
+        "input_cache_read": "0.00000005"
+      },
+      "context_length": 262144,
+      "architecture": {
+        "modality": "text->text",
+        "tokenizer": "Qwen3"
+      },
+      "top_provider": {
+        "name": "",
+        "max_completion_tokens": 65536
       }
     },
     {
@@ -9399,7 +9478,8 @@
       "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,...",
       "pricing": {
         "prompt": "0.00000008",
-        "completion": "0.00000016"
+        "completion": "0.00000045",
+        "input_cache_read": "0.00000004"
       },
       "context_length": 131072,
       "architecture": {
@@ -9408,7 +9488,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 16384
+        "max_completion_tokens": 117964
       }
     },
     {
@@ -9962,6 +10042,26 @@
       "top_provider": {
         "name": "",
         "max_completion_tokens": 16384
+      }
+    },
+    {
+      "id": "mistralai/mistral-nemo:tee",
+      "name": "Mistral: Mistral Nemo (TEE)",
+      "created": 1721347200,
+      "description": "A 12B parameter model with a 128k token context length built by Mistral in collaboration with NVIDIA. The model is multilingual, supporting English, French, German, Spanish, Italian, Portuguese, Chinese, Japanese,...",
+      "pricing": {
+        "prompt": "0.00000003",
+        "completion": "0.00000003",
+        "input_cache_read": "0.000000015"
+      },
+      "context_length": 131072,
+      "architecture": {
+        "modality": "text->text",
+        "tokenizer": "Mistral"
+      },
+      "top_provider": {
+        "name": "",
+        "max_completion_tokens": 65536
       }
     },
     {
