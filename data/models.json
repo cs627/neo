@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-28T01:00:18Z",
-  "total": 464,
+  "fetched_at": "2026-12-29T01:00:40Z",
+  "total": 460,
   "models": [
     {
       "id": "moonshotai/kimi-k3.2-flash",
@@ -220,9 +220,9 @@
       "created": 1797630757,
       "description": "Muse Glimmer 1.5 is a 30B dense, open-weight multimodal model from Meta Superintelligence Labs, built for agentic and coding workflows that run locally on a single consumer GPU. Compared with...",
       "pricing": {
-        "prompt": "0.00000029",
+        "prompt": "0.0000003",
         "completion": "0.0000012",
-        "input_cache_read": "0.000000039"
+        "input_cache_read": "0.00000004"
       },
       "context_length": 1048576,
       "architecture": {
@@ -231,7 +231,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 65536
+        "max_completion_tokens": 943718
       }
     },
     {
@@ -957,7 +957,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 64000
+        "max_completion_tokens": 943718
       }
     },
     {
@@ -2168,9 +2168,9 @@
       "created": 1792225624,
       "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model...",
       "pricing": {
-        "prompt": "0.000000098",
-        "completion": "0.000000294",
-        "input_cache_read": "0.0000000029"
+        "prompt": "0.00000004",
+        "completion": "0.0000003",
+        "input_cache_read": "0.0000000111"
       },
       "context_length": 1048576,
       "architecture": {
@@ -2179,7 +2179,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 393216
+        "max_completion_tokens": 943718
       }
     },
     {
@@ -2457,6 +2457,7 @@
       "pricing": {
         "prompt": "0.000004",
         "completion": "0.00002",
+        "web_search": "0.0025",
         "input_cache_read": "0.0000002"
       },
       "context_length": 1048576,
@@ -2605,9 +2606,9 @@
       "created": 1790950024,
       "description": "Ling 3.1 Flash is a hybrid reasoning mixture-of-experts model from inclusionAI, with 25B active parameters out of 560B total.",
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.000000225",
-        "input_cache_read": "0.000000015"
+        "prompt": "0.0000004",
+        "completion": "0.0000012",
+        "input_cache_read": "0.00000008"
       },
       "context_length": 1048576,
       "architecture": {
@@ -6694,9 +6695,9 @@
       "created": 1775227989,
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference \u2014 delivering near-31B quality at...",
       "pricing": {
-        "prompt": "0.00000005625",
-        "completion": "0.00000016875",
-        "input_cache_read": "0.000000028125"
+        "prompt": "0.00000006375",
+        "completion": "0.00000019125",
+        "input_cache_read": "0.000000031875"
       },
       "context_length": 262144,
       "architecture": {
@@ -6753,9 +6754,9 @@
       "created": 1775148486,
       "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
       "pricing": {
-        "prompt": "0.000000049",
-        "completion": "0.000000082",
-        "input_cache_read": "0.000000025"
+        "prompt": "0.00000008",
+        "completion": "0.000000133",
+        "input_cache_read": "0.00000004"
       },
       "context_length": 262144,
       "architecture": {
@@ -7196,32 +7197,6 @@
       }
     },
     {
-      "id": "google/gemini-3.1-flash-lite-preview",
-      "name": "Google: Gemini 3.1 Flash Lite Preview",
-      "created": 1772512673,
-      "description": "Gemini 3.1 Flash Lite Preview is Google's high-efficiency model optimized for high-volume use cases. It outperforms Gemini 2.5 Flash Lite on overall quality and approaches Gemini 2.5 Flash performance across...",
-      "pricing": {
-        "prompt": "0.00000025",
-        "completion": "0.0000015",
-        "image": "0.00000025",
-        "audio": "0.0000005",
-        "input_audio_cache": "0.00000005",
-        "web_search": "0.014",
-        "internal_reasoning": "0.0000015",
-        "input_cache_read": "0.000000025",
-        "input_cache_write": "0.0000000833333333333333"
-      },
-      "context_length": 1048576,
-      "architecture": {
-        "modality": "text+image+file+audio+video->text",
-        "tokenizer": "Gemini"
-      },
-      "top_provider": {
-        "name": "",
-        "max_completion_tokens": 65536
-      }
-    },
-    {
       "id": "bytedance-seed/seed-2.0-mini",
       "name": "ByteDance Seed: Seed-2.0-Mini",
       "created": 1772131107,
@@ -7245,27 +7220,6 @@
       "top_provider": {
         "name": "",
         "max_completion_tokens": 131072
-      }
-    },
-    {
-      "id": "google/gemini-3.1-flash-image-preview",
-      "name": "Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview)",
-      "created": 1772119558,
-      "description": "Gemini 3.1 Flash Image Preview, a.k.a. \"Nano Banana 2,\" is Google\u2019s latest state of the art image generation and editing model, delivering Pro-level visual quality at Flash speed. It combines...",
-      "pricing": {
-        "prompt": "0.0000005",
-        "completion": "0.000003",
-        "image_output": "0.00006",
-        "web_search": "0.014"
-      },
-      "context_length": 65536,
-      "architecture": {
-        "modality": "text+image->text+image",
-        "tokenizer": "Gemini"
-      },
-      "top_provider": {
-        "name": "",
-        "max_completion_tokens": 58982
       }
     },
     {
@@ -8172,33 +8126,6 @@
       }
     },
     {
-      "id": "google/gemini-3-pro-image-preview",
-      "name": "Google: Nano Banana Pro (Gemini 3 Pro Image Preview)",
-      "created": 1763653797,
-      "description": "Nano Banana Pro is Google\u2019s most advanced image-generation and editing model, built on Gemini 3 Pro. It extends the original Nano Banana with significantly improved multimodal reasoning, real-world grounding, and...",
-      "pricing": {
-        "prompt": "0.000002",
-        "completion": "0.000012",
-        "image": "0.000002",
-        "image_output": "0.00012",
-        "audio": "0.000002",
-        "input_audio_cache": "0.0000002",
-        "web_search": "0.014",
-        "internal_reasoning": "0.000012",
-        "input_cache_read": "0.0000002",
-        "input_cache_write": "0.000000375"
-      },
-      "context_length": 65536,
-      "architecture": {
-        "modality": "text+image->text+image",
-        "tokenizer": "Gemini"
-      },
-      "top_provider": {
-        "name": "",
-        "max_completion_tokens": 32768
-      }
-    },
-    {
       "id": "openai/gpt-5.1",
       "name": "OpenAI: GPT-5.1",
       "created": 1763060305,
@@ -8871,8 +8798,8 @@
       "created": 1753972379,
       "description": "Qwen3-Coder-30B-A3B-Instruct is a 30.5B parameter Mixture-of-Experts (MoE) model with 128 experts (8 active per forward pass), designed for advanced code generation, repository-scale understanding, and agentic tool use. Built on the...",
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006"
+        "prompt": "0.00000007",
+        "completion": "0.00000028"
       },
       "context_length": 262144,
       "architecture": {
@@ -9015,9 +8942,8 @@
       "created": 1753119555,
       "description": "Qwen3-235B-A22B-Instruct-2507 is a multilingual, instruction-tuned mixture-of-experts language model based on the Qwen3-235B architecture, with 22B active parameters per forward pass. It is optimized for general-purpose text generation, including instruction following,...",
       "pricing": {
-        "prompt": "0.00000014",
-        "completion": "0.0000008",
-        "input_cache_read": "0.00000005"
+        "prompt": "0.00000009",
+        "completion": "0.00000055"
       },
       "context_length": 262144,
       "architecture": {
@@ -9026,7 +8952,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 235929
+        "max_completion_tokens": 16384
       }
     },
     {
@@ -9142,42 +9068,6 @@
       "top_provider": {
         "name": "",
         "max_completion_tokens": 16384
-      }
-    },
-    {
-      "id": "google/gemini-2.5-pro-preview",
-      "name": "Google: Gemini 2.5 Pro Preview 06-05",
-      "created": 1749137257,
-      "description": "Gemini 2.5 Pro is Google\u2019s state-of-the-art AI model designed for advanced reasoning, coding, mathematics, and scientific tasks. It employs \u201cthinking\u201d capabilities, enabling it to reason through responses with enhanced accuracy...",
-      "pricing": {
-        "prompt": "0.00000125",
-        "completion": "0.00001",
-        "image": "0.00000125",
-        "audio": "0.00000125",
-        "input_audio_cache": "0.000000125",
-        "web_search": "0.014",
-        "internal_reasoning": "0.00001",
-        "input_cache_read": "0.000000125",
-        "input_cache_write": "0.000000375",
-        "overrides": [
-          {
-            "min_prompt_tokens": 200000,
-            "prompt": "0.0000025",
-            "completion": "0.000015",
-            "audio": "0.0000025",
-            "input_audio_cache": "0.00000025",
-            "input_cache_read": "0.00000025"
-          }
-        ]
-      },
-      "context_length": 1048576,
-      "architecture": {
-        "modality": "text+image+file+audio->text",
-        "tokenizer": "Gemini"
-      },
-      "top_provider": {
-        "name": "",
-        "max_completion_tokens": 65536
       }
     },
     {
