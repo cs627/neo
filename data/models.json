@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T01:00:40Z",
+  "fetched_at": "2026-12-30T01:00:31Z",
   "total": 460,
   "models": [
     {
@@ -453,9 +453,9 @@
       "created": 1797250980,
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek\u2019s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
       "pricing": {
-        "prompt": "0.00000002",
-        "completion": "0.0000001",
-        "input_cache_read": "0.000000018"
+        "prompt": "0.000000015",
+        "completion": "0.00000006",
+        "input_cache_read": "0.0000000003"
       },
       "context_length": 1048576,
       "architecture": {
@@ -464,7 +464,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 943718
+        "max_completion_tokens": 393216
       }
     },
     {
@@ -473,9 +473,9 @@
       "created": 1797250980,
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek\u2019s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
       "pricing": {
-        "prompt": "0.000000023",
+        "prompt": "0.000000038",
         "completion": "0.000000135",
-        "input_cache_read": "0.000000001"
+        "input_cache_read": "0.000000002"
       },
       "context_length": 1048576,
       "architecture": {
@@ -639,8 +639,9 @@
       "created": 1796350868,
       "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and...",
       "pricing": {
-        "prompt": "0.00000002",
-        "completion": "0.00000015"
+        "prompt": "0.00000006",
+        "completion": "0.00000036",
+        "input_cache_read": "0.000000003"
       },
       "context_length": 1048576,
       "architecture": {
@@ -797,8 +798,8 @@
       "created": 1796147413,
       "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
       "pricing": {
-        "prompt": "0.0000005",
-        "completion": "0.000001337",
+        "prompt": "0.000000489",
+        "completion": "0.000001467",
         "input_cache_read": "0.000000015"
       },
       "context_length": 1048576,
@@ -1423,9 +1424,9 @@
       "created": 1794838706,
       "description": "Hy4 flash is a cost-efficient variant of [Hy4](https://openrouter.ai/tencent/hy4) from Tencent, served with roughly a quarter of the flagship's parameter count for lower latency and cost. It targets code assistance, agent...",
       "pricing": {
-        "prompt": "0.000000035",
-        "completion": "0.0000001405",
-        "input_cache_read": "0.0000000015"
+        "prompt": "0.00000005",
+        "completion": "0.0000002",
+        "input_cache_read": "0.000000003"
       },
       "context_length": 1048576,
       "architecture": {
@@ -1434,7 +1435,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 471859
+        "max_completion_tokens": 943718
       }
     },
     {
@@ -1624,9 +1625,8 @@
       "created": 1794261847,
       "description": "Inkling 2 Small is an open-weight multimodal mixture-of-experts reasoning model from Thinking Machines Lab, with 17B active parameters out of 594B total. It is the first model in the second...",
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000005",
-        "input_cache_read": "0.00000003"
+        "prompt": "0.00000019",
+        "completion": "0.0000015"
       },
       "context_length": 1048576,
       "architecture": {
@@ -1635,7 +1635,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 943718
+        "max_completion_tokens": 40960
       }
     },
     {
@@ -3427,9 +3427,9 @@
       "created": 1789399150,
       "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
       "pricing": {
-        "prompt": "0.00000002",
-        "completion": "0.0000001",
-        "input_cache_read": "0.000000018"
+        "prompt": "0.000000015",
+        "completion": "0.00000006",
+        "input_cache_read": "0.0000000003"
       },
       "context_length": 1048576,
       "architecture": {
@@ -3438,7 +3438,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 943718
+        "max_completion_tokens": 393216
       }
     },
     {
@@ -4280,9 +4280,9 @@
       "created": 1787086655,
       "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves...",
       "pricing": {
-        "prompt": "0.00000045",
-        "completion": "0.000002",
-        "input_cache_read": "0"
+        "prompt": "0.0000000774",
+        "completion": "0.000001554",
+        "input_cache_read": "0.0000000765"
       },
       "context_length": 1048576,
       "architecture": {
@@ -5669,9 +5669,9 @@
       "created": 1781631930,
       "description": "GLM 5.2 is a large-scale reasoning model from Z.ai. It supports text input and output with a 1M-token context window, and is suited for long-horizon agent workflows, project-level software engineering,...",
       "pricing": {
-        "prompt": "0.00000062",
-        "completion": "0.00000242",
-        "input_cache_read": "0.00000014"
+        "prompt": "0.000000065",
+        "completion": "0.0000052",
+        "input_cache_read": "0.000000055"
       },
       "context_length": 1048576,
       "architecture": {
@@ -6754,9 +6754,9 @@
       "created": 1775148486,
       "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
       "pricing": {
-        "prompt": "0.00000008",
-        "completion": "0.000000133",
-        "input_cache_read": "0.00000004"
+        "prompt": "0.000000083",
+        "completion": "0.000000139",
+        "input_cache_read": "0.000000042"
       },
       "context_length": 262144,
       "architecture": {
