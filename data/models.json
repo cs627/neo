@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-31T01:00:11Z",
-  "total": 460,
+  "fetched_at": "2027-01-01T01:00:14Z",
+  "total": 458,
   "models": [
     {
       "id": "moonshotai/kimi-k3.2-flash",
@@ -335,9 +335,9 @@
       "created": 1797522689,
       "description": "Mistral 5 Flash aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads. It offers a 1M-token context window...",
       "pricing": {
-        "prompt": "0.000000105",
-        "completion": "0.0000003",
-        "input_cache_read": "0.0000000125"
+        "prompt": "0.00000021",
+        "completion": "0.0000006",
+        "input_cache_read": "0.000000025"
       },
       "context_length": 1048576,
       "architecture": {
@@ -355,9 +355,9 @@
       "created": 1797522689,
       "description": "Mistral 5 Nano aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads in latency-sensitive scenarios. It offers a...",
       "pricing": {
-        "prompt": "0.0000000525",
-        "completion": "0.00000015",
-        "input_cache_read": "0.00000000625"
+        "prompt": "0.000000105",
+        "completion": "0.0000003",
+        "input_cache_read": "0.0000000125"
       },
       "context_length": 1048576,
       "architecture": {
@@ -453,9 +453,9 @@
       "created": 1797250980,
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek\u2019s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
       "pricing": {
-        "prompt": "0.000000028",
-        "completion": "0.00000015",
-        "input_cache_read": "0.000000018"
+        "prompt": "0.0000000225",
+        "completion": "0.00000009",
+        "input_cache_read": "0.00000000045"
       },
       "context_length": 1048576,
       "architecture": {
@@ -464,7 +464,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 943718
+        "max_completion_tokens": 393216
       }
     },
     {
@@ -639,9 +639,8 @@
       "created": 1796350868,
       "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and...",
       "pricing": {
-        "prompt": "0.00000006",
-        "completion": "0.00000036",
-        "input_cache_read": "0.000000003"
+        "prompt": "0.00000002",
+        "completion": "0.00000015"
       },
       "context_length": 1048576,
       "architecture": {
@@ -772,6 +771,26 @@
       }
     },
     {
+      "id": "z-ai/glm-5.4:tee",
+      "name": "Z.ai: GLM 5.4 (TEE)",
+      "created": 1796186836,
+      "description": "GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities.",
+      "pricing": {
+        "prompt": "0.0000014",
+        "completion": "0.0000044",
+        "input_cache_read": "0.00000025998"
+      },
+      "context_length": 262144,
+      "architecture": {
+        "modality": "text+image+video->text",
+        "tokenizer": "Other"
+      },
+      "top_provider": {
+        "name": "",
+        "max_completion_tokens": 131072
+      }
+    },
+    {
       "id": "amazon/ergo-1.0",
       "name": "Amazon Ergo",
       "created": 1796147413,
@@ -798,8 +817,8 @@
       "created": 1796147413,
       "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
       "pricing": {
-        "prompt": "0.000000458",
-        "completion": "0.000001338",
+        "prompt": "0.00000044",
+        "completion": "0.000001317",
         "input_cache_read": "0.000000015"
       },
       "context_length": 1048576,
@@ -2249,9 +2268,9 @@
       "created": 1792160499,
       "description": "Beam 1.0 is Reflection's open-weight reasoning model for coding and long-horizon agentic workflows. It uses a sparse mixture-of-experts architecture with 501B total and 23B active parameters per token, and a...",
       "pricing": {
-        "prompt": "0.000000125",
-        "completion": "0.0000004",
-        "input_cache_read": "0.000000015"
+        "prompt": "0.00000026",
+        "completion": "0.000001",
+        "input_cache_read": "0.00000004"
       },
       "context_length": 1048576,
       "architecture": {
@@ -2260,7 +2279,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 131072
+        "max_completion_tokens": 943718
       }
     },
     {
@@ -3428,9 +3447,9 @@
       "created": 1789399150,
       "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
       "pricing": {
-        "prompt": "0.000000028",
-        "completion": "0.00000015",
-        "input_cache_read": "0.000000018"
+        "prompt": "0.0000000225",
+        "completion": "0.00000009",
+        "input_cache_read": "0.00000000045"
       },
       "context_length": 1048576,
       "architecture": {
@@ -3439,7 +3458,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 943718
+        "max_completion_tokens": 393216
       }
     },
     {
@@ -4242,18 +4261,18 @@
       "created": 1787151053,
       "description": "This model always redirects to the latest GLM model from Z.ai.",
       "pricing": {
-        "prompt": "0.0000018",
-        "completion": "0.00000575",
-        "input_cache_read": "0.00000045"
+        "prompt": "0.0000014",
+        "completion": "0.0000044",
+        "input_cache_read": "0.00000025998"
       },
-      "context_length": 1048576,
+      "context_length": 262144,
       "architecture": {
-        "modality": "text->text",
+        "modality": "text+image+video->text",
         "tokenizer": "Router"
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 943718
+        "max_completion_tokens": 131072
       }
     },
     {
@@ -6432,9 +6451,8 @@
       "created": 1777255064,
       "description": "Qwen3.6 27B is a dense 27-billion-parameter language model from the Qwen Team at Alibaba, released in April 2026. It features hybrid multimodal capabilities \u2014 accepting text, image, and video inputs...",
       "pricing": {
-        "prompt": "0.00000045",
-        "completion": "0.0000032",
-        "input_cache_read": "0.0000001"
+        "prompt": "0.00000032",
+        "completion": "0.0000032"
       },
       "context_length": 262144,
       "architecture": {
@@ -6443,7 +6461,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 32768
+        "max_completion_tokens": 81920
       }
     },
     {
@@ -6528,9 +6546,9 @@
       "created": 1777000679,
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
       "pricing": {
-        "prompt": "0.0000009",
-        "completion": "0.0000017",
-        "input_cache_read": "0.00000008"
+        "prompt": "0.0000013",
+        "completion": "0.0000026",
+        "input_cache_read": "0.0000001"
       },
       "context_length": 1048576,
       "architecture": {
@@ -6539,7 +6557,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 393216
+        "max_completion_tokens": 943718
       }
     },
     {
@@ -6696,9 +6714,9 @@
       "created": 1775227989,
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference \u2014 delivering near-31B quality at...",
       "pricing": {
-        "prompt": "0.0000000455",
-        "completion": "0.000000221",
-        "input_cache_read": "0.00000002275"
+        "prompt": "0.000000032878",
+        "completion": "0.000000120553",
+        "input_cache_read": "0.000000009225"
       },
       "context_length": 262144,
       "architecture": {
@@ -6755,9 +6773,9 @@
       "created": 1775148486,
       "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
       "pricing": {
-        "prompt": "0.000000087",
-        "completion": "0.000000146",
-        "input_cache_read": "0.000000044"
+        "prompt": "0.000000079",
+        "completion": "0.000000132",
+        "input_cache_read": "0.000000039"
       },
       "context_length": 262144,
       "architecture": {
@@ -8756,46 +8774,6 @@
       }
     },
     {
-      "id": "mistralai/codestral-2508",
-      "name": "Mistral: Codestral 2508",
-      "created": 1754079630,
-      "description": "Mistral's cutting-edge language model for coding released end of July 2025. Codestral specializes in low-latency, high-frequency tasks such as fill-in-the-middle (FIM), code correction and test generation.\n\n[Blog Post](https://mistral.ai/news/codestral-25-08)",
-      "pricing": {
-        "prompt": "0.0000003",
-        "completion": "0.0000009",
-        "input_cache_read": "0.00000003"
-      },
-      "context_length": 256000,
-      "architecture": {
-        "modality": "text+file->text",
-        "tokenizer": "Mistral"
-      },
-      "top_provider": {
-        "name": "",
-        "max_completion_tokens": 204800
-      }
-    },
-    {
-      "id": "mistralai/codestral-2508:batch",
-      "name": "Mistral: Codestral 2508 (batch)",
-      "created": 1754079630,
-      "description": "Mistral's cutting-edge language model for coding released end of July 2025. Codestral specializes in low-latency, high-frequency tasks such as fill-in-the-middle (FIM), code correction and test generation.\n\n[Blog Post](https://mistral.ai/news/codestral-25-08)",
-      "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.00000045",
-        "input_cache_read": "0.000000015"
-      },
-      "context_length": 256000,
-      "architecture": {
-        "modality": "text+file->text",
-        "tokenizer": "Mistral"
-      },
-      "top_provider": {
-        "name": "",
-        "max_completion_tokens": 204800
-      }
-    },
-    {
       "id": "qwen/qwen3-coder-30b-a3b-instruct",
       "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
       "created": 1753972379,
@@ -9596,25 +9574,6 @@
       }
     },
     {
-      "id": "microsoft/phi-4",
-      "name": "Microsoft: Phi 4",
-      "created": 1736489872,
-      "description": "[Microsoft Research](/microsoft) Phi-4 is designed to perform well in complex reasoning tasks and can operate efficiently in situations with limited memory or where quick responses are needed. At 14 billion...",
-      "pricing": {
-        "prompt": "0.00000007",
-        "completion": "0.00000014"
-      },
-      "context_length": 16384,
-      "architecture": {
-        "modality": "text->text",
-        "tokenizer": "Other"
-      },
-      "top_provider": {
-        "name": "",
-        "max_completion_tokens": 14745
-      }
-    },
-    {
       "id": "deepseek/deepseek-chat",
       "name": "DeepSeek: DeepSeek V3",
       "created": 1735241320,
@@ -9927,8 +9886,9 @@
       "created": 1721692800,
       "description": "Meta's latest class of model (Llama 3.1) launched with a variety of sizes & flavors. This 8B instruct-tuned version is fast and efficient. It has demonstrated strong performance compared to...",
       "pricing": {
-        "prompt": "0.00000002",
-        "completion": "0.00000004"
+        "prompt": "0.00000005",
+        "completion": "0.00000008",
+        "input_cache_read": "0.000000025"
       },
       "context_length": 131072,
       "architecture": {
@@ -9937,7 +9897,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 16384
+        "max_completion_tokens": 117964
       }
     },
     {
