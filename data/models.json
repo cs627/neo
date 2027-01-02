@@ -1,7 +1,27 @@
 {
-  "fetched_at": "2027-01-01T01:00:14Z",
-  "total": 458,
+  "fetched_at": "2027-01-02T01:01:06Z",
+  "total": 459,
   "models": [
+    {
+      "id": "river/river-1-base",
+      "name": "River: River-1 Base",
+      "created": 1798811598,
+      "description": "River-1 Base is a pretrained base model, not a chat or instruction-tuned model. It predicts the continuation of raw text or code, so it won't reliably answer questions or follow...",
+      "pricing": {
+        "prompt": "0.0000005",
+        "completion": "0.0000025",
+        "input_cache_read": "0.00000005"
+      },
+      "context_length": 1048576,
+      "architecture": {
+        "modality": "text->text",
+        "tokenizer": "Other"
+      },
+      "top_provider": {
+        "name": "",
+        "max_completion_tokens": 131072
+      }
+    },
     {
       "id": "moonshotai/kimi-k3.2-flash",
       "name": "MoonshotAI: Kimi K3.2 Flash",
@@ -453,9 +473,9 @@
       "created": 1797250980,
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek\u2019s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
       "pricing": {
-        "prompt": "0.0000000225",
-        "completion": "0.00000009",
-        "input_cache_read": "0.00000000045"
+        "prompt": "0.00000003",
+        "completion": "0.00000012",
+        "input_cache_read": "0.0000000006"
       },
       "context_length": 1048576,
       "architecture": {
@@ -630,7 +650,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 943718
+        "max_completion_tokens": 524288
       }
     },
     {
@@ -817,8 +837,8 @@
       "created": 1796147413,
       "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
       "pricing": {
-        "prompt": "0.00000044",
-        "completion": "0.000001317",
+        "prompt": "0.000000409",
+        "completion": "0.000001226",
         "input_cache_read": "0.000000015"
       },
       "context_length": 1048576,
@@ -3447,9 +3467,9 @@
       "created": 1789399150,
       "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
       "pricing": {
-        "prompt": "0.0000000225",
-        "completion": "0.00000009",
-        "input_cache_read": "0.00000000045"
+        "prompt": "0.00000003",
+        "completion": "0.00000012",
+        "input_cache_read": "0.0000000006"
       },
       "context_length": 1048576,
       "architecture": {
@@ -3925,15 +3945,15 @@
       "created": 1788362056,
       "description": "Gemini 3.8 Flash is Google's most intelligent Flash model with significant gains from 3.7 Flash across software engineering, agentic tasks, and multi-step reasoning.",
       "pricing": {
-        "prompt": "0.00000075",
-        "completion": "0.00000375",
-        "image": "0.00000075",
-        "audio": "0.00000075",
-        "input_audio_cache": "0.000000075",
+        "prompt": "0.0000015",
+        "completion": "0.0000075",
+        "image": "0.0000015",
+        "audio": "0.0000015",
+        "input_audio_cache": "0.00000015",
         "web_search": "0.014",
-        "internal_reasoning": "0.00000375",
-        "input_cache_read": "0.000000075",
-        "input_cache_write": "0.0000000416666666666667"
+        "internal_reasoning": "0.0000075",
+        "input_cache_read": "0.00000015",
+        "input_cache_write": "0.0000000833333333333333"
       },
       "context_length": 1048576,
       "architecture": {
@@ -3951,15 +3971,15 @@
       "created": 1788362056,
       "description": "Gemini 3.8 Flash is Google's most intelligent Flash model with significant gains from 3.7 Flash across software engineering, agentic tasks, and multi-step reasoning.",
       "pricing": {
-        "prompt": "0.000000375",
-        "completion": "0.000001875",
-        "image": "0.000000375",
-        "audio": "0.000000375",
-        "input_audio_cache": "0.0000000375",
+        "prompt": "0.00000075",
+        "completion": "0.00000375",
+        "image": "0.00000075",
+        "audio": "0.00000075",
+        "input_audio_cache": "0.000000075",
         "web_search": "0.014",
-        "internal_reasoning": "0.000001875",
-        "input_cache_read": "0.0000000375",
-        "input_cache_write": "0.0000000416666666666667"
+        "internal_reasoning": "0.00000375",
+        "input_cache_read": "0.000000075",
+        "input_cache_write": "0.0000000833333333333333"
       },
       "context_length": 1048576,
       "architecture": {
@@ -4439,15 +4459,15 @@
       "created": 1786640581,
       "description": "Gemini 3.7 Flash is a multimodal model from Google for fast agentic workflows, coding, and complex multi-step reasoning. It is designed for tasks that require responsive performance and reliable multi-step...",
       "pricing": {
-        "prompt": "0.00000075",
-        "completion": "0.00000375",
-        "image": "0.00000075",
-        "audio": "0.00000075",
-        "input_audio_cache": "0.000000075",
+        "prompt": "0.0000015",
+        "completion": "0.0000075",
+        "image": "0.0000015",
+        "audio": "0.0000015",
+        "input_audio_cache": "0.00000015",
         "web_search": "0.014",
-        "internal_reasoning": "0.00000375",
-        "input_cache_read": "0.000000075",
-        "input_cache_write": "0.0000000416666666666667"
+        "internal_reasoning": "0.0000075",
+        "input_cache_read": "0.00000015",
+        "input_cache_write": "0.0000000833333333333333"
       },
       "context_length": 1048576,
       "architecture": {
@@ -4465,15 +4485,15 @@
       "created": 1786640581,
       "description": "Gemini 3.7 Flash is a multimodal model from Google for fast agentic workflows, coding, and complex multi-step reasoning. It is designed for tasks that require responsive performance and reliable multi-step...",
       "pricing": {
-        "prompt": "0.000000375",
-        "completion": "0.000001875",
-        "image": "0.000000375",
-        "audio": "0.000000375",
-        "input_audio_cache": "0.0000000375",
+        "prompt": "0.00000075",
+        "completion": "0.00000375",
+        "image": "0.00000075",
+        "audio": "0.00000075",
+        "input_audio_cache": "0.000000075",
         "web_search": "0.014",
-        "internal_reasoning": "0.000001875",
-        "input_cache_read": "0.0000000375",
-        "input_cache_write": "0.0000000416666666666667"
+        "internal_reasoning": "0.00000375",
+        "input_cache_read": "0.000000075",
+        "input_cache_write": "0.0000000833333333333333"
       },
       "context_length": 1048576,
       "architecture": {
@@ -4891,15 +4911,15 @@
       "created": 1784646733,
       "description": "Gemini 3.6 Flash is a high-efficiency model from Google for coding, agentic workflows, and web and app development. It is designed to produce polished outputs with fewer unnecessary edits and...",
       "pricing": {
-        "prompt": "0.00000075",
-        "completion": "0.00000375",
-        "image": "0.00000075",
-        "audio": "0.00000075",
-        "input_audio_cache": "0.000000075",
+        "prompt": "0.0000015",
+        "completion": "0.0000075",
+        "image": "0.0000015",
+        "audio": "0.0000015",
+        "input_audio_cache": "0.00000015",
         "web_search": "0.014",
-        "internal_reasoning": "0.00000375",
-        "input_cache_read": "0.000000075",
-        "input_cache_write": "0.0000000416666666666667"
+        "internal_reasoning": "0.0000075",
+        "input_cache_read": "0.00000015",
+        "input_cache_write": "0.0000000833333333333333"
       },
       "context_length": 1048576,
       "architecture": {
@@ -4917,15 +4937,15 @@
       "created": 1784646733,
       "description": "Gemini 3.6 Flash is a high-efficiency model from Google for coding, agentic workflows, and web and app development. It is designed to produce polished outputs with fewer unnecessary edits and...",
       "pricing": {
-        "prompt": "0.000000375",
-        "completion": "0.000001875",
-        "image": "0.000000375",
-        "audio": "0.000000375",
-        "input_audio_cache": "0.0000000375",
+        "prompt": "0.00000075",
+        "completion": "0.00000375",
+        "image": "0.00000075",
+        "audio": "0.00000075",
+        "input_audio_cache": "0.000000075",
         "web_search": "0.014",
-        "internal_reasoning": "0.000001875",
-        "input_cache_read": "0.0000000375",
-        "input_cache_write": "0.0000000416666666666667"
+        "internal_reasoning": "0.00000375",
+        "input_cache_read": "0.000000075",
+        "input_cache_write": "0.0000000833333333333333"
       },
       "context_length": 1048576,
       "architecture": {
@@ -6168,7 +6188,8 @@
       "description": "Mistral Medium 3.5 is a dense 128B instruction-following model from Mistral AI. It supports text and image inputs with text output, and is designed for agentic workflows, coding, and complex...",
       "pricing": {
         "prompt": "0.0000015",
-        "completion": "0.0000075"
+        "completion": "0.0000075",
+        "input_cache_read": "0.00000015"
       },
       "context_length": 262144,
       "architecture": {
@@ -6187,7 +6208,8 @@
       "description": "Mistral Medium 3.5 is a dense 128B instruction-following model from Mistral AI. It supports text and image inputs with text output, and is designed for agentic workflows, coding, and complex...",
       "pricing": {
         "prompt": "0.00000075",
-        "completion": "0.00000375"
+        "completion": "0.00000375",
+        "input_cache_read": "0.000000075"
       },
       "context_length": 262144,
       "architecture": {
@@ -6674,9 +6696,9 @@
       "created": 1775578025,
       "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on...",
       "pricing": {
-        "prompt": "0.00000195",
-        "completion": "0.0000062",
-        "input_cache_read": "0.000000312"
+        "prompt": "0.00000119",
+        "completion": "0.00000374",
+        "input_cache_read": "0.0000006"
       },
       "context_length": 204800,
       "architecture": {
@@ -6685,7 +6707,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 65535
+        "max_completion_tokens": 131072
       }
     },
     {
@@ -6714,9 +6736,9 @@
       "created": 1775227989,
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference \u2014 delivering near-31B quality at...",
       "pricing": {
-        "prompt": "0.000000032878",
-        "completion": "0.000000120553",
-        "input_cache_read": "0.000000009225"
+        "prompt": "0.000000024",
+        "completion": "0.000000086",
+        "input_cache_read": "0.000000012"
       },
       "context_length": 262144,
       "architecture": {
@@ -6725,7 +6747,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 235929
+        "max_completion_tokens": 32768
       }
     },
     {
@@ -7267,8 +7289,8 @@
       "created": 1772053810,
       "description": "The Qwen3.5 27B native vision-language Dense model incorporates a linear attention mechanism, delivering fast response times while balancing inference speed and performance. Its overall capabilities are comparable to those of...",
       "pricing": {
-        "prompt": "0.00000026",
-        "completion": "0.0000026"
+        "prompt": "0.000000195",
+        "completion": "0.00000156"
       },
       "context_length": 262144,
       "architecture": {
@@ -7277,7 +7299,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 81920
+        "max_completion_tokens": 65536
       }
     },
     {
@@ -8049,7 +8071,8 @@
       "description": "Mistral Large 3 2512 is Mistral\u2019s most capable model to date, featuring a sparse mixture-of-experts architecture with 41B active parameters (675B total), and released under the Apache 2.0 license.",
       "pricing": {
         "prompt": "0.0000005",
-        "completion": "0.0000015"
+        "completion": "0.0000015",
+        "input_cache_read": "0.00000005"
       },
       "context_length": 262144,
       "architecture": {
@@ -8252,9 +8275,8 @@
       "created": 1761752836,
       "description": "gpt-oss-safeguard-20b is a safety reasoning model from OpenAI built upon gpt-oss-20b. This open-weight, 21B-parameter Mixture-of-Experts (MoE) model offers lower latency for safety tasks like content classification, LLM filtering, and trust...",
       "pricing": {
-        "prompt": "0.00000017",
-        "completion": "0.00000036",
-        "input_cache_read": "0.00000009"
+        "prompt": "0.00000007",
+        "completion": "0.0000002"
       },
       "context_length": 131072,
       "architecture": {
@@ -8263,7 +8285,7 @@
       },
       "top_provider": {
         "name": "",
-        "max_completion_tokens": 65536
+        "max_completion_tokens": 117964
       }
     },
     {
@@ -8779,8 +8801,8 @@
       "created": 1753972379,
       "description": "Qwen3-Coder-30B-A3B-Instruct is a 30.5B parameter Mixture-of-Experts (MoE) model with 128 experts (8 active per forward pass), designed for advanced code generation, repository-scale understanding, and agentic tool use. Built on the...",
       "pricing": {
-        "prompt": "0.00000007",
-        "completion": "0.00000028"
+        "prompt": "0.00000015",
+        "completion": "0.0000006"
       },
       "context_length": 262144,
       "architecture": {
